@@ -1,7 +1,9 @@
+import type { ReactNode } from "react";
+
 type SectionIntroProps = {
   kicker: string;
   title: string;
-  copy: string;
+  copy: ReactNode;
   align?: "left" | "center";
 };
 

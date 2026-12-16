@@ -194,8 +194,8 @@ export const services: ServiceDefinition[] = [
   },
   {
     slug: "athlete-performance-assessment",
-    title: "Baseball Athlete Assessment",
-    shortTitle: "Baseball Athlete Assessment",
+    title: "Baseball Movement Assessment",
+    shortTitle: "Baseball Movement Assessment",
     tag: "Data-driven evaluation",
     image: "/images/mmpt-performance-dashboard-laptop-v2.png",
     imageClassName: "object-[58%_36%] brightness-[1.08] contrast-[1.08]",

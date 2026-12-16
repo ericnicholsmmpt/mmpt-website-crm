@@ -5,7 +5,7 @@ export default function SiteFooter() {
     <footer className="site-footer">
       <div className="site-footer-inner">
         <div className="site-footer-copy">
-          <p className="site-footer-name">Movement Medicine Performance &amp; PT</p>
+          <p className="site-footer-name">Movement Performance and Sports Medicine</p>
           <p>Data-Driven Athlete Performance Intelligence Platform</p>
           <p>&copy; 2026 Movement Medicine Physical Therapy, LLC. All rights reserved.</p>
           <p>Proprietary scoring methodology. Unauthorized distribution prohibited.</p>

@@ -15,19 +15,19 @@ export default function FaqSection({
   items,
 }: FaqSectionProps) {
   return (
-    <section className="section-shell">
+    <section className="section-shell home-faq">
       <SectionIntro kicker={kicker} title={title} copy={copy} />
 
-      <div className="mt-6 grid gap-3">
+      <div className="questions">
         {items.map((item) => (
           <details
             key={item.question}
-            className="group rounded-none border border-white/10 bg-black/55 p-5"
+            className="group"
           >
-            <summary className="cursor-pointer list-none text-lg font-semibold heading sm:text-xl">
+            <summary className="cursor-pointer list-none heading">
               {item.question}
             </summary>
-            <p className="mt-4 max-w-3xl text-sm text-zinc-300 sm:text-base">
+            <p className="text-zinc-300">
               {item.answer}
             </p>
           </details>

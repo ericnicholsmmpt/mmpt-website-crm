@@ -40,9 +40,9 @@ export default function TermsPage() {
   return (
     <MarketingShell>
       <article className="legal-page mx-auto w-full max-w-4xl">
-        <header className="border-b border-white/10 pb-6">
-          <p className="text-sm font-semibold uppercase text-[var(--accent)]">Legal</p>
-          <h1 className="mt-3 text-3xl font-semibold heading text-white sm:text-4xl">
+        <header>
+          <p className="kicker">Legal</p>
+          <h1 className="mt-3 heading text-white">
             {terms.title}
           </h1>
           <p className="mt-4 text-base text-zinc-300">
@@ -53,7 +53,7 @@ export default function TermsPage() {
 
         <section
           aria-label="Terms and Conditions"
-          className="legal-copy mt-8 border border-white/10 px-5 py-7 sm:px-9 sm:py-10"
+          className="legal-copy mt-8"
         >
           <div className="space-y-5 text-[0.95rem] leading-7 sm:text-base">
             {terms.paragraphs.map((paragraph, index) => (

@@ -1,110 +1,59 @@
 import Link from "next/link";
-import { services } from "../../lib/content/site";
+import { bookingUrl, services } from "../../lib/content/site";
 import { TrackedLink } from "../ui/TrackedLink";
-import { bookingUrl } from "../../lib/content/site";
 
 export default function ServiceDetailSections() {
-  return (
-    <section className="grid gap-6">
-      {services.map((service) => (
-        <article
-          key={service.slug}
-          id={`detail-${service.slug}`}
-          className="section-shell"
-        >
-          <p className="kicker">{service.tag}</p>
-          <h2 className="mt-2 text-[1.6rem] font-semibold heading sm:text-[2.15rem]">
-            {service.title}
-          </h2>
-          <p className="mt-3 max-w-4xl text-sm text-zinc-300 sm:text-[0.97rem]">
-            {service.summary}
-          </p>
-
-          <div className="mt-5 grid gap-3 xl:grid-cols-3">
-            <div className="rounded-none border border-white/10 bg-black/45 p-4">
-              <p className="text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]">
-                Best for
-              </p>
-              <div className="mt-3 divide-y divide-white/10 border-y border-white/10 text-sm text-zinc-300">
-                {service.audience.map((item) => (
-                  <div key={item} className="py-2.5">
-                    {item}
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="rounded-none border border-white/10 bg-black/45 p-4">
-              <p className="text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]">
-                What it includes
-              </p>
-              <div className="mt-3 divide-y divide-white/10 border-y border-white/10 text-sm text-zinc-300">
-                {service.includes.map((item) => (
-                  <div key={item} className="py-2.5">
-                    {item}
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="rounded-none border border-white/10 bg-black/45 p-4">
-              <p className="text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]">
-                Why MMPT
-              </p>
-              <div className="mt-3 divide-y divide-white/10 border-y border-white/10 text-sm text-zinc-300">
-                {service.differentiators.map((item) => (
-                  <div key={item} className="py-2.5">
-                    {item}
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+  return services.map((service) => (
+    <article key={service.slug} id={`detail-${service.slug}`} className="section-shell service-detail">
+      <div>
+        <p className="kicker">{service.tag}</p>
+        <h2 className="heading mt-2">{service.title}</h2>
+        <p className="mt-4 text-zinc-300">{service.summary}</p>
+        <ul className="service-list mt-4 text-sm">
+          {service.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+        </ul>
+        <div className="assessment-actions">
+          <TrackedLink
+            href={service.ctaHref ?? `${bookingUrl}&service=${service.intent}`}
+            intent={`${service.intent}_detail`}
+            label={service.cta}
+          >
+            {service.cta}
+          </TrackedLink>
+          {service.secondaryCtaHref ? (
             <TrackedLink
-              href={service.ctaHref ?? `${bookingUrl}&service=${service.intent}`}
-              intent={`${service.intent}_detail`}
-              label={service.cta}
-              className="h-10 w-full px-4 py-0 text-[0.64rem] leading-none tracking-[0.08em] sm:w-auto"
+              href={service.secondaryCtaHref}
+              intent={service.secondaryCtaIntent ?? `${service.intent}_secondary`}
+              label={service.secondaryCtaLabel ?? "Talk With Our Team"}
+              variant="ghost"
             >
-              {service.cta}
+              {service.secondaryCtaLabel ?? "Talk With Our Team"}
             </TrackedLink>
-            {service.secondaryCtaHref ? (
-              <TrackedLink
-                href={service.secondaryCtaHref}
-                intent={service.secondaryCtaIntent ?? `${service.intent}_secondary`}
-                label={service.secondaryCtaLabel ?? "Talk With Our Team"}
-                variant="ghost"
-                className="h-10 w-full px-4 py-0 text-[0.64rem] leading-none tracking-[0.08em] sm:w-auto"
-              >
-                {service.secondaryCtaLabel ?? "Talk With Our Team"}
-              </TrackedLink>
-            ) : (
-              <Link
-                href="/contact"
-                className="pill h-10 w-full px-4 py-0 text-center text-[0.64rem] tracking-[0.08em] focus-outline sm:w-auto"
-              >
-                Talk With Our Team
-              </Link>
-            )}
-          </div>
-
-          <div className="mt-6 grid gap-2.5">
-            {service.faqs.map((faq) => (
-              <details
-                key={faq.question}
-                className="rounded-none border border-white/10 bg-black/45 p-4"
-              >
-                <summary className="cursor-pointer list-none text-[0.98rem] font-semibold text-zinc-100">
-                  {faq.question}
-                </summary>
-                <p className="mt-3 text-sm text-zinc-300 sm:text-[0.93rem]">{faq.answer}</p>
-              </details>
-            ))}
-          </div>
-        </article>
-      ))}
-    </section>
-  );
+          ) : (
+            <Link href="/contact" className="pill focus-outline">Talk With Our Team</Link>
+          )}
+        </div>
+      </div>
+      <div className="questions">
+        {[
+          { title: "Who is this for?", items: service.audience },
+          { title: "What’s included?", items: service.includes },
+          { title: "Why MMPT?", items: service.differentiators },
+        ].map(({ title, items }) => (
+          <details key={title}>
+            <summary>{title}</summary>
+            <ul className="service-list pb-4">
+              {items.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+          </details>
+        ))}
+        {service.faqs.map((faq) => (
+          <details key={faq.question}>
+            <summary>{faq.question}</summary>
+            <p className="text-zinc-300">{faq.answer}</p>
+          </details>
+        ))}
+      </div>
+    </article>
+  ));
 }

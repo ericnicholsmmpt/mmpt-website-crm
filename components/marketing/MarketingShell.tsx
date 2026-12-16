@@ -18,7 +18,7 @@ export default function MarketingShell({
       <a href="#main-content" className="skip-link">Skip to content</a>
       <SiteHeader overlay={overlayHeader} />
       {hero}
-      <main id="main-content" className="site-content">
+      <main id="main-content" className={hero ? "site-content" : "site-content inner-content"}>
         {children}
       </main>
       <SiteFooter />

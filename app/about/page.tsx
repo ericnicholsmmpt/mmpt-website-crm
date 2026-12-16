@@ -16,7 +16,7 @@ import {
 import { buildBreadcrumbJsonLd, buildPageMetadata } from "../../lib/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "About Movement Medicine Performance & PT",
+  title: "About Our Atlanta Sports Medicine Practice",
   description:
     "Learn how Movement Medicine combines sports injury rehab, athlete assessment, baseball care, and platform-guided programming into one performance-minded system in Atlanta.",
   path: "/about",
@@ -53,24 +53,24 @@ export default function AboutPage() {
         ])}
       />
       <PageHero
-        kicker="About Movement Medicine"
-        title="Built by athletes for athletes who want a better standard of care."
-        copy="At Movement Medicine, we have built a data-driven system for sports injury rehab and performance training. Shaped by a database of more than 500 athletes, our model blends sports medicine physical therapy, athlete assessment, and platform-guided programming to help athletes recover, perform, and develop with confidence."
-        titleClassName="text-[1.7rem] sm:text-[2.8rem]"
-        copyClassName="text-[0.82rem] sm:text-[0.88rem]"
+        kicker="About MMPT"
+        title={<>Built by athletes for athletes who want <span>a better standard of care.</span></>}
+        image="/images/brand-hero.jpg"
+        imageAlt="The red MM logo above a barbell and force plates"
+        color
+        copy="Our work with more than 500 athletes shapes how we test movement, plan sports injury rehab and build performance training programs in Atlanta."
         actions={
           <>
             <TrackedLink
               href={`${bookingUrl}&service=athlete_assessment`}
               intent="about_assessment_booking"
               label="Book Assessment From About"
-              className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
             >
               Book Assessment
             </TrackedLink>
             <Link
               href="/services"
-              className="pill h-10 px-4 py-0 text-[0.66rem] tracking-[0.12em] focus-outline"
+              className="pill focus-outline"
             >
               View Services
             </Link>
@@ -81,16 +81,15 @@ export default function AboutPage() {
       <section className="section-shell">
         <SectionIntro
           kicker="What defines MMPT"
-          title="Sports medicine, performance, and follow-through in one system."
-          copy="Movement Medicine is built for athletes, parents, and coaches who want more than generic rehab, disconnected training, or guesswork."
+          title="How we connect rehab and training"
+          copy="The same assessment guides your physical therapy, training program and progress checks."
         />
-        <div className="mt-7 grid gap-4 md:grid-cols-3">
+        <div className="mt-7 grid gap-8 md:grid-cols-3">
           {aboutPillars.map((pillar) => (
             <article
               key={pillar.title}
-              className="rounded-none border border-white/10 bg-black/60 p-5"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">
+              <p className="kicker">
                 {pillar.title}
               </p>
               <p className="mt-4 text-sm text-zinc-300 sm:text-base">
@@ -106,7 +105,7 @@ export default function AboutPage() {
           <div>
             <p className="kicker">Who we serve</p>
             <h2 className="mt-2 max-w-3xl text-2xl font-semibold heading sm:text-4xl">
-              Built for athletes who want clarity, direction, and follow-through.
+              Athletes returning to play and preparing to compete
             </h2>
             <p className="mt-4 max-w-2xl text-sm text-zinc-300 sm:text-base">
               We work with competitive athletes, return-to-sport cases, baseball and
@@ -115,16 +114,9 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2">
-            {whoWeServe.map((group) => (
-              <article
-                key={group}
-                className="rounded-none border border-white/10 bg-black/60 p-4"
-              >
-                <p className="text-sm font-medium text-zinc-200 sm:text-base">{group}</p>
-              </article>
-            ))}
-          </div>
+          <ul className="service-list">
+            {whoWeServe.map((group) => <li key={group}>{group}</li>)}
+          </ul>
         </div>
       </section>
 
@@ -134,7 +126,7 @@ export default function AboutPage() {
             <div>
               <p className="kicker">Facility</p>
               <h2 className="mt-2 max-w-3xl text-2xl font-semibold heading sm:text-4xl">
-                Atlanta&apos;s sports medicine physical therapy and athlete performance lab.
+                Inside our Atlanta performance lab
               </h2>
               <p className="mt-4 max-w-2xl text-sm text-zinc-300 sm:text-base">
                 MMPT is built to support sports medicine rehab, athlete assessment,
@@ -143,13 +135,12 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="grid gap-3">
+            <div className="grid gap-6">
               {facilityHighlights.map((item) => (
                 <article
                   key={item.title}
-                  className="rounded-none border border-white/10 bg-black/60 p-4"
                 >
-                  <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">
+                  <p className="kicker">
                     {item.title}
                   </p>
                   <p className="mt-3 text-sm text-zinc-300 sm:text-base">{item.copy}</p>
@@ -159,25 +150,23 @@ export default function AboutPage() {
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-            <div className="relative min-h-[15rem] overflow-hidden rounded-none border border-white/10 bg-black/65 sm:min-h-[18rem] lg:min-h-[16rem]">
-              <div className="absolute inset-0 z-10 bg-[linear-gradient(180deg,rgba(0,0,0,0.08)_0%,rgba(0,0,0,0.26)_42%,rgba(20,4,4,0.88)_100%)]" />
+            <div className="relative min-h-[15rem] overflow-hidden sm:min-h-[18rem] lg:min-h-[16rem]">
               <Image
                 src="/images/facility-a.jpeg"
                 alt="Movement Medicine performance and rehab facility"
                 fill
                 sizes="(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw"
-                className="object-cover"
+                className="object-cover grayscale"
               />
             </div>
 
-            <div className="relative min-h-[15rem] overflow-hidden rounded-none border border-white/10 bg-black/65 sm:min-h-[18rem] lg:min-h-[16rem]">
-              <div className="absolute inset-0 z-10 bg-[linear-gradient(180deg,rgba(0,0,0,0.08)_0%,rgba(0,0,0,0.26)_42%,rgba(20,4,4,0.88)_100%)]" />
+            <div className="relative min-h-[15rem] overflow-hidden sm:min-h-[18rem] lg:min-h-[16rem]">
               <Image
                 src="/images/facility-b.jpeg"
                 alt="Movement Medicine athlete training and treatment space"
                 fill
                 sizes="(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw"
-                className="object-cover"
+                className="object-cover grayscale"
               />
             </div>
           </div>
@@ -189,7 +178,7 @@ export default function AboutPage() {
           <div>
             <p className="kicker">Location</p>
             <h2 className="mt-2 max-w-3xl text-2xl font-semibold heading sm:text-4xl">
-              Serving athletes in Atlanta with in-person care and hybrid support.
+              In Atlanta and online
             </h2>
             <p className="mt-4 max-w-2xl text-sm text-zinc-300 sm:text-base">
               Athletes can train, test, and receive care in person at our Atlanta
@@ -209,20 +198,18 @@ export default function AboutPage() {
                 intent="about_location_booking"
                 label="Book From Location Section"
                 variant="ghost"
-                className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
               >
                 Book Appointment
               </TrackedLink>
             </div>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid gap-6 sm:grid-cols-2">
             {contactLocationPoints.map((item) => (
               <article
                 key={item.label}
-                className="rounded-none border border-white/10 bg-black/60 p-4"
               >
-                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">
+                <p className="kicker">
                   {item.label}
                 </p>
                 <p className="mt-3 whitespace-pre-line text-sm text-zinc-200 sm:text-base">
@@ -244,13 +231,12 @@ export default function AboutPage() {
               href={`${bookingUrl}&service=athlete_assessment`}
               intent="about_assessment_booking"
               label="Book Assessment"
-              className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
             >
               Book Assessment
             </TrackedLink>
             <Link
               href="/contact"
-              className="pill h-10 px-4 py-0 text-[0.66rem] tracking-[0.12em] focus-outline"
+              className="pill focus-outline"
             >
               Talk With Our Team
             </Link>

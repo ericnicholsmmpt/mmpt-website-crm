@@ -18,9 +18,9 @@ const LeadCaptureForm = dynamic(
 );
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Sports Physical Therapy, Baseball Rehab, and Athlete Assessment in Atlanta",
+  title: "Atlanta Baseball Performance & Injury Rehab",
   description:
-    "Movement Medicine Performance & PT provides sports physical therapy, baseball rehab, athlete movement assessment, strength and power testing, and return-to-throwing support in Atlanta.",
+    "Explore baseball performance training and injury rehab in Atlanta. Book movement testing, sports physical therapy or return-to-throwing support with MMPT.",
   path: "/",
   keywords: [
     "sports physical therapy atlanta",
@@ -42,19 +42,19 @@ export default function Home() {
         id="process"
         kicker="How MMPT works"
         title="Assess. Review. Program. Reassess."
-        copy="Our systems are built to create clarity, direction, and confidence around the next step and the path to elite performance."
+        copy="See how your first assessment shapes your program and how we track your progress."
       />
 
       <PerformanceBoard />
 
       <FaqSection
         kicker="Questions before booking"
-        title="Answers that make booking easier."
-        copy="These are the questions athletes and families usually want answered before getting started with Movement Medicine."
+        title="Before your first visit"
+        copy="What to bring, how payment works and what to expect at MMPT."
         items={homeFaqs}
       />
 
-      <LeadCaptureForm source="homepage_intent_form" />
+      <LeadCaptureForm source="homepage_intent_form" home />
 
       <ConversionBand
         kicker="Ready for the next step?"

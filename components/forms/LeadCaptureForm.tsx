@@ -24,10 +24,12 @@ const nextStepPoints = [
 
 type LeadCaptureFormProps = {
   source?: string;
+  home?: boolean;
 };
 
 export default function LeadCaptureForm({
   source = "lead_capture_form",
+  home = false,
 }: LeadCaptureFormProps) {
   const formRef = useRef<HTMLFormElement>(null);
   const [status, setStatus] = useState<FormStatus>("idle");
@@ -89,20 +91,24 @@ export default function LeadCaptureForm({
   const disabled = status === "sending";
 
   return (
-    <section id="book" className="section-shell">
-      <p className="kicker">Book with context</p>
-      <h2 className="mt-2 text-[1.55rem] font-bold heading sm:text-[2rem]">
-        Tell us what you need, and we will help guide the right next step.
-      </h2>
-      <p className="mt-3 text-sm text-zinc-300 sm:text-[0.97rem]">
-        Share what you are working through, what you are aiming for, and where you need help. Our team can use that context to point you toward the right service or plan.
-      </p>
+    <section id="book" className={home ? "section-shell home-booking" : "section-shell"}>
+      <div className="booking-intro">
+        <p className="kicker">Book with context</p>
+        <h2 className="mt-2 text-[1.55rem] font-bold heading sm:text-[2rem]">
+          Tell us what you need, and we will help guide the right next step.
+        </h2>
+        <p className="mt-3 text-sm text-zinc-300 sm:text-[0.97rem]">
+          {home
+            ? "Tell us your sport, your goals and when you’d like to get back to playing. Our team will help you choose a service."
+            : "Share what you are working through, what you are aiming for, and where you need help. Our team can use that context to point you toward the right service or plan."}
+        </p>
 
-      <div className="mt-6 grid gap-5 xl:grid-cols-[1.45fr_0.8fr]">
+      </div>
+      <div className={home ? "min-w-0" : "mt-6 grid gap-5 xl:grid-cols-[1.45fr_0.8fr]"}>
         <form
           ref={formRef}
           onSubmit={onSubmit}
-          className="grid gap-4 rounded-none border border-white/10 bg-black/45 p-4 sm:p-5"
+          className={home ? "grid gap-5" : "grid gap-4 rounded-none border border-white/10 bg-black/45 p-4 sm:p-5"}
         >
           <div className="grid gap-4 md:grid-cols-2">
             <label className="grid gap-1 text-sm text-zinc-200">
@@ -219,29 +225,31 @@ export default function LeadCaptureForm({
           </div>
         </form>
 
-        <aside className="rounded-none border border-white/10 bg-black/45 p-4 sm:p-5">
-          <div className="pill pill-active px-3.5 py-1.5">Start with your goal</div>
-          <h3 className="mt-4 text-[1.12rem] font-semibold heading sm:text-[1.3rem]">
-            The more context you share, the better we can guide the process.
-          </h3>
-          <p className="mt-3 text-sm text-zinc-300 sm:text-[0.94rem]">
-            This helps us understand what you are dealing with, what support you may need, and how to point you toward the best-fit next step.
-          </p>
+        {!home && (
+          <aside className="rounded-none border border-white/10 bg-black/45 p-4 sm:p-5">
+            <div className="pill pill-active px-3.5 py-1.5">Start with your goal</div>
+            <h3 className="mt-4 text-[1.12rem] font-semibold heading sm:text-[1.3rem]">
+              The more context you share, the better we can guide the process.
+            </h3>
+            <p className="mt-3 text-sm text-zinc-300 sm:text-[0.94rem]">
+              This helps us understand what you are dealing with, what support you may need, and how to point you toward the best-fit next step.
+            </p>
 
-          <div className="mt-5 divide-y divide-white/10 border-y border-white/10">
-            {nextStepPoints.map((signal, index) => (
-              <div
-                key={signal}
-                className="py-3.5"
-              >
-                <p className="text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]">
-                  Focus 0{index + 1}
-                </p>
-                <p className="mt-1.5 text-sm text-zinc-200 sm:text-[0.92rem]">{signal}</p>
-              </div>
-            ))}
-          </div>
-        </aside>
+            <div className="mt-5 divide-y divide-white/10 border-y border-white/10">
+              {nextStepPoints.map((signal, index) => (
+                <div
+                  key={signal}
+                  className="py-3.5"
+                >
+                  <p className="text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-[var(--accent)]">
+                    Focus 0{index + 1}
+                  </p>
+                  <p className="mt-1.5 text-sm text-zinc-200 sm:text-[0.92rem]">{signal}</p>
+                </div>
+              ))}
+            </div>
+          </aside>
+        )}
       </div>
 
     </section>

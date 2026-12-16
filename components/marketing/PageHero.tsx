@@ -1,36 +1,37 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 
 type PageHeroProps = {
-  kicker: string;
-  title: string;
-  copy: string;
+  kicker: ReactNode;
+  title: ReactNode;
+  copy: ReactNode;
   actions?: ReactNode;
-  titleClassName?: string;
-  copyClassName?: string;
+  image: string;
+  imageAlt: string;
+  color?: boolean;
 };
 
 export default function PageHero({
-  kicker,
-  title,
-  copy,
-  actions,
-  titleClassName = "text-[1.8rem] sm:text-[3rem]",
-  copyClassName = "text-sm sm:text-[0.96rem]",
+  kicker, title, copy, actions, image, imageAlt, color,
 }: PageHeroProps) {
   return (
-    <section className="section-shell page-hero">
-      <p className="kicker">{kicker}</p>
-      <h1
-        className={`mt-3 max-w-5xl font-bold leading-[0.98] heading ${titleClassName}`}
-      >
-        {title}
-      </h1>
-      <p className={`mt-4 max-w-3xl text-zinc-300 ${copyClassName}`}>{copy}</p>
-      {actions ? (
-        <div className="mt-6 flex flex-col gap-3 sm:flex-row [&>*]:w-full sm:[&>*]:w-auto">
-          {actions}
-        </div>
-      ) : null}
+    <section className="page-hero">
+      <div className="page-photo">
+        <Image
+          src={image}
+          alt={imageAlt}
+          fill
+          priority
+          sizes="(max-width: 800px) 100vw, 52vw"
+          className={color ? "object-cover" : "object-cover grayscale"}
+        />
+      </div>
+      <div className="page-intro">
+        <div className="kicker">{kicker}</div>
+        <h1 className="heading">{title}</h1>
+        <p>{copy}</p>
+        {actions && <div className="assessment-actions">{actions}</div>}
+      </div>
     </section>
   );
 }

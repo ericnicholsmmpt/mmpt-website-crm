@@ -23,9 +23,9 @@ const teamAssessmentEmailHref = `mailto:eric@mmptperformance.com?subject=${encod
 )}`;
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Sports Physical Therapy, Athlete Assessment, and Baseball Rehab in Atlanta",
+  title: "Sports Physical Therapy & Athlete Testing in Atlanta",
   description:
-    "Explore sports physical therapy, athlete assessment, baseball rehab, strength and power testing, return-to-throwing support, and hybrid performance services from Movement Medicine in Atlanta.",
+    "Compare MMPT services and pricing for sports physical therapy, baseball assessments, strength training, arm care and remote coaching in Atlanta.",
   path: "/services",
   keywords: [
     "sports physical therapy atlanta",
@@ -48,17 +48,22 @@ export default function ServicesPage() {
       <JsonLd data={buildFaqJsonLd(serviceFaqs)} />
       <PageHero
         kicker="Services"
-        title="Book the right service for recovery, performance, and return to sport."
-        copy="From sports PT to athlete assessment, precision arm care, and hybrid support, every Movement Medicine service is built to create clarity around the next step and confidence in the plan."
-        titleClassName="text-[1.55rem] sm:text-[2.45rem]"
-        copyClassName="text-[0.82rem] sm:text-[0.94rem]"
+        title={<>Sports physical therapy and <span>athlete testing in Atlanta</span></>}
+        image="/images/IMG_57B05D271616-1.jpeg"
+        imageAlt="An athlete facing the testing station at MMPT"
+        copy={
+          <>
+            Compare services and prices below. For baseball players, see how
+            our <Link href="/services/baseball-performance">performance training</Link> starts
+            with testing or what to expect from <Link href="/services/baseball-injury-rehab">baseball injury rehab</Link>.
+          </>
+        }
         actions={
           <>
             <TrackedLink
               href={`${bookingUrl}&service=athlete_assessment`}
               intent="services_assessment_booking"
               label="Book Assessment"
-              className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
             >
               Book Assessment
             </TrackedLink>
@@ -67,7 +72,6 @@ export default function ServicesPage() {
               intent="services_pt_booking"
               label="Book Sports PT"
               variant="ghost"
-              className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
             >
               Book Sports PT
             </TrackedLink>
@@ -75,92 +79,52 @@ export default function ServicesPage() {
         }
       />
 
-      <ServicesGrid
-        kicker="Choose your service"
-        title="Start with the service that fits your sport, your goals, and your next step."
-        copy="Book directly if you already know what you need, or compare the options below before you decide."
-      />
+      <ServicesGrid />
 
-      <section
-        id="team-assessments"
-        className="section-shell overflow-hidden rounded-none p-5 card sm:p-7"
-      >
-        <div className="relative">
-          <div className="grid gap-7 xl:grid-cols-[minmax(0,0.88fr)_minmax(34rem,0.92fr)] xl:items-center 2xl:grid-cols-[minmax(0,0.9fr)_minmax(40rem,1fr)]">
-            <div className="max-w-[48rem]">
-              <p className="kicker">Team Assessments</p>
-              <h2 className="mt-2 text-[1.55rem] font-semibold heading sm:text-[2.1rem] xl:text-[2.35rem]">
-                Team Baseball Movement Assessments
-              </h2>
-              <p className="mt-3 text-sm text-zinc-300 sm:text-[0.97rem]">
-                Movement Medicine offers team pricing for baseball movement
-                assessments, giving coaches and organizations objective insight
-                across the roster without one-off scheduling. Each assessment
-                identifies limitations in mobility, strength, power, and
-                movement efficiency, then turns those findings into clearer next
-                steps for performance, arm care, and long-term development.
-              </p>
-              <p className="mt-3 text-sm text-zinc-400 sm:text-[0.95rem]">
-                Coaches also receive access to the MMPT performance platform to
-                review results, track priorities, and keep athlete development
-                aligned across the team.
-              </p>
-
-              <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 border-y border-white/10 py-3 text-[0.62rem] font-semibold uppercase tracking-[0.1em] text-zinc-200">
-                <div>
-                  Team Pricing
-                </div>
-                <div>
-                  Coach Visibility
-                </div>
-                <div>
-                  Player Accountability
-                </div>
-                <div>
-                  Better Development
-                </div>
-              </div>
-
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
-                <TrackedLink
-                  href="/contact#book"
-                  intent="team_assessment_contact"
-                  label="Request Team Assessment"
-                  className="brand-button brand-button-primary focus-outline"
-                >
-                  Request Team Assessment
-                </TrackedLink>
-                <a
-                  href={teamAssessmentEmailHref}
-                  className="pill h-10 px-4 py-0 text-[0.64rem] tracking-[0.08em] focus-outline"
-                >
-                  Email Team Pricing
-                </a>
-                <a
-                  href="/files/movement-performance-app-team-price-sheet.pdf"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex h-10 items-center justify-center border-l border-red-500/30 pl-3 text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-red-100 transition hover:text-white focus-outline sm:text-right"
-                >
-                  View Team Price Sheet
-                </a>
-              </div>
-            </div>
-
-            <div className="xl:pt-0">
-              <div className="relative mx-auto aspect-[2940/1364] w-full max-w-[42rem] overflow-hidden rounded-none border border-white/10 bg-black shadow-[0_18px_50px_rgba(0,0,0,0.36)] xl:ml-auto 2xl:max-w-[48rem]">
-                <Image
-                  src="/images/mmpt-platform-coach-login-preview.png"
-                  alt="Movement Medicine Performance Platform sign-in screen with athlete management system features"
-                  fill
-                  sizes="(min-width: 1536px) 48rem, (min-width: 1280px) 42rem, 100vw"
-                  className="object-cover object-center"
-                />
-                <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/5" />
-              </div>
-            </div>
+      <section id="team-assessments" className="section-shell team-assessments">
+        <div>
+          <p className="kicker">Team Assessments</p>
+          <h2 className="mt-2 heading">Baseball movement testing for teams</h2>
+          <p className="mt-4 text-zinc-300">
+            Schedule your roster together at team rates. We test each player’s mobility,
+            strength and power, then identify priorities for training and arm care.
+          </p>
+          <p className="mt-3 text-zinc-300">
+            Coaches can review results and track each player’s progress on the MMPT performance platform.
+          </p>
+          <div className="assessment-actions">
+            <TrackedLink
+              href="/contact#book"
+              intent="team_assessment_contact"
+              label="Request Team Assessment"
+              className="brand-button brand-button-primary focus-outline"
+            >
+              Request Team Assessment
+            </TrackedLink>
+            <a
+              href={teamAssessmentEmailHref}
+              className="pill focus-outline"
+            >
+              Email Team Pricing
+            </a>
+            <a
+              href="/files/movement-performance-app-team-price-sheet.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center text-sm text-[var(--accent)] hover:underline"
+            >
+              View Team Price Sheet
+            </a>
           </div>
         </div>
+
+        <Image
+          src="/images/mmpt-platform-coach-login-preview.png"
+          alt="MMPT platform sign-in for coaches"
+          width={2940}
+          height={1364}
+          sizes="(min-width: 1024px) 45vw, 100vw"
+        />
       </section>
 
       <ServiceDetailSections />
@@ -168,12 +132,12 @@ export default function ServicesPage() {
       <ConversionBand
         kicker="Need help choosing?"
         title="Not sure which service is the right fit?"
-        copy="Tell us what you are working through and Movement Medicine will help guide the best-fit service, schedule, or next step."
+        copy="Tell us what you want to work on and we’ll help you choose an appointment."
         actions={
           <>
             <Link
               href="/contact"
-              className="pill h-10 px-4 py-0 text-[0.66rem] tracking-[0.12em] focus-outline"
+              className="pill focus-outline"
             >
               Share Your Goals
             </Link>
@@ -181,7 +145,6 @@ export default function ServicesPage() {
               href={bookingUrl}
               intent="services_bottom_booking"
               label="Book From Services"
-              className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
             >
               Book Now
             </TrackedLink>

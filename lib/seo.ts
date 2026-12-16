@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 
 export const siteUrl = "https://www.mmptperformance.com";
-export const siteName = "Movement Medicine Performance & PT";
+export const siteName = "Movement Performance and Sports Medicine";
 export const organizationName = "Movement Medicine Physical Therapy, LLC";
 export const defaultOgImage = "/images/home-hero.jpeg";
 export const defaultDescription =
-  "Sports physical therapy, baseball rehab, athlete movement assessment, strength and power testing, and return-to-throwing support in Atlanta.";
+  "Atlanta baseball performance training and injury rehab at MMPT. Explore movement testing, sports physical therapy, arm care and return-to-throwing support.";
 export const displayPhone = "(770) 298-5893";
 export const phoneNumber = "+1-770-298-5893";
 export const mapUrl =
@@ -56,10 +56,10 @@ export function buildPageMetadata({
 }: BuildPageMetadataInput): Metadata {
   const url = absoluteUrl(path);
   const imageUrl = absoluteUrl(image);
-  const socialTitle = title.includes(siteName) ? title : `${title} | ${siteName}`;
+  const socialTitle = `${title} | MMPT`;
 
   return {
-    title,
+    title: { absolute: socialTitle },
     description,
     keywords,
     alternates: {
@@ -93,8 +93,9 @@ export const organizationJsonLd = {
   "@id": `${siteUrl}#organization`,
   name: siteName,
   legalName: organizationName,
+  alternateName: ["MMPT", "Movement Medicine Performance & PT"],
   url: siteUrl,
-  logo: absoluteUrl("/images/logo.jpeg"),
+  logo: absoluteUrl("/images/brand-logo.png"),
   telephone: phoneNumber,
   description: defaultDescription,
   address: businessAddress,
@@ -124,7 +125,8 @@ export const localBusinessJsonLd = {
   medicalSpecialty: ["Physical Therapy", "Sports Medicine"],
   knowsAbout: [
     "Sports physical therapy",
-    "Baseball rehab",
+    "Baseball injury rehabilitation",
+    "Baseball performance training",
     "Athlete movement assessment",
     "Strength and power testing",
     "Return-to-throwing programs",

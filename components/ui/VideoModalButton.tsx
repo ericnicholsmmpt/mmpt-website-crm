@@ -1,93 +1,56 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useRef, useState } from "react";
 
-type VideoModalButtonProps = {
-  label: string;
-  title: string;
-  videoId: string;
-  className?: string;
-};
-
-export default function VideoModalButton({
-  label,
-  title,
-  videoId,
-  className = "",
-}: VideoModalButtonProps) {
+export default function VideoModalButton({ hero = false }: { hero?: boolean }) {
+  const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    if (!open) {
-      return;
-    }
-
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-
-    function handleEscape(event: KeyboardEvent) {
-      if (event.key === "Escape") {
-        setOpen(false);
-      }
-    }
-
-    window.addEventListener("keydown", handleEscape);
-
-    return () => {
-      document.body.style.overflow = previousOverflow;
-      window.removeEventListener("keydown", handleEscape);
-    };
-  }, [open]);
+  const [failed, setFailed] = useState(false);
+  const title = "Baseball Movement Assessment";
+  const src = "/videos/assessment-video.mp4";
 
   return (
     <>
       <button
         type="button"
-        onClick={() => setOpen(true)}
-        className={`inline-flex h-10 items-center justify-center whitespace-nowrap rounded-xl border border-white/12 bg-white/[0.02] px-4 text-[0.68rem] font-semibold uppercase leading-none tracking-[0.12em] text-white transition hover:border-white/25 hover:bg-white/[0.05] focus-outline ${className}`}
+        aria-haspopup="dialog"
+        className={hero ? "assessment-watch" : "assessment-watch pill"}
+        onClick={() => {
+          setFailed(false);
+          setOpen(true);
+          dialog.current?.showModal();
+        }}
       >
-        {label}
+        <span className="play-icon">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16">
+            <path fill="currentColor" d="M3 1.9Q3 .6 4.3 1.3L15 8 4.3 14.7Q3 15.4 3 14.1Z" />
+          </svg>
+        </span>
+        Watch our assessment <span className="runtime">0:53</span>
       </button>
-
-      {open ? (
-        <div
-          className="fixed inset-0 z-[80] flex items-center justify-center bg-black/85 px-4 py-6 backdrop-blur-sm"
-          onClick={() => setOpen(false)}
-        >
-          <div
-            className="w-full max-w-4xl rounded-[1.25rem] border border-white/10 bg-black p-4 shadow-[0_18px_48px_rgba(0,0,0,0.45)] sm:p-5"
-            onClick={(event) => event.stopPropagation()}
-          >
-            <div className="mb-4 flex min-w-0 flex-wrap items-start justify-between gap-4">
-              <div className="min-w-0 flex-1">
-                <p className="kicker">Athlete Assessment</p>
-                <h3 className="mt-2 text-xl font-semibold heading sm:text-2xl">{title}</h3>
-              </div>
-              <button
-                type="button"
-                onClick={() => setOpen(false)}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/12 bg-white/[0.02] text-xl text-white transition hover:border-white/25 hover:bg-white/[0.05] focus-outline"
-                aria-label="Close video"
-              >
-                ×
-              </button>
-            </div>
-
-            <div className="overflow-hidden rounded-[1rem] border border-white/10 bg-black">
-              <div className="aspect-[9/16] max-h-[75vh] w-full sm:aspect-video">
-                <iframe
-                  className="h-full w-full"
-                  src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`}
-                  title={title}
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerPolicy="strict-origin-when-cross-origin"
-                  allowFullScreen
-                />
-              </div>
-            </div>
-          </div>
+      <dialog
+        ref={dialog}
+        className="assessment-dialog"
+        aria-label={title}
+        onClose={() => setOpen(false)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) dialog.current?.close();
+        }}
+      >
+        <div className="assessment-bar">
+          <strong>{title}</strong>
+          <button type="button" aria-label="Close video" onClick={() => dialog.current?.close()}>×</button>
         </div>
-      ) : null}
+        {open && (failed ? (
+          <p role="alert" className="p-4">
+            Playback failed. <a className="underline" href={src}>Open the video directly</a>
+          </p>
+        ) : (
+          <video aria-label={title} src={src} controls autoPlay playsInline onError={() => setFailed(true)}>
+            <track kind="captions" src="/videos/assessment.en.vtt" srcLang="en" label="English" />
+          </video>
+        ))}
+      </dialog>
     </>
   );
 }

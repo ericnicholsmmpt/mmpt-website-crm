@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import SectionIntro from "../ui/SectionIntro";
 import { TrackedLink } from "../ui/TrackedLink";
 
@@ -18,8 +19,15 @@ export default function ProofSection() {
     <section id="proof" className="section-shell">
       <SectionIntro
         kicker="Built by Athletes for Athletes"
-        title="Sports medicine care backed by objective testing, premium facilities, and data-proven systems."
-        copy="MMPT combines high-level clinical care, objective testing, and platform-guided programming to help athletes recover, perform, and return with confidence."
+        title="Baseball performance and injury rehab in Atlanta"
+        copy={
+          <>
+            Preparing for next season? Explore <Link href="/services/baseball-performance">baseball performance training</Link> built
+            around your strength and movement tests. Returning from an injury? Our
+            therapists provide <Link href="/services/baseball-injury-rehab">baseball injury rehab</Link> and
+            help you plan your return to throwing.
+          </>
+        }
       />
 
       <div className="mt-6 grid gap-4 lg:grid-cols-[1.18fr_0.82fr]">

@@ -33,29 +33,26 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
         <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
           <Link
             href="/"
-            className="focus-outline flex min-w-0 items-center gap-3 rounded-none"
+            aria-label="Movement Performance and Sports Medicine"
+            className="site-brand focus-outline"
           >
-            <div className="relative h-11 w-11 shrink-0 overflow-hidden sm:h-12 sm:w-12">
+            <div className="site-symbol">
               <Image
                 src="/images/brand-logo.png"
-                alt="Movement Medicine Performance icon"
+                alt=""
                 fill
                 sizes="48px"
                 className="object-contain"
               />
             </div>
-            <div className="min-w-0 max-w-[13rem] sm:max-w-[24rem]">
-              <p className="truncate text-[0.76rem] font-semibold leading-tight text-white sm:text-[0.88rem]">
-                Movement Medicine
-              </p>
-              <p className="mt-0.5 hidden text-[0.7rem] leading-tight text-zinc-400 sm:block">
-                Performance & Sports PT
-              </p>
+            <div className="site-wordmark">
+              <span>Movement Performance</span>
+              <span>and Sports Medicine</span>
             </div>
           </Link>
         </div>
 
-          <div className="hidden items-center gap-2.5 text-sm lg:flex">
+        <div className="desktop-links hidden items-center gap-2.5 text-sm min-[1120px]:flex">
           {primaryNav.map((item) => (
             <Link key={item.href} href={item.href} className={navLinkClass} aria-current={pathname === item.href ? "page" : undefined}>
               {item.label}
@@ -75,13 +72,13 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
             href="https://dashboard.mmptperformance.com/login"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex h-8 items-center justify-center rounded-none border border-white/12 bg-white/[0.015] px-3 py-0 text-[0.78rem] font-medium leading-none text-zinc-300 transition hover:border-white/24 hover:bg-white/[0.04] hover:text-white focus-outline"
+            className="client-login inline-flex h-8 items-center justify-center rounded-none border border-white/12 bg-white/[0.015] px-3 py-0 text-[0.78rem] font-medium leading-none text-zinc-300 transition hover:border-white/24 hover:bg-white/[0.04] hover:text-white focus-outline"
           >
             Client Login
           </a>
         </div>
 
-        <div className="shrink-0 flex items-center gap-2 lg:hidden">
+        <div className="shrink-0 flex items-center gap-2 min-[1120px]:hidden">
           <TrackedLink
             href={`${bookingUrl}&service=athlete_assessment`}
             intent="global_booking_mobile"
@@ -93,12 +90,13 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
 
           <button
             type="button"
+            aria-label="Menu"
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav"
             onClick={toggleMobileMenu}
             className="inline-flex items-center gap-2 rounded-none border border-white/16 bg-white/[0.02] px-3 py-2 text-sm font-medium text-white transition hover:border-white/28 hover:bg-white/[0.05] focus-outline"
           >
-            <span className="text-xs uppercase tracking-[0.12em]">Menu</span>
+            <span className="hidden min-[520px]:inline text-xs uppercase tracking-[0.12em]">Menu</span>
             <span className="flex flex-col gap-1">
               <span className="block h-px w-3 bg-white" />
               <span className="block h-px w-3 bg-white" />
@@ -109,8 +107,13 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
       </nav>
 
       {mobileOpen ? (
-        <div id="mobile-nav" className="border-t border-white/10 bg-[#111111] lg:hidden">
+        <div id="mobile-nav" className="border-t border-white/10 bg-[#111111] min-[1120px]:hidden">
           <div className="mx-auto grid w-full max-w-[1440px] gap-3 px-4 py-4 sm:px-7 lg:px-10">
+            <div className="min-[520px]:hidden">
+              <TrackedLink href={`${bookingUrl}&service=athlete_assessment`} intent="global_booking_mobile" label="Book Assessment Mobile" className="w-full">
+                Book assessment
+              </TrackedLink>
+            </div>
             {primaryNav.map((item) => (
               <Link
                 key={item.href}

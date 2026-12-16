@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import MarketingShell from "../../components/marketing/MarketingShell";
+import PageHero from "../../components/marketing/PageHero";
 import ConversionBand from "../../components/marketing/ConversionBand";
 import JsonLd from "../../components/seo/JsonLd";
 import SectionIntro from "../../components/ui/SectionIntro";
@@ -18,7 +19,7 @@ const LeadCaptureForm = dynamic(
 );
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Contact Movement Medicine Performance & PT in Atlanta",
+  title: "Atlanta Locations & Appointments",
   description:
     "Contact Movement Medicine in Atlanta to book sports physical therapy, baseball rehab, athlete assessment, strength and power testing, or return-to-throwing support.",
   path: "/contact",
@@ -38,21 +39,22 @@ export default function ContactPage() {
           { name: "Contact", path: "/contact" },
         ])}
       />
-      <h1 className="sr-only">Contact Movement Medicine</h1>
+      <PageHero
+        kicker="Contact MMPT"
+        title={<>Book a visit or <span>talk with our team.</span></>}
+        image="/images/facility-b.jpeg"
+        imageAlt="Treatment tables inside the MMPT clinic in Atlanta"
+        copy="Choose an appointment, call us or tell us what you’re working on. We’ll help you decide where to start."
+        actions={<a className="brand-button brand-button-primary" href="#book">Ask a question</a>}
+      />
 
       <section className="section-shell">
-        <SectionIntro
-          kicker="Contact paths"
-          title="Three clear ways to move forward."
-          copy="Choose the route that fits how ready you are to book, ask questions, or get help before deciding."
-        />
-        <div className="mt-7 grid gap-4 md:grid-cols-3">
+        <div className="grid gap-8 md:grid-cols-3">
           {contactMethods.map((method) => (
             <article
               key={method.title}
-              className="rounded-none border border-white/10 bg-black/60 p-5"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">
+              <p className="kicker">
                 {method.title}
               </p>
               <h2 className="mt-4 text-2xl font-semibold heading">{method.value}</h2>
@@ -87,21 +89,20 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <LeadCaptureForm source="contact_intent_form" />
+      <LeadCaptureForm source="contact_intent_form" home />
 
       <section id="locations" className="section-shell">
         <SectionIntro
           kicker="Location and access"
-          title="Serving Atlanta athletes through in-person partner facilities and hybrid support."
+          title="Our Atlanta locations"
           copy="MMPT serves local athletes at Maven Baseball Lab and The Hill while also supporting remote and hybrid care through the performance platform."
         />
-        <div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-7 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {contactLocationPoints.map((item) => (
             <article
               key={item.label}
-              className="rounded-none border border-white/10 bg-black/60 p-5"
             >
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">
+              <p className="kicker">
                 {item.label}
               </p>
               <p className="mt-4 whitespace-pre-line text-sm text-zinc-200 sm:text-base">
@@ -122,7 +123,6 @@ export default function ContactPage() {
               href={`${bookingUrl}&service=athlete_assessment`}
               intent="contact_assessment_booking"
               label="Book Assessment"
-              className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
             >
               Book Assessment
             </TrackedLink>
@@ -131,7 +131,6 @@ export default function ContactPage() {
               intent="contact_pt_booking"
               label="Book Sports PT"
               variant="ghost"
-              className="h-10 px-4 py-0 text-[0.66rem] leading-none tracking-[0.12em]"
             >
               Book Sports PT
             </TrackedLink>
