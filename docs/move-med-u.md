@@ -1,6 +1,6 @@
 # Move Med U
 
-The blog uses static Next.js pages. The mobile app opens the public library at
+The index and articles are static except for the throwing warm-up. The mobile app opens the public library at
 `https://www.mmptperformance.com/blog` on demand. Deploy the website and check
 that URL before releasing the mobile change. There is no separate app content store.
 
@@ -13,7 +13,7 @@ with descriptive alternative text. Only add an approved article to
 title, description, topic, author and estimated reading time. Keep private drafts
 outside the site. Existing Durable slugs include repeated hyphens. Preserve them.
 
-Run `npm run lint`, `npm run build` and `node --test tests/move-med-u.test.mjs`.
+Run `npm run lint`, `npm run build` and `node --experimental-strip-types --test tests/*.test.mjs` with Node 22 and the default local environment.
 Check navigation and article reading on a phone. Publish through the normal
 website deployment workflow. After launch, verify the former non-www URLs
 redirect to their matching www pages, submit the updated sitemap to Search
@@ -55,8 +55,24 @@ clips. Routine 2 uses the 0–90 degree Scap Angel.
 
 ## Dynamic Warm-up Prior to Throwing
 
-The single Warm-up/Activation session is a static copy of the active Platform
-template "Dynamic Precision Arm Care - Fixed Warm-up/Activation" used by
-Mobile for baseball. Preserve the order of the 11 pre_throw_band entries.
-Refresh the exercises, prescriptions and public video filenames together if
-the shared template changes. This article never queries athlete assignments.
+Edit the shared Warm-up/Activation template in Platform under Precision Arm Care.
+Production saves change the public exercise list in the same order, including
+sets, reps, load, rest and public exercise videos. The exercise library provides
+names and videos. Never put private information in these public fields. Notes,
+descriptions, athlete assignments and individual changes are excluded.
+
+When the throwing article opens, its server component requests the public
+Platform feed at https://dashboard.mmptperformance.com/api/public/warm-up-activation.
+Platform caches the response for up to 60 seconds. Reopen or refresh the
+article after an edit. There is no push to an open reader, polling or mobile
+release. The website needs no Platform keys. On failure readers see a short
+unavailable notice and can retry by reloading. If the active template has
+been withdrawn, the exercise section disappears. Exercises without a verified
+public clip still show their prescriptions without a play button.
+
+Local and Vercel preview builds use the article JSON as a fixture, never the
+production feed. Only the article introduction, educational copy, section
+labels and duration are editorial website content. The fixture's exercises
+do not override the live template. Deploy and verify the Platform feed before
+enabling this route in Production. The library, other articles, canonical URL
+and sitemap stay independent of the feed.

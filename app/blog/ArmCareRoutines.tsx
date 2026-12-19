@@ -1,3 +1,4 @@
+import { prescriptionFor, type Exercise } from "./publicWarmup";
 import VideoModalButton from "../../components/ui/VideoModalButton";
 
 const videoBase = "https://hmncqtdsgmabxkcaddza.supabase.co/storage/v1/object/public/exercise-videos/";
@@ -9,7 +10,7 @@ export type RoutineBlock = {
     duration?: string;
     groups: {
       label: string;
-      exercises: { name: string; sets: number; reps: string; video: string; load?: string }[];
+      exercises: Exercise[];
     }[];
   }[];
 };
@@ -23,18 +24,26 @@ export function ArmCareRoutines({ sessions }: RoutineBlock) {
         <div key={label} className="mu-block">
           <div className="mu-block-head">
             {single ? <h3>{label}</h3> : <h5>{label}</h5>}
-            <span>{duration && `${duration} · `}{exercises.length} exercises</span>
+            <span>{duration && `${duration} · `}{exercises.length} {exercises.length === 1 ? "exercise" : "exercises"}</span>
           </div>
           <ul>
-            {exercises.map(exercise => (
-              <li key={exercise.name}>
-                <VideoModalButton exercise={{
-                  title: exercise.name,
-                  src: videoBase + exercise.video,
-                  prescription: `Sets ${exercise.sets} • Reps ${exercise.reps}${exercise.load ? ` • Load ${exercise.load}` : ""}`,
-                }} />
-              </li>
-            ))}
+            {exercises.map((exercise, index) => {
+              const prescription = prescriptionFor(exercise);
+              return (
+                <li key={index}>
+                  {exercise.video ? (
+                    <VideoModalButton exercise={{
+                      title: exercise.name, src: videoBase + exercise.video, prescription,
+                    }} />
+                  ) : (
+                    <div className="mu-exercise">
+                      <strong>{exercise.name}</strong>
+                      {prescription && <span>{prescription}</span>}
+                    </div>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       ))}
