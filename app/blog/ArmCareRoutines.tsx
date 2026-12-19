@@ -6,14 +6,50 @@ export type RoutineBlock = {
   t: "routines";
   sessions: {
     name: string;
+    duration?: string;
     groups: {
       label: string;
-      exercises: { name: string; sets: number; reps: string; video: string }[];
+      exercises: { name: string; sets: number; reps: string; video: string; load?: string }[];
     }[];
   }[];
 };
 
 export function ArmCareRoutines({ sessions }: RoutineBlock) {
+  const single = sessions.length === 1;
+  const cards = sessions.map(({ name, duration, groups }, i) => (
+    <section key={name} className="mu-session" aria-label={name} id={single ? undefined : `arm-care-${i + 1}`}>
+      {!single && <h4>{name}</h4>}
+      {groups.map(({ label, exercises }) => (
+        <div key={label} className="mu-block">
+          <div className="mu-block-head">
+            {single ? <h3>{label}</h3> : <h5>{label}</h5>}
+            <span>{duration && `${duration} · `}{exercises.length} exercises</span>
+          </div>
+          <ul>
+            {exercises.map(exercise => (
+              <li key={exercise.name}>
+                <VideoModalButton exercise={{
+                  title: exercise.name,
+                  src: videoBase + exercise.video,
+                  prescription: `Sets ${exercise.sets} • Reps ${exercise.reps}${exercise.load ? ` • Load ${exercise.load}` : ""}`,
+                }} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  ));
+
+  if (single) {
+    return (
+      <div className="mu-sessions mu-single" id="warm-up-activation">
+        <h2>{sessions[0].name}</h2>
+        {cards}
+      </div>
+    );
+  }
+
   return (
     <fieldset className="mu-sessions" id="arm-care-routines">
       <legend>Arm care routines</legend>
@@ -24,30 +60,7 @@ export function ArmCareRoutines({ sessions }: RoutineBlock) {
           <span>{name}</span>
         </label>
       ))}
-      {sessions.map(({ name, groups }, i) => (
-        <section key={name} className="mu-session" aria-label={name} id={`arm-care-${i + 1}`}>
-          <h4>{name}</h4>
-          {groups.map(({ label, exercises }) => (
-            <div key={label} className="mu-block">
-              <div className="mu-block-head">
-                <h5>{label}</h5>
-                <span>{exercises.length} exercises</span>
-              </div>
-              <ul>
-                {exercises.map(exercise => (
-                  <li key={exercise.name}>
-                    <VideoModalButton exercise={{
-                      title: exercise.name,
-                      src: videoBase + exercise.video,
-                      prescription: `Sets ${exercise.sets} • Reps ${exercise.reps}`,
-                    }} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-        </section>
-      ))}
+      {cards}
     </fieldset>
   );
 }

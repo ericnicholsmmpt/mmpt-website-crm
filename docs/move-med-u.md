@@ -52,3 +52,11 @@ filename from the public exercise-videos bucket on each exercise. The shared
 video dialog mounts the selected MP4 on demand. No athlete data, logged-in
 session or access token is used. Verify the title, range and playback for new
 clips. Routine 2 uses the 0–90 degree Scap Angel.
+
+## Dynamic Warm-up Prior to Throwing
+
+The single Warm-up/Activation session is a static copy of the active Platform
+template "Dynamic Precision Arm Care - Fixed Warm-up/Activation" used by
+Mobile for baseball. Preserve the order of the 11 pre_throw_band entries.
+Refresh the exercises, prescriptions and public video filenames together if
+the shared template changes. This article never queries athlete assignments.
