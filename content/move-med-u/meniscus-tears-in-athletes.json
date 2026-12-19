@@ -1,0 +1,711 @@
+[
+  {
+    "t": "p",
+    "c": [
+      "Meniscus tears are among the most common knee injuries in athletes, affecting everyone from youth players to professionals. Whether caused by acute trauma or chronic wear, a meniscus tear can significantly impair movement, limit performance, and—if not properly addressed—lead to long-term joint issues like arthritis. Fortunately, most athletes can return to full activity with appropriate treatment and rehabilitation."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Frequency and Risk Factors in Sport"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Meniscus injuries account for 15–20% of all knee injuries in athletes and are especially prevalent in sports that involve cutting, pivoting, or squatting—including baseball, football, soccer, and basketball (Majewski et al., 2006)."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Common risk factors include:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Sudden directional changes (common during baserunning or fielding)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Deep knee flexion under load (e.g., catching position)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Previous ACL injury or surgery"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Age-related degeneration (especially >30 years old)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Inadequate lower limb strength and joint stability"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "In baseball, meniscus tears often occur in fielders and catchers, due to prolonged squatting and rapid lateral movement."
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "What Is the Meniscus and How Does It Tear?"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "The meniscus is a wedge-shaped piece of cartilage in the knee that acts as a:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Shock absorber"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Stabilizer"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Load distributor"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Each knee has a medial and lateral meniscus, which can tear in a variety of ways:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Longitudinal (vertical)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Radial"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Horizontal cleavage"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Flap or bucket handle tear",
+          {
+            "t": "br",
+            "c": []
+          },
+          "Tears can be traumatic (acute) or degenerative (chronic)."
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Signs and Symptoms"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Symptoms vary depending on tear type and severity, but common signs include:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Sharp, localized pain along the joint line (especially medial or lateral)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Swelling, often within 24 hours after injury"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Clicking, catching, or locking sensations"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain with squatting, twisting, or pivoting"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Reduced range of motion"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Knee giving way or instability during movement",
+          {
+            "t": "br",
+            "c": []
+          },
+          "In some cases, athletes report a \"pop\" at the time of injury, followed by increasing stiffness and swelling."
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Diagnosis and Imaging"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "A sports medicine PT will evaluate:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Joint line tenderness"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Positive Clinical Special Tests, McMurray or Thessaly test"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Functional limitations in weight-bearing and dynamic movements"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "MRI is the gold standard for confirming:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Tear location (medial vs. lateral)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Tear type and size"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Associated injuries (e.g., ACL or chondral damage)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Treatment Options"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Non-Surgical (Conservative) Management"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Appropriate for:"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Small, stable tears"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Tears in vascular (outer 1/3) zone"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Degenerative tears with minimal mechanical symptoms "
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Conservative treatment includes:"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Relative rest and activity modification"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ice and NSAIDs as needed"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Physical therapy to restore quad, hamstring, and glute strength"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Neuromuscular re-education to improve knee control"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Sport-specific drills to reintroduce cutting/pivoting movements",
+          {
+            "t": "br",
+            "c": []
+          },
+          "Return to sport typically occurs within 4–8 weeks, depending on symptom resolution."
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Surgical Options"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "If conservative treatment fails—or in cases of mechanical symptoms (locking, catching) or large/unstable tears—surgery may be recommended."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "1. Meniscus Repair"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Preserves meniscus"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Requires longer rehab (typically 4–6 months)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Best for younger athletes, and tears in vascular zone",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "2. Partial Meniscectomy"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Removes damaged portion of meniscus"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Shorter recovery time (typically 4–8 weeks)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "May accelerate joint degeneration over time",
+          {
+            "t": "br",
+            "c": []
+          },
+          "A 2012 study by Stein et al. found that younger athletes undergoing meniscus repair had higher return-to-sport rates and better long-term knee function than those undergoing meniscectomy."
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Return to Sport Timelines"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Conservative Rehab/PT: 4–8 weeks",
+      {
+        "t": "br",
+        "c": []
+      },
+      "Partial Meniscectomy: 4–6 weeks",
+      {
+        "t": "br",
+        "c": []
+      },
+      "Meniscus Repair: 4–6 months"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Factors influencing return:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Tear type and location"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Surgical procedure"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Athlete’s sport and position demands"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Adherence to rehab protocol"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "A 2018 meta-analysis by Eberbach et al. showed >85% return-to-sport rate after meniscus repair among competitive athletes.",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Risk of Recurrence and Long-Term Outlook",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Incomplete healing after repair (especially if returning too early)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Early-onset osteoarthritis after meniscectomy"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Recurrent instability or pain with aggressive cutting/pivoting sports"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Protective strategies:"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Emphasize posterior chain and quad strength"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Maintain hip and ankle mobility to reduce rotational knee stress"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Avoid overloading the knee in deep flexion or poor mechanics"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Monitor for early signs of overload in high-volume athletes (especially catchers)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Prevention Strategies"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Incorporate dynamic warm-ups and prehab routines"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Focus on single-leg control (e.g., split squats, hops, lateral bounds)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Address glute and hamstring imbalances"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Limit excessive deep squatting during fatigue"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Encourage cross-training and seasonal breaks for youth athletes"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Summary"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Meniscus tears are highly treatable injuries when properly diagnosed and managed. Whether treated conservatively or surgically, structured rehabilitation and gradual return to sport are essential to prevent reinjury and preserve long-term knee health."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "In athletes, especially field players and catchers, a strong lower kinetic chain and dynamic movement control can make the difference between a setback and a comeback."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "References"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "1. Majewski M, et al. (2006). Epidemiology of athletic knee injuries: A 10-year study. Knee, 13(3): 184–188.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "2. Stein T, et al. (2012). Long-term outcome after arthroscopic meniscal repair versus arthroscopic partial meniscectomy for traumatic meniscal tears. American Journal of Sports Medicine, 38(8): 1542–1548.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "3. Eberbach H, et al. (2018). Sports performance after meniscal repair vs. meniscectomy: A meta-analysis. Knee Surgery, Sports Traumatology, Arthroscopy, 26(3): 854–863.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "4. Logerstedt D, et al. (2010). Rehabilitation following meniscal repair: a systematic review. Journal of Orthopaedic & Sports Physical Therapy, 40(3): 166–173.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "5. Fairbank TJ. (1948). Knee joint changes after meniscectomy. Journal of Bone and Joint Surgery, 30B(4): 664–670."
+    ]
+  }
+]

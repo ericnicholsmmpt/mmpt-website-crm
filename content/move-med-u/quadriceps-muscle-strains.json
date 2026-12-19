@@ -1,0 +1,788 @@
+[
+  {
+    "t": "p",
+    "c": [
+      "Quadriceps muscle strains are one of the most common lower body soft tissue injuries in sports that involve sprinting, decelerating, and kicking—like baseball, soccer, and football. Whether it occurs during a sudden burst out of the batter’s box or when sprinting to field a ball, a quad strain can sideline athletes for weeks if not managed properly."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Understanding the mechanism, rehabilitation, and return-to-play criteria is essential to ensure safe and complete recovery."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "What Is a Quad Strain?"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "The quadriceps femoris is a group of four muscles on the front of the thigh:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Rectus femoris "
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Vastus lateralis"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Vastus medialis"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Vastus intermedius"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      "A strain occurs when one of these muscles is overstretched or forcibly contracted, leading to microscopic tearing or, in more severe cases, partial or complete rupture."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Frequency and Risk Factors in Sport",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Quadriceps injuries account for 10–30% of all lower extremity muscle injuries in field and court sports, with the rectus femoris being the most commonly injured muscle in the group (Cross et al., 2004)."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Risk factors include:",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Sudden sprinting or kicking motions"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Eccentric overload during deceleration"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Muscle imbalances or previous quad strain"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Fatigue or poor warm-up"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Inadequate recovery between games or practices"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      "In baseball, quad strains are often seen in outfielders, baserunners, and catchers during explosive movements."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Signs and Symptoms",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Athletes with a quad strain may experience:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Sudden sharp or pulling pain in the front of the thigh"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain with sprinting, jumping, or kicking"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Swelling or bruising within 24–48 hours"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Tenderness to palpation along the muscle belly"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Weakness or stiffness with active knee extension"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Visible defect in severe or high-grade tears"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Diagnosis and Imaging",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Diagnosis is primarily clinical:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Palpation identifies tenderness and possible muscle gap"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Active and passive range of motion testing"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Resisted knee extension reproduces pain and weakness"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ultrasound or MRI may be used to confirm:"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Muscle involved (typically rectus femoris)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Location (primarily muscle belly) "
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Grade I (mild)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Small number of fibers torn, minimal strength loss",
+          {
+            "t": "br",
+            "c": []
+          },
+          " Return: 1–2 weeks"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Grade II (moderate)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Partial tear with noticeable strength loss, moderate pain",
+          {
+            "t": "br",
+            "c": []
+          },
+          " Return: 3–6 weeks"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Grade III (severe)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Complete rupture or near-complete tear",
+          {
+            "t": "br",
+            "c": []
+          },
+          " Return: 8+ weeks, possible surgical referral"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Treatment and Rehab Process "
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 1: Acute Management (0–5 Days)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Rest and activity modification (no running, sprinting)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ice and compression"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Gentle pain-free range of motion (heel slides, quad sets)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Avoid stretching the quad in this phase"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Phase 2: Controlled Mobility and Isometrics (5–14 Days)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Begin isometric quad contractions"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Light open-chain exercises (SLR, wall sits)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Gentle stretching if tolerated"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain-free stationary bike or pool work for aerobic maintenance"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Phase 3: Strength & Load Tolerance (2–4 Weeks)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Progress to concentric and eccentric strengthening (knee extensions, step-ups)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Hip and core integration (e.g., glute bridges, clamshells)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Low-speed agility drills (ladder drills, cone steps)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Phase 4: Dynamic Loading & Return to Sport (4–6+ Weeks)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Introduce sprint mechanics, high-speed eccentrics (Nordics, resisted eccentrics)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Plyometrics and reactive drills"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Full field sprinting and position-specific movement"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Gradual reintegration into practice or game-speed tasks"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      "Return to Sport Criteria",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Athletes should meet all of the following:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Full, pain-free range of motion"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Strength within 90–95% of contralateral leg (we measure this with forceplate technology)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Less than 5% assymetry on all Forceplate tests"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Completion of sprinting, deceleration, and agility drills without pain"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "No soreness 24 hours after high-intensity training"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Athlete confidence in speed and power"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Risk of Recurrence and Prevention",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Common causes of reinjury:"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Incomplete strength recovery"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Premature return to sprinting"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ignoring pain during sprint work"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Poor eccentric load tolerance"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Prevention strategies:"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Include eccentric-focused quad strengthening (e.g., reverse Nordic curl)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Maintain hip and core strength"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Warm-up with dynamic movements and activation drills"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Avoid spikes in sprint volume or intensity"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Use GPS or workload monitoring in team settings"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Summary"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Quadriceps strains are a preventable and highly treatable soft tissue injury when diagnosed ",
+      {
+        "t": "span",
+        "c": [
+          "early"
+        ]
+      },
+      " and managed progressively. The key to safe return isn’t just absence of pain; it is restored strength, load tolerance, and movement confidence."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Structured rehab, regular re-testing, and progressive loading are the athlete’s best defense against recurrence."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "References"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "1. Cross MJ, et al. (2004). Acute muscle strains in sport: Aetiology, clinical features, and management. Sports Medicine, 34(10): 793–809."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "2. van der Made AD, et al. (2016). Return to play after thigh muscle injury in elite football players: A systematic review. BMJ Open Sport & Exercise Medicine, 2(1): e000086."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "3. Reurink G, et al. (2014). MRI observations at return to play of clinically recovered hamstring injuries. British Journal of Sports Medicine, 48(18): 1370–1376."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "4. Askling CM, et al. (2013). Acute first-time hamstring strains during high-speed running: A comparison of two rehabilitation protocols. British Journal of Sports Medicine, 47(15): 953–959."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "5. Mendiguchia J, et al. (2012). The use of MRI to evaluate the effects of injury prevention programs on muscle injury risk. International Journal of Sports Medicine, 33(7): 594–602."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  }
+]

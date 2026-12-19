@@ -1,0 +1,567 @@
+[
+  {
+    "t": "p",
+    "c": [
+      "Shoulder subluxations are common in baseball players who dive into bases or make diving plays in the field, particularly when the shoulder is forced into extension, abduction, and external rotation. While not a full dislocation, subluxations can still damage stabilizing structures of the shoulder, including the capsule, labrum, and rotator cuff."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Dislocation: Shoulder pops out and requires relocation by a trained professional "
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Subluxation: Shoulde pops out and pops back in "
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Early diagnosis, stabilization, and a structured return-to-throwing plan are critical to avoid recurrence and long-term instability."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "What Is a Shoulder Subluxation?",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "A subluxation is a partial dislocation where the humeral head slips partially out of the glenoid but reduces (returns to place) spontaneously."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "In baseball, this often occurs:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "When diving head-first into a base"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "On a fully extended arm reaching for a ball"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "From posterior or inferior force vectors (i.e., diving with arm outstretched)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "This can stretch or tear:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Glenohumeral joint capsule"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Anterior labrum"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Rotator cuff stabilizers"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Humeral head cartilage",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Clinical Presentation",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "chart",
+    "title": "Clinical presentation",
+    "kind": "pair",
+    "columns": [
+      "Symptom",
+      "Description"
+    ],
+    "rows": [
+      [
+        "Sudden shoulder pain",
+        "Usually with a diving or hyperextension trauma"
+      ],
+      [
+        "Feeling of shoulder “slipping out”",
+        "May be audible “pop” or sense of giving way"
+      ],
+      [
+        "Weakness and apprehension",
+        "Especially with overhead motion or cocking"
+      ],
+      [
+        "Tenderness or guarding",
+        "Common around anterior and posterior joint"
+      ],
+      [
+        "Limited ROM",
+        "May have capsular tightness or apprehension"
+      ],
+      [
+        "Pain during throwing",
+        "Especially late cocking and early acceleration"
+      ]
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Imaging",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "X-ray: Often normal (rule out fracture or Hill-Sachs lesion)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "MRI (or MRA): Best for evaluating labral or capsular injury, especially if pain persists >2–3 weeks",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Non-Operative Rehabilitation Protocol",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "(For athletes without gross instability or labral tear requiring surgery)"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 1: Acute Protection & Pain Reduction (Week 0–2)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goals: Decrease inflammation, protect structures, begin gentle activation"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Sling for comfort (≤1 week)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Modalities: Ice, laser therapy (6–8 J/cm²), e-stim as needed"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Submaximal isometrics: ER/IR, abduction, flexion, extension"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Scapular control drills: serratus punches, scap squeezes"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Avoid abduction + ER positions (dislocation vector)",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 2: Mobility & Stability (Week 2–4)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goals: Regain ROM, begin dynamic stabilization"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "PROM → AAROM → AROM"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Begin rhythmic stabilization drills (supine and seated)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Scapular retraction and upward rotation strengthening"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Resistance band ER/IR in neutral and slight abduction"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Initiate core stability and kinetic chain integration",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 3: Strengthening & Neuromuscular Control (Week 4–6+)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goals: Restore shoulder strength, overhead tolerance"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Full RTC strengthening (ER/IR, scaption, prone rows)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Closed chain stability (wall walks, ball on wall)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Plyometric drills: chest pass, side throws"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Begin light overhead work (modified throwing motion with towel or plyoball)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Posterior shoulder mobility (sleeper stretch, cross-body stretch)",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 4: Return-to-Throwing Progression (Week 6–10+)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goals: Return to sport-specific demands"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Initiate return-to-throwing program (see checklist below)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Integrate core and lower body strength: med ball slams, rotational throws"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Continue shoulder endurance work (higher volume RTC, deceleration drills)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ensure overhead mechanics normalized and pain-free"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Position-specific drills: throwing from knees, simulated dives",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Return-to-Throwing Timeline (General Guidelines)",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "chart",
+    "title": "Timeline to throwing",
+    "kind": "pair",
+    "columns": [
+      "Injury Severity",
+      "Timeline to Throwing"
+    ],
+    "rows": [
+      [
+        "Mild (no labral involvement)",
+        "Begin light throwing at 4–6 weeks"
+      ],
+      [
+        "Moderate (labrum irritation, capsular laxity)",
+        "Begin at 6–8 weeks"
+      ],
+      [
+        "Recurrent or high apprehension",
+        "May require 10–12 weeks or longer, consider surgical evaluation"
+      ]
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Return-to-Throwing Checklist",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Full, pain-free ROM (especially ER at 90°)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "90–95% strength in rotator cuff and scapular muscles"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "No apprehension with overhead or diving motion"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Successful completion of towel and plyo-ball drills"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Negative sulcus sign and anterior apprehension test"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain-free catch/throw progressions (short toss → long toss)",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "References"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "1. Owens BD, et al. Shoulder instability in young athletes. Am J Sports Med. 2010.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "2. Wilk KE, Arrigo CA. Rehabilitation of the overhead athlete’s shoulder. Clin Sports Med. 2011.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "3. Dines JS, et al. Glenohumeral instability in throwing athletes. J Bone Joint Surg Am. 2015.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "4. Burkhart SS, Morgan CD. The peel-back mechanism. Arthroscopy. 2001.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "5. Ellenbecker TS, et al. Rehabilitation following first-time shoulder subluxation. NSCA Performance Training Journal. 2009."
+    ]
+  }
+]
