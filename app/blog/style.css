@@ -202,7 +202,8 @@
   align-items:center;gap:4px 8px;width:100%;padding:12px 0;background:none;border:0;
   text-align:left;font:inherit;cursor:pointer;border-radius:4px;
 }
-.mu-exercise:hover strong {text-decoration:underline;text-underline-offset:3px}
+div.mu-exercise {grid-template-columns:1fr;cursor:default}
+button.mu-exercise:hover strong {text-decoration:underline;text-underline-offset:3px}
 .mu-exercise:focus-visible {outline:2px solid var(--red,#ff3c48);outline-offset:3px}
 .mu-player {inset:0;max-width:94vw;margin:auto;overscroll-behavior:contain}
 .mu-player .assessment-bar strong {font-size:14px;line-height:1.25;overflow-wrap:anywhere}

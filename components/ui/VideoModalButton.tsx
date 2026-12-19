@@ -19,7 +19,7 @@ export default function VideoModalButton({ hero = false, exercise }: VideoProps)
       <button
         type="button"
         aria-haspopup="dialog"
-        aria-label={exercise ? `Play ${title} exercise video, ${exercise.prescription}` : undefined}
+        aria-label={exercise ? `Play ${title} exercise video${exercise.prescription ? ", " + exercise.prescription : ""}` : undefined}
         className={exercise ? "mu-exercise" : hero ? "assessment-watch" : "assessment-watch pill"}
         onClick={() => {
           setFailed(false);
@@ -34,7 +34,7 @@ export default function VideoModalButton({ hero = false, exercise }: VideoProps)
               <circle cx="9" cy="9" r="9" fill="#D62F45" />
               <path d="M7 5L13 9L7 13Z" fill="#FFF6F7" />
             </svg>
-            <span>{exercise.prescription}</span>
+            {exercise.prescription && <span>{exercise.prescription}</span>}
           </>
         ) : <>
         <span className="play-icon">
