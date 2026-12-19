@@ -78,6 +78,7 @@ test("the arm care article includes both routines in the static page", () => {
   assert.equal((html.match(/type="radio"/g) ?? []).length, 2);
   assert.match(html, /<h3>Warm-Up<\/h3>/);
   assert.equal((html.match(/class="mu-exercise"/g) ?? []).length, 16);
+  assert.equal((html.match(/<span>Sets 3 • Reps 10–15<\/span>/g) ?? []).length, 10);
   assert.doesNotMatch(html, /<video[ >]/);
   assert.match(html, /<strong>D1 Flexion<\/strong>.*<strong>D2 Flexion<\/strong>/s);
 });
