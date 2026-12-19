@@ -2,13 +2,102 @@
   {
     "t": "p",
     "c": [
-      "Baseball is a sport that demands precision, strength, and agility. Whether you're a seasoned pitcher or a casual player, the significance of a proper warm-up routine cannot be overstated. One key aspect of preparing your body for the physical demands of throwing a baseball is a dynamic warm-up. In this blog post, we'll explore why a dynamic warm-up is crucial and how it can enhance performance while minimizing the risk of injuries."
+      "Before your first throw, start with four band exercises, then move through rotations, lunges and jumps. Tap an exercise to watch the same demonstration you’ll find in the MMPT app."
     ]
   },
   {
-    "t": "p",
+    "t": "routines",
+    "sessions": [
+      {
+        "name": "Warm-up/Activation",
+        "duration": "5–8 min",
+        "groups": [
+          {
+            "label": "Before You Train",
+            "exercises": [
+              {
+                "name": "Dynamic Pec",
+                "sets": 1,
+                "reps": "10–15",
+                "video": "dynamic_pec_v2.mp4",
+                "load": "Light/medium band"
+              },
+              {
+                "name": "Dynamic Scap",
+                "sets": 1,
+                "reps": "10–15",
+                "video": "dynamic_scap_v2.mp4",
+                "load": "Light band"
+              },
+              {
+                "name": "Band ER 90/90",
+                "sets": 1,
+                "reps": "10–15",
+                "video": "band_er_90_90_v2.mp4",
+                "load": "Light/medium band"
+              },
+              {
+                "name": "Band IR 90/90",
+                "sets": 1,
+                "reps": "10–15",
+                "video": "band_ir_90_90_v2.mp4",
+                "load": "Light band"
+              },
+              {
+                "name": "1/2 Kneel Thoracic Rotation @ Wall",
+                "sets": 1,
+                "reps": "6–8 each side",
+                "video": "1_2_kneel_thoracic_rotation_wall_v2.mp4",
+                "load": "Bodyweight"
+              },
+              {
+                "name": "MB Lunge and Twist",
+                "sets": 1,
+                "reps": "6–8 each side",
+                "video": "mb_lunge_and_twist_v2.mp4",
+                "load": "Medicine ball or arms crossed"
+              },
+              {
+                "name": "Reverse Lunge with OH reach",
+                "sets": 1,
+                "reps": "6–8 each side",
+                "video": "reverse_lunge_with_oh_reach_v2.mp4",
+                "load": "Medicine ball or hands overhead"
+              },
+              {
+                "name": "SL Reach to RDL Toe Touch",
+                "sets": 1,
+                "reps": "6–8 each side",
+                "video": "sl_reach_to_rdl_toe_touch_v2.mp4"
+              },
+              {
+                "name": "Standing Hip Switches",
+                "sets": 1,
+                "reps": "6–8 each side",
+                "video": "standing_hip_switches_v2.mp4"
+              },
+              {
+                "name": "Diagonal Bounds",
+                "sets": 1,
+                "reps": "6–8 each side",
+                "video": "diagonal_bounds_v2.mp4"
+              },
+              {
+                "name": "Two Step Skater Jump",
+                "sets": 1,
+                "reps": "6–8 each side",
+                "video": "two_step_skater_jump_v2.mp4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h2",
     "c": [
-      "Understanding the Dynamics of a Dynamic Warm-Up:"
+      "What makes a warm-up dynamic?"
     ]
   },
   {
@@ -18,191 +107,69 @@
     ]
   },
   {
-    "t": "p",
+    "t": "h2",
     "c": [
-      "Key Benefits of a Dynamic Warm-Up Before Throwing:"
+      "Why warm up before throwing?"
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Increased Blood Flow"
     ]
   },
   {
     "t": "p",
     "c": [
-      "1. **Increased Blood Flow:**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - A dynamic warm-up gets your heart pumping and increases blood flow to your muscles. This, in turn, delivers oxygen and nutrients, preparing your body for the demands of throwing a baseball."
+      "A dynamic warm-up gets your heart pumping and increases blood flow to your muscles. This, in turn, delivers oxygen and nutrients, preparing your body for the demands of throwing a baseball."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Enhanced Flexibility and Range of Motion"
     ]
   },
   {
     "t": "p",
     "c": [
-      "2. **Enhanced Flexibility and Range of Motion:**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Dynamic stretches promote flexibility by actively engaging muscles and joints through their full range of motion. This is crucial for the intricate and dynamic movements involved in throwing, helping prevent strains and injuries."
+      "Dynamic stretches promote flexibility by actively engaging muscles and joints through their full range of motion. This is crucial for the intricate and dynamic movements involved in throwing, helping prevent strains and injuries."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Activation of Specific Muscle Groups"
     ]
   },
   {
     "t": "p",
     "c": [
-      "3. **Activation of Specific Muscle Groups:**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Throwing a baseball requires the coordinated effort of various muscle groups, including the shoulder, core, and lower body. A dynamic warm-up targets these specific areas, activating the muscles needed for pitching, ensuring they are ready for action."
+      "Throwing a baseball requires the coordinated effort of various muscle groups, including the shoulder, core, and lower body. A dynamic warm-up targets these specific areas, activating the muscles needed for pitching, ensuring they are ready for action."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Improved Neuromuscular Coordination"
     ]
   },
   {
     "t": "p",
     "c": [
-      "4. **Improved Neuromuscular Coordination:**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Dynamic warm-ups involve functional movements that mimic the actions required during gameplay. This helps improve neuromuscular coordination, enhancing the connection between your nervous system and muscles, ultimately leading to more precise and controlled throws."
+      "Dynamic warm-ups involve functional movements that mimic the actions required during gameplay. This helps improve neuromuscular coordination, enhancing the connection between your nervous system and muscles, ultimately leading to more precise and controlled throws."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Injury Prevention"
     ]
   },
   {
     "t": "p",
     "c": [
-      "5. **Injury Prevention:**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Perhaps the most significant benefit of a dynamic warm-up is its role in injury prevention. By preparing your body for the stresses of throwing, you reduce the risk of muscle strains, ligament injuries, and other common issues associated with insufficient warm-up routines."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "Sample of my favorite Resistance Band Dynamic Warm-Up Routine for Baseball Players:"
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "1. **Jumping Jacks/Jump Rope (2 minutes):**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Boosts heart rate and warms up the entire body."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "2. **Shoulder Rows: (2x10-15reps)**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Targets the shoulder muscles and promotes flexibility."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "3. **Band Resisted T:(2x10-15reps)**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Targets scapular retractors, posterior deltoid, and posterior rotator cuff."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "4. **Band Resisted External Rotation (Elbows at side and at 90 degrees of Abduction:(2x10-15reps)**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Engages the posterior deltoid, posterior rotator cuff, and Scapular stabilizers."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "5. **Band Resisted Internal Rotation (90/90 position and Elbow in front of shoulder):(2x10-15reps)**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Activates the internal rotators and scapuar stabilizers."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "6. **Band Resisted Fly Trap:(2x10-15reps)**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Activates the lower, middle, and upper trapezius muscles."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "7. **Band Resisted Bear Hug:(2x10-15reps)**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Activates the serratus anterior and scapular upward rotators."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "8. **Band Resisted Shoulder Flexion and Abduction:(2x10-15reps)**",
-      {
-        "t": "br",
-        "c": []
-      },
-      "   - Activates the anterior and middle deltoid. "
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "**Video demonstrations are posted on our Instagram account. @movement.medicine.pt**"
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "Conclusion:"
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "In the world of baseball, preparation is key. A dynamic warm-up is a fundamental step in readying your body for the physical demands of throwing a baseball. By incorporating dynamic stretches and movements into your pre-game routine, you not only enhance your performance on the field but also reduce the risk of injuries that could sideline you. So, before you step onto the pitcher's mound, take the time to warm up dynamically – your body will thank you, and your throws will be all the more powerful and accurate."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "Don't forget about your core and lower half. More to come in our next post. "
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "br",
-        "c": []
-      }
+      "Perhaps the most significant benefit of a dynamic warm-up is its role in injury prevention. By preparing your body for the stresses of throwing, you reduce the risk of muscle strains, ligament injuries, and other common issues associated with insufficient warm-up routines."
     ]
   }
 ]
