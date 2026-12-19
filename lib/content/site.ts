@@ -5,6 +5,7 @@ export const primaryNav = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
   { label: "Teams", href: "/services#team-assessments" },
+  { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },
   { label: "Our Team", href: "/team" },
   { label: "Contact", href: "/contact" },

@@ -1,0 +1,649 @@
+[
+  {
+    "t": "p",
+    "c": [
+      "In baseball, particularly among pitchers, the elbow undergoes tremendous stress during the throwing motion. One common soft tissue injury that can sideline throwers is a flexor-pronator mass strain—an injury to the group of muscles responsible for stabilizing the elbow and assisting in wrist and finger flexion. Recognizing and properly managing these strains is crucial for ensuring a full recovery and minimizing time away from the field."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Frequency and Risk Factors in Baseball"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "Elbow flexor-pronator mass injuries are increasingly recognized among throwing athletes, particularly in high school, collegiate, and professional pitchers. In MLB, flexor-pronator injuries account for 8–10% of all elbow injuries (Erickson et al., 2016)."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Risk factors include:"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "High pitch counts and velocity: Increased force generation stresses the medial elbow."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Poor throwing mechanics: Excessive valgus stress during late cocking and acceleration phases."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Previous UCL (ulnar collateral ligament) injury: Flexor mass strain may coexist with or compensate for UCL weakness."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Fatigue and inadequate recovery: Tired muscles are less able to absorb and dissipate throwing forces."
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      "A 2014 study in The American Journal of Sports Medicine noted that flexor-pronator injuries are often seen in pitchers who throw high percentages of breaking balls and cutters."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "What Is a Flexor-Pronator Mass Strain?"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "The flexor-pronator mass consists of muscles originating at the medial epicondyle of the elbow, including: "
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Flexor carpi radialis"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Flexor carpi ulnaris"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Palmaris longus"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Flexor digitorum superficialis"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pronator teres"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "These muscles help stabilize the elbow against valgus forces during throwing. A strain occurs when these muscles or their tendons are overloaded or torn, typically during the acceleration phase of throwing."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Signs and Symptoms"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "Key symptoms of a flexor mass strain include:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Sharp pain at the medial elbow, especially during throwing"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Painful gripping or resisted wrist flexion/pronation"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Swelling or localized tenderness over the medial epicondyle or muscle belly"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Decreased throwing velocity and control"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Feeling of weakness or instability at ball release"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "In severe cases, athletes may describe a \"pulling\" sensation or audible pop at the time of injury."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Diagnosis and Imaging"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "A thorough clinical exam focuses on:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Palpation over the flexor-pronator mass"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Resisted wrist flexion and pronation testing"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Evaluation of UCL integrity (due to frequent association)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "MRI is often used to:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Confirm the diagnosis"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Grade the strain (Grade I–III)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Rule out concomitant UCL tears or other pathology"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Ultrasound can also provide real-time dynamic imaging for muscle or tendon injuries."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Treatment Options"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "Conservative treatment is the standard for most flexor-pronator mass strains."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 1: Acute Management (0–10 Days)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Rest from throwing"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ice, compression, and NSAIDs as needed"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Protect the elbow with a sling or light brace if needed for comfort"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Phase 2: Early Rehabilitation (1–3 Weeks)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Pain-free range of motion exercises"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Begin gentle isometrics for forearm and grip muscles"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Emphasize scapular and core stability"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 3: Strengthening and Dynamic Control (3–6 Weeks"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Progressive wrist flexor and pronator strengthening"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Plyometric training (e.g., medicine ball throws, rebounder drills)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Return-to-throwing program based on pain-free functional milestones"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 4: Return to Play (6–8+ Weeks)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Graduated throwing progression under therapist or coach supervision"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Full return when throwing velocity, control, and strength are symmetrical and pain-free",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Return to Sport Timelines"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Grade I (mild strain): 3–4 weeks"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Grade II (moderate tear): 5–8 weeks"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Grade III (severe tear or avulsion): 8–12+ weeks; may require surgical intervention if associated with UCL damage"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Research from Erickson et al. (2016) reported that 85–90% of professional pitchers successfully returned to play following non-operative management of isolated flexor-pronator mass strains."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "However, recurrence is a concern if athletes do not address underlying throwing mechanics, workload management, or proximal stability deficits."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Risk of Recurrence and Prevention"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "To minimize reinjury risk:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Correct throwing mechanics (especially trunk rotation and arm slot issues)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Monitor pitch counts and ensure adequate recovery time"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Build comprehensive forearm, shoulder, and core strength"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Emphasize posterior chain mobility (hip and thoracic spine)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Early preseason screening to identify deficits before competition ramps up"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Prevention Strategies"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Forearm strength endurance training (eccentric wrist curls, pronation/supination drills)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Dynamic core training (planks, anti-rotation exercises)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Hip and thoracic mobility for kinetic chain efficiency"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pre-throwing warm-up routines targeting the arm, shoulder, and trunk"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Strict adherence to pitch count and rest guidelines from youth to pro levels"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Summary"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Elbow flexor-pronator mass strains are a significant source of pain and downtime for baseball throwers but are highly treatable with early intervention and targeted rehab. A full recovery hinges on respecting the healing timeline, addressing the entire kinetic chain, and avoiding the temptation to rush back too soon."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Proper prevention strategies, mechanical corrections, and structured rehabilitation programs ensure that athletes not only return—but return better, stronger, and more durable."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "References"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Erickson BJ, et al. (2016). The impact of medial elbow injury on Major League Baseball pitchers. Orthopaedic Journal of Sports Medicine, 4(1): 2325967115627121."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ahmad CS, et al. (2014). Elbow injuries in the throwing athlete. Journal of the American Academy of Orthopaedic Surgeons, 22(5): 315–325."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Cain EL, et al. (2003). Elbow injuries in throwing athletes: A current concepts review. The American Journal of Sports Medicine, 31(4): 621–635."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Nazarian LN, et al. (2003). Dynamic sonography of the flexor pronator mass and medial collateral ligament of the elbow. AJR American Journal of Roentgenology, 180(2): 357–363."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Osbahr DC, et al. (2010). Stress injuries of the elbow in the throwing athlete. Clinics in Sports Medicine, 29(4): 539–555."
+        ]
+      }
+    ]
+  }
+]

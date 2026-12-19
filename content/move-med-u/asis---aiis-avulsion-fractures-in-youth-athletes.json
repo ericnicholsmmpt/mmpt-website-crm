@@ -1,0 +1,632 @@
+[
+  {
+    "t": "p",
+    "c": [
+      "Avulsion fractures of the anterior superior iliac spine (ASIS) and anterior inferior iliac spine (AIIS) are overuse or acute traction injuries of the pelvis most common in adolescents and young athletes. These injuries typically occur during rapid sprinting, kicking, or change of direction, and are seen often in soccer, track, baseball, and football."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "What Are ASIS and AIIS Avulsion Fractures?",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "During growth, the pelvis has several secondary ossification centers (apophyses) where tendons attach to growing bone. In adolescents, these areas are weaker than the tendon itself."
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "ASIS avulsion = avulsion of the sartorius (and partially tensor fascia lata)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "AIIS avulsion = avulsion of the rectus femoris (direct head)",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "When these muscles contract powerfully, the tendon can pull away a small fragment of bone from the apophysis—causing an avulsion fracture."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Mechanism of Injury",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "ASIS Avulsion: Often occurs during sprinting, starting from a static position, or cutting"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "AIIS Avulsion: Occurs during kicking, ball striking, or forceful hip flexion/knee extension"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Seen most commonly in ages 13–17, particularly in males during growth spurts.",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Symptoms & Clinical Presentation",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "chart",
+    "title": "ASIS and AIIS avulsion comparison",
+    "kind": "compare",
+    "columns": [
+      "Feature",
+      "ASIS Avulsion",
+      "AIIS Avulsion"
+    ],
+    "rows": [
+      [
+        "Location of pain",
+        "Lateral anterior pelvis",
+        "Deep groin or anterior thigh"
+      ],
+      [
+        "Onset",
+        "Sudden pop or pull during sprint",
+        "Sudden pain during kicking"
+      ],
+      [
+        "Pain worsens with",
+        "Hip flexion, walking, sprinting",
+        "Kicking, resisted knee extension"
+      ],
+      [
+        "Tenderness",
+        "Localized at ASIS",
+        "Localized at AIIS"
+      ],
+      [
+        "Swelling/bruising",
+        "Common",
+        "May be less obvious"
+      ],
+      [
+        "Gait",
+        "Antalgic; possible hip flexion weakness",
+        "Antalgic; may walk with shortened stride"
+      ]
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      " \"Pop\" or tearing sensation is commonly reported at onset. Swelling and bruising may take 24–48 hours to develop."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Imaging & Diagnosis",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "X-ray (AP pelvis): Confirms bony fragment avulsed from ASIS or AIIS"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "MRI or Ultrasound: Used when diagnosis is uncertain or to rule out tendon/muscle strain"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Important to differentiate from:",
+          {
+            "t": "ul",
+            "c": [
+              {
+                "t": "li",
+                "c": [
+                  "Muscle strains (sartorius, rectus femoris)"
+                ]
+              },
+              {
+                "t": "li",
+                "c": [
+                  "Apophysitis"
+                ]
+              },
+              {
+                "t": "li",
+                "c": [
+                  "Slipped Capital Femoral Epiphysis (SCFE) in skeletally immature athletes",
+                  {
+                    "t": "br",
+                    "c": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Non-Operative Management (Most Cases)",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Indicated for fragments displaced <2 cm and no neurovascular compromise"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 1: Acute (Weeks 0–2)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Relative rest + crutches for pain relief"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ice, compression, and elevation"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "No stretching or resisted testing of involved muscles"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Protected weight bearing (toe-touch to partial) as tolerated"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 2: Controlled Motion (Weeks 2–4)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Wean crutches as pain allows"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Begin pain-free active hip and knee ROM"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Gentle isometrics for hip flexors and quadriceps"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Stationary bike (no resistance) if tolerated"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 3: Strength & Mobility (Weeks 4–6)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Progress closed-chain hip/knee strengthening"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Core activation and gluteal strengthening"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Add eccentric work for hip flexors and quad strengthening"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Begin light sport-specific drills (e.g., low-speed running, soft tossing)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Phase 4: Return to Sport (Weeks 6–10+)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Sport-specific sprinting, agility, and kicking drills"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ensure:",
+          {
+            "t": "ul",
+            "c": [
+              {
+                "t": "li",
+                "c": [
+                  "Pain-free with resisted testing"
+                ]
+              },
+              {
+                "t": "li",
+                "c": [
+                  "Symmetric strength (90–95%)"
+                ]
+              },
+              {
+                "t": "li",
+                "c": [
+                  "Normal stride and sprint form"
+                ]
+              },
+              {
+                "t": "li",
+                "c": [
+                  "Return to competition when able to tolerate full intensity practice",
+                  {
+                    "t": "br",
+                    "c": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Return to Sport Timeline",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "chart",
+    "title": "Typical return timeline",
+    "kind": "pair",
+    "columns": [
+      "Injury Type",
+      "Typical Return Timeline"
+    ],
+    "rows": [
+      [
+        "ASIS (mild)",
+        "4–6 weeks"
+      ],
+      [
+        "AIIS (mild-mod)",
+        "6–10 weeks"
+      ],
+      [
+        ">2 cm displacement / high-level athlete",
+        "Surgical consideration or delayed return"
+      ]
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Surgical fixation is rare but considered if displacement >2 cm or nonunion occurs after 8–10 weeks."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Return-to-Play Criteria",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Pain-free sprinting, kicking, cutting"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "No compensation or weakness on hip flexion or knee extension"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "No tenderness on palpation"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Normal muscle length on flexibility testing (Thomas test, Ely's)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pass sport-specific simulation drills without symptoms"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Athlete Education",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "DO NOT stretch hip flexors aggressively early on"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Prioritize progressive loading, not early return"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Most return to full sport without complications with appropriate care"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Address asymmetries, glute weakness, and sprint form during rehab",
+          {
+            "t": "br",
+            "c": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "References"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "1. Rossi F, Dragoni S. Acute avulsion fractures of the pelvis in adolescent competitive athletes: prevalence, location and sports distribution of 203 cases collected. Skeletal Radiol. 2001.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "2. Kujala UM, Orava S, Karpakka J, Leppävuori J. Ischial apophysis injuries in athletes. Sports Med. 1997.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "3. Sundar M, Carty H. Avulsion injuries of the pelvis in children: a report of 32 patients and a review of the literature. Pediatr Radiol. 1994.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "4. Schuett DJ et al. Pelvic avulsion fractures: a retrospective review of 228 cases. J Pediatr Orthop. 2015.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "5. de Sanctis N, et al. Avulsion fractures of the pelvis in adolescent competitive athletes: treatment and prevention. J Orthop Traumatol. 2003."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  }
+]

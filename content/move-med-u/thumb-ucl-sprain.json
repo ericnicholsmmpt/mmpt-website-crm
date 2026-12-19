@@ -1,0 +1,630 @@
+[
+  {
+    "t": "p",
+    "c": [
+      "The ulnar collateral ligament (UCL) of the thumb is critical for grip, catching, and throwing. In catchers, repetitive ball impact, awkward glove positioning, a jammed thumb on a foul ball or tag play can sprain or tear this ligament."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "If not managed properly, thumb UCL injuries can lead to chronic instability, poor grip, and prolonged time out of play."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "What Is a Thumb UCL Sprain?",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "The UCL of the thumb stabilizes the metacarpophalangeal (MCP) joint against valgus stress (thumb pulling away from hand)."
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "A sprain happens when:"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "The thumb is hyperabducted or hyperextended (glove jam, tag collision)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Chronic microtrauma weakens the ligament over time"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Mechanism of Injury (Catchers)",
+          {
+            "t": "ul",
+            "c": [
+              {
+                "t": "li",
+                "c": [
+                  {
+                    "t": "span",
+                    "c": [
+                      "Traumatic valgus stress: Jammed thumb during glove impact or tagging"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "li",
+                "c": [
+                  "Hyperextension injury: Thumb forced back when blocking or catching"
+                ]
+              },
+              {
+                "t": "li",
+                "c": [
+                  "Repetitive microtrauma: Chronic stress from glove work and repetitive catching loads"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Clinical Presentation",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Grade I (Mild):"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Ligament stretched but intact"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Local pain/swelling at MCP joint"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "No instability, firm endpoint with valgus stress"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Mild grip weakness"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Grade II (Moderate):"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Partial tear"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "15–20° laxity vs. opposite side → suspect tear"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain and swelling along UCL"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Laxity with firm endpoint on valgus stress"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain gripping bat, ball, or glove"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Grade III (Severe):"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Complete tear ± Stener lesion (ligament displaced above adductor aponeurosis)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "30° or absent endpoint → complete tear = surgical referral"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Gross laxity with no firm endpoint"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Severe weakness gripping or pinching"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Often surgical"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Imaging",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "X-ray: Rule out avulsion fracture at UCL insertion"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "MRI: Best for partial vs complete tear and Stener lesion identification"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Clinical valgus stress test: Compare bilaterally for laxity"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Non-Operative Rehab Protocol (Grade I–II Only)",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 1: Acute Protection (Weeks 0–2)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goal: Protect ligament, reduce pain/swellingImmobilization: Thumb spica brace or splint (MCP joint stabilized, IP free)"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Ice + compression"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "No catching or gripping drills"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Gentle pain-free ROM of uninvolved fingers and wrist"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Phase 2: Controlled Motion (Weeks 2–4)"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goal: Restore pain-free ROM and initiate light strengthening"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Remove brace for controlled thumb flexion/extension (avoid valgus stress)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Begin isometric thumb flexion/adduction (press thumb gently into index)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Gentle wrist and grip strengthening (squeeze ball/putty without thumb pain)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Light glove drills (non-throwing, controlled receives only) in brace"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "strong",
+        "c": [
+          "Phase 3: Strengthening & Functional Training (Weeks 4–6)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goal: Improve stability, grip strength, and functional catching"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Thumb UCL loading: resisted adduction (rubber band or therapist)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pinch grip drills: thumb-to-finger opposition, isometric pinches"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Glove handling drills: progressive catch & block while braced"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Continue wrist, forearm, and grip strengthening"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Laser therapy: 6–8 J/cm² over UCL region to support ligament healing"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "Phase 4: Return-to-Play Integration (Weeks 6–8+)"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Goals: Full thumb stability and pain-free catching/throwing"
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Wean brace for light fielding and throwing"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Sport-specific drills:"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Catch-block-transfer sequences"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Receiving high-velocity pitches"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Batting grip tolerance"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Ensure valgus stability: test MCP with valgus stress at 0° and 30° flexion"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Begin full catching load once pain-free and stable"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "Return to Play Timeline"
+    ]
+  },
+  {
+    "t": "chart",
+    "title": "Return to Play Timeline by Severity",
+    "kind": "compare",
+    "columns": [
+      "Grade",
+      "Immobilization",
+      "Rehab Duration",
+      "Return to Play"
+    ],
+    "rows": [
+      [
+        "Grade I",
+        "Thumb spica 1–2 weeks",
+        "2–4 weeks rehab",
+        "3–4 weeks"
+      ],
+      [
+        "Grade II",
+        "Thumb spica 3–4 weeks",
+        "4–6 weeks rehab",
+        "6–8 weeks"
+      ],
+      [
+        "Grade III",
+        "Surgical (if Stener)",
+        "Post-op protocol required",
+        "10–16+ weeks (surgeon-led)"
+      ]
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "    ",
+      {
+        "t": "strong",
+        "c": [
+          "Return-to-Play Checklist"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "ul",
+    "c": [
+      {
+        "t": "li",
+        "c": [
+          "Full thumb MCP ROM pain-free"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Grip strength ≥ 90–95% of opposite hand"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Negative valgus stress test (firm endpoint)"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain-free glove use and blocking"
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Pain-free batting grip and transfers"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      {
+        "t": "br",
+        "c": []
+      },
+      {
+        "t": "strong",
+        "c": [
+          "References"
+        ]
+      },
+      {
+        "t": "br",
+        "c": []
+      },
+      "1. Campbell CS et al. (2020). Thumb UCL injuries in athletes: Diagnosis and management. J Hand Surg Am.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "2. Rettig AC. (2004). Thumb collateral ligament injuries in sports. Am J Sports Med.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "3. Wilk KE et al. (2015). Rehabilitation of hand and thumb injuries in athletes. Sports Health.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "4. Lee AT et al. (2019). Return-to-play after thumb UCL injuries in professional baseball. Orthop J Sports Med.",
+      {
+        "t": "br",
+        "c": []
+      },
+      "5. Mohseni M, Sina RE, Graham C. Ulnar Collateral Ligament Injury (Gamekeeper’s Thumb). StatPearls [Updated Feb 1, 2024].",
+      {
+        "t": "br",
+        "c": []
+      }
+    ]
+  }
+]

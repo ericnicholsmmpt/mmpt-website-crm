@@ -10,7 +10,8 @@ export default function SiteFooter() {
           <p>&copy; 2026 Movement Medicine Physical Therapy, LLC. All rights reserved.</p>
           <p>Proprietary scoring methodology. Unauthorized distribution prohibited.</p>
         </div>
-        <nav className="site-footer-links" aria-label="Legal links">
+        <nav className="site-footer-links" aria-label="Footer">
+          <Link href="/blog">Move Med U</Link>
           <Link href="/privacy">Privacy Policy</Link>
           <Link href="/terms">Terms &amp; Conditions</Link>
           <a href="https://dashboard.mmptperformance.com/dashboard/disclaimer">Disclaimer</a>
