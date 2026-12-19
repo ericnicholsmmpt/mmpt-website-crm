@@ -7,6 +7,7 @@ import JsonLd from "../../../components/seo/JsonLd";
 import { absoluteUrl, buildBreadcrumbJsonLd, buildPageMetadata, defaultOgImage, siteUrl } from "../../../lib/seo";
 import { displayDate, pathFor, posts } from "../posts";
 import { ArticleChart, type Chart } from "../ArticleChart";
+import { ArmCareRoutines, type RoutineBlock } from "../ArmCareRoutines";
 import "../style.css";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,11 +27,39 @@ export async function generateMetadata(props: Props) {
   });
 }
 
-type Block = string | Chart | { t: "img" | "p" | "br" | "em" | "strong" | "span" | "ul" | "ol" | "li" | "h2" | "h3" | "figure"; c?: Block[]; src?: string; alt?: string };
+type Block = string | Chart | RoutineBlock | { t: "img" | "p" | "br" | "em" | "strong" | "span" | "ul" | "ol" | "li" | "h2" | "h3" | "figure"; c?: Block[]; src?: string; alt?: string };
 const tags = new Set(["p","br","em","strong","span","ul","ol","li","h2","h3","figure"]);
+
+// Durable also stored headings as standalone bold lines inside paragraphs.
+function articleBlocks(blocks: Block[]): Block[] {
+  return blocks.flatMap((block): Block[] => {
+    if (typeof block === "string" || block.t !== "p" || !block.c) return [block];
+    const result: Block[] = [];
+    let body: Block[] = [];
+    const flush = () => {
+      if (body.length) result.push({ t: "p", c: body });
+      body = [];
+    };
+    const parts = block.c;
+    const isBreak = (item?: Block) => !item || (typeof item !== "string" && item.t === "br");
+    parts.forEach((item, i) => {
+      if (typeof item !== "string" && item.t === "strong" && isBreak(parts[i-1]) && isBreak(parts[i+1])) {
+        if (isBreak(body.at(-1))) body.pop();
+        flush();
+        result.push({ t: "h3", c: item.c });
+      } else if (body.length || !isBreak(item)) {
+        body.push(item);
+      }
+    });
+    if (!result.length) return [block];
+    flush();
+    return result;
+  });
+}
 
 function render(block: Block, key: number): ReactNode {
   if (typeof block === "string") return block;
+  if (block.t === "routines") return <ArmCareRoutines key={key} {...block} />;
   if (block.t === "chart") return <ArticleChart key={key} chart={block} />;
   if (block.t === "img" && block.src?.startsWith("/images/move-med-u/")) {
     return <Image key={key} src={block.src} alt={block.alt ?? ""} unoptimized
@@ -64,7 +93,7 @@ export default async function Article(props: Props) {
         <div className="mu-kicker">{post.topic} &nbsp; / &nbsp; {post.minutes} min read</div>
         <h1>{post.title}</h1>
         <div className="mu-by"><Link href="/team">{post.author}</Link> · <time dateTime={post.date}>{displayDate(post.date)}</time></div>
-        <div className="mu-copy">{blocks.map(render)}</div>
+        <div className="mu-copy">{articleBlocks(blocks).map(render)}</div>
         <aside>For general education. Discuss injuries and return-to-play decisions with your treating clinician. <Link className="mu-link" href="/contact">Contact MMPT</Link></aside>
         <nav aria-label="Related articles">
           <h2>More in {post.topic.toLowerCase()}</h2>

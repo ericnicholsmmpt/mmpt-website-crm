@@ -21,7 +21,22 @@ test("published article metadata and assets are complete and unique", () => {
     assert.ok(blocks.length);
     function verify(block) {
       if (typeof block === "string") return;
-      if (block.t === "chart") {
+      if (block.t === "routines") {
+        assert.deepEqual(block.sessions.map(s => s.name), ["Routine 1", "Routine 2"]);
+        for (const {groups} of block.sessions) {
+          assert.deepEqual(groups.map(g => g.label), ["Mobility", "Circuit A"]);
+          assert.deepEqual(groups.map(g => g.exercises.length), [3,5]);
+          for (const {exercises} of groups) {
+            assert.equal(new Set(exercises.map(e => e.name)).size, exercises.length);
+            assert.ok(exercises.every(e => e.name && e.sets > 0 && e.reps));
+          }
+        }
+        const videos = block.sessions.flatMap(s => s.groups.flatMap(g => g.exercises.map(e => e.video)));
+        assert.equal(new Set(videos).size, 16);
+        assert.ok(videos.every(file => /^[a-z0-9_]+\.mp4$/.test(file)));
+        assert.equal(block.sessions[1].groups[1].exercises[3].video, "snow_angel_0_90_v2.mp4");
+        assert.deepEqual(block.sessions[1].groups[1].exercises.slice(0,2).map(e => e.name), ["D1 Flexion", "D2 Flexion"]);
+      } else if (block.t === "chart") {
         assert.ok(block.title && block.columns.every(Boolean));
         assert.ok(block.rows.length);
         for (const row of block.rows) assert.equal(row.length, block.columns.length);
@@ -54,4 +69,15 @@ test("the built index, sitemap, canonical and posting data agree", () => {
     assert.ok(html.includes('"@type":"BlogPosting"'));
     assert.doesNotMatch(html, /youtu(?:be|\.be)|<iframe|cdn\.durable/i);
   }
+});
+
+test("the arm care article includes both routines in the static page", () => {
+  const slug = index.find(post => post.slug.startsWith("in-season-arm-care")).slug;
+  const html = read(".next/server/app/blog/" + slug + ".html");
+  assert.equal((html.match(/class="mu-session"/g) ?? []).length, 2);
+  assert.equal((html.match(/type="radio"/g) ?? []).length, 2);
+  assert.match(html, /<h3>Warm-Up<\/h3>/);
+  assert.equal((html.match(/class="mu-exercise"/g) ?? []).length, 16);
+  assert.doesNotMatch(html, /<video[ >]/);
+  assert.match(html, /<strong>D1 Flexion<\/strong>.*<strong>D2 Flexion<\/strong>/s);
 });

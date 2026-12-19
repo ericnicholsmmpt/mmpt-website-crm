@@ -1,7 +1,7 @@
 export type Chart = {
   t: "chart";
   title: string;
-  kind: "pair" | "compare" | "routine" | "grades";
+  kind: "pair" | "compare" | "grades";
   columns: string[];
   rows: string[][];
 };
@@ -16,7 +16,7 @@ function Cell({ value }: { value: string }) {
 
 export function ArticleChart({ chart }: { chart: Chart }) {
   const { title, kind, columns, rows } = chart;
-  const showCaption = kind === "routine" || title === "Return to Play Timeline by Severity";
+  const showCaption = title === "Return to Play Timeline by Severity";
   return (
     <table className={`mu-chart mu-${kind} mu-cols-${columns.length}`} role="table">
       <caption className={showCaption ? undefined : "mu-sr"}>{title}</caption>
@@ -27,13 +27,9 @@ export function ArticleChart({ chart }: { chart: Chart }) {
       </thead>
       <tbody role="rowgroup">
         {rows.map(([name, ...cells], i) => {
-          const group = kind === "routine" && (name === "Circuit A" || name === "Mobility");
-          const [code, exercise] = name.split("  ");
           return (
-            <tr role="row" key={i} className={group ? "mu-phase" : undefined}>
-              <th scope="row" role="rowheader">
-                {exercise ? <><span className="mu-code">{code}</span> {exercise}</> : name}
-              </th>
+            <tr role="row" key={i}>
+              <th scope="row" role="rowheader">{name}</th>
               {cells.map((value, j) => (
                 <td key={j} role="cell" data-label={columns[j+1]}><Cell value={value} /></td>
               ))}

@@ -120,135 +120,133 @@
     ]
   },
   {
-    "t": "chart",
-    "title": "Arm care routine 1",
-    "kind": "routine",
-    "columns": [
-      "Exercise",
-      "Sets",
-      "Reps"
-    ],
-    "rows": [
-      [
-        "Mobility",
-        "–",
-        ""
-      ],
-      [
-        "Prone T Pec Stretch",
-        "5",
-        "5sec"
-      ],
-      [
-        "Lat Foam Roll",
-        "1",
-        "1-2min"
-      ],
-      [
-        "Band IR/Posterior Capsule Stretch",
-        "2",
-        "20sec"
-      ],
-      [
-        "Circuit A",
-        "3",
-        ""
-      ],
-      [
-        "A1  Incline Bench ER 90/90",
-        "3",
-        "10"
-      ],
-      [
-        "A2  Hitch Hiker",
-        "3",
-        "10"
-      ],
-      [
-        "A3  SDLY ER 4x4x4 Series",
-        "3",
-        "10"
-      ],
-      [
-        "A4  SDLY ABD/HOR ADD",
-        "3",
-        "10"
-      ],
-      [
-        "A5  Scap Wall Clocks",
-        "3",
-        "10"
-      ]
-    ]
-  },
-  {
-    "t": "chart",
-    "title": "Arm care routine 2",
-    "kind": "routine",
-    "columns": [
-      "Exercise",
-      "Sets",
-      "Reps"
-    ],
-    "rows": [
-      [
-        "Mobility",
-        "–",
-        ""
-      ],
-      [
-        "Scap Slides",
-        "2",
-        "8"
-      ],
-      [
-        "Foam Roll Cross Body Reach",
-        "2",
-        "8ea"
-      ],
-      [
-        "Reach Roll Lift",
-        "2",
-        "8ea"
-      ],
-      [
-        "Circuit A",
-        "3",
-        ""
-      ],
-      [
-        "A1  D1 Flexion",
-        "3",
-        "10"
-      ],
-      [
-        "A2  D1 Flexion",
-        "3",
-        "10"
-      ],
-      [
-        "A3  Flat Bench T",
-        "3",
-        "10"
-      ],
-      [
-        "A4  Flat Bench Scap Angel",
-        "3",
-        "10"
-      ],
-      [
-        "A5  Flat Bench Reverse Fly",
-        "3",
-        "10"
-      ]
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
+    "t": "routines",
+    "sessions": [
       {
-        "t": "br",
-        "c": []
+        "name": "Routine 1",
+        "groups": [
+          {
+            "label": "Mobility",
+            "exercises": [
+              {
+                "name": "Prone T Pec Stretch",
+                "sets": 5,
+                "reps": "5 sec",
+                "video": "prone_t_pec_stretch_scorpion__v2.mp4"
+              },
+              {
+                "name": "Lat Foam Roll",
+                "sets": 1,
+                "reps": "1–2 min",
+                "video": "lat_foam_roll_v2.mp4"
+              },
+              {
+                "name": "Band IR/Posterior Capsule Stretch",
+                "sets": 2,
+                "reps": "20 sec",
+                "video": "band_ir_posterior_capsule_stretch_v2.mp4"
+              }
+            ]
+          },
+          {
+            "label": "Circuit A",
+            "exercises": [
+              {
+                "name": "Incline Bench ER 90/90",
+                "sets": 3,
+                "reps": "10",
+                "video": "incline_bench_er_90_90_v2.mp4"
+              },
+              {
+                "name": "Hitch Hiker",
+                "sets": 3,
+                "reps": "10",
+                "video": "hitch_hiker_v2.mp4"
+              },
+              {
+                "name": "SDLY ER 4x4x4 Series",
+                "sets": 3,
+                "reps": "10",
+                "video": "sdly_er_4x4x4_series_v2.mp4"
+              },
+              {
+                "name": "SDLY ABD/HOR ADD",
+                "sets": 3,
+                "reps": "10",
+                "video": "sdly_abd_hor_add_v2.mp4"
+              },
+              {
+                "name": "Scap Wall Clocks",
+                "sets": 3,
+                "reps": "10",
+                "video": "scap_wall_clocks_v2.mp4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Routine 2",
+        "groups": [
+          {
+            "label": "Mobility",
+            "exercises": [
+              {
+                "name": "Scap Slides",
+                "sets": 2,
+                "reps": "8",
+                "video": "scap_slides_v2.mp4"
+              },
+              {
+                "name": "Foam Roll Cross Body Reach",
+                "sets": 2,
+                "reps": "8 each",
+                "video": "foam_roll_cross_body_reach_v2.mp4"
+              },
+              {
+                "name": "Reach Roll Lift",
+                "sets": 2,
+                "reps": "8 each",
+                "video": "reach_roll_lift_v2.mp4"
+              }
+            ]
+          },
+          {
+            "label": "Circuit A",
+            "exercises": [
+              {
+                "name": "D1 Flexion",
+                "sets": 3,
+                "reps": "10",
+                "video": "d1_flexion_v2.mp4"
+              },
+              {
+                "name": "D2 Flexion",
+                "sets": 3,
+                "reps": "10",
+                "video": "d2_flexion_v2.mp4"
+              },
+              {
+                "name": "Flat Bench T",
+                "sets": 3,
+                "reps": "10",
+                "video": "flat_bench_t_v2.mp4"
+              },
+              {
+                "name": "Flat Bench Scap Angel 0–90°",
+                "sets": 3,
+                "reps": "10",
+                "video": "snow_angel_0_90_v2.mp4"
+              },
+              {
+                "name": "Flat Bench Reverse Fly",
+                "sets": 3,
+                "reps": "10",
+                "video": "db_flat_bench_reverse_fly_v2.mp4"
+              }
+            ]
+          }
+        ]
       }
     ]
   }

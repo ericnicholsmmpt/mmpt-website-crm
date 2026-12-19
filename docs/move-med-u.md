@@ -34,9 +34,9 @@ The library uses Underline with a red line beneath the active topic. In app/blog
 attribute on the topic group accepts "line", "sprint" or "stats" for
 Underline, Angled tabs and Stat tiles. All three share one search and topic state.
 
-ArticleChart renders the eight tables from title, kind, columns and rows.
+ArticleChart renders the six tables from title, kind, columns and rows.
 For two columns use pair. For side-by-side comparisons use compare.
-The grades layout supports bullet lists, and routine groups the arm care sets.
+The grades layout supports bullet lists, and ArmCareRoutines renders two read-only sessions with the app’s block labels, counts and exercise prescriptions.
 The original seven screenshots are kept separately for editorial reference.
 The article pages use native tables and include three photos.
 
@@ -45,4 +45,10 @@ The article pages use native tables and include three photos.
 - The hamstring table corrects a duplicated Grade II label for the complete
   tear row to Grade III, consistent with [MedlinePlus](https://medlineplus.gov/ency/patientinstructions/000551.htm).
   The return timelines were retained.
-- The second in-season arm care routine preserves the source exercises.
+- Routine 2 in the in-season arm care article pairs D1 Flexion with D2 Flexion.
+
+The two sessions use public MMPT exercise videos. Store only the reviewed
+filename from the public exercise-videos bucket on each exercise. The shared
+video dialog mounts the selected MP4 on demand. No athlete data, logged-in
+session or access token is used. Verify the title, range and playback for new
+clips. Routine 2 uses the 0–90 degree Scap Angel.
