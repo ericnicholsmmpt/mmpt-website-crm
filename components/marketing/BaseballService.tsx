@@ -45,7 +45,7 @@ export default function BaseballService({
         copy={description}
         actions={
           <>
-            <TrackedLink href={`${bookingUrl}&service=${service}`} intent={`baseball_${service}`} label={label}>
+            <TrackedLink href={service === "athlete_assessment" ? "/book-assessment" : `${bookingUrl}&service=${service}`} intent={`baseball_${service}`} label={label}>
               {label}
             </TrackedLink>
             <a className="inline-flex items-center text-sm" href={`tel:${phoneNumber}`}>Call {displayPhone}</a>

@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { TrackedLink } from "../ui/TrackedLink";
 import VideoModalButton from "../ui/VideoModalButton";
-import { bookingUrl } from "../../lib/content/site";
 
 export default function HomeHero() {
   return (
@@ -20,7 +19,7 @@ export default function HomeHero() {
           Our Atlanta sports physical therapists test your mobility, strength and power to build a baseball training or injury rehab plan around you.
         </p>
         <div className="hero-actions">
-          <TrackedLink href={`${bookingUrl}&service=athlete_assessment`} intent="hero_assessment" label="Book Your Assessment">
+          <TrackedLink href="/book-assessment" intent="hero_assessment" label="Book Your Assessment">
             Book an assessment <span aria-hidden="true">↗</span>
           </TrackedLink>
           <VideoModalButton hero />

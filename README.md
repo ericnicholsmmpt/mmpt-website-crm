@@ -43,3 +43,16 @@ More setup notes live in [docs/website-data-setup.md](/Users/ericnichols/mmpt-we
 - `npm run build`
 - `npm run start`
 - `npm run lint`
+
+### Book Assessment
+
+Use `/book-assessment` for ads and athlete assessment buttons. The redirect
+retains campaign tags and ignores custom redirect targets. General appointments,
+PT and arm care retain their existing Jane links.
+
+Keep `MMPT_ASSESSMENT_BOOKING_ENABLED` unset until the matching Platform
+environment accepts one to three preferred times and staff can review callback
+requests. Set it to `true` for the website deployment to route to Platform.
+Local testing uses port 3170 for Platform. Preview uses the Development
+dashboard. Production uses the Production dashboard. Remove the setting and
+redeploy to return to Jane.

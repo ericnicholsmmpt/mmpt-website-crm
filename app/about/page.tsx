@@ -62,7 +62,7 @@ export default function AboutPage() {
         actions={
           <>
             <TrackedLink
-              href={`${bookingUrl}&service=athlete_assessment`}
+              href="/book-assessment"
               intent="about_assessment_booking"
               label="Book Assessment From About"
             >
@@ -228,7 +228,7 @@ export default function AboutPage() {
         actions={
           <>
             <TrackedLink
-              href={`${bookingUrl}&service=athlete_assessment`}
+              href="/book-assessment"
               intent="about_assessment_booking"
               label="Book Assessment"
             >

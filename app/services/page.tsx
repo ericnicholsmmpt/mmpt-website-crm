@@ -61,7 +61,7 @@ export default function ServicesPage() {
         actions={
           <>
             <TrackedLink
-              href={`${bookingUrl}&service=athlete_assessment`}
+              href="/book-assessment"
               intent="services_assessment_booking"
               label="Book Assessment"
             >

@@ -99,7 +99,7 @@ export default function TeamPage() {
               Book Sports PT
             </TrackedLink>
             <TrackedLink
-              href={`${bookingUrl}&service=athlete_assessment`}
+              href="/book-assessment"
               intent="team_assessment_booking"
               label="Book Assessment"
               variant="ghost"
