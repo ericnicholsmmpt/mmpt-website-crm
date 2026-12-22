@@ -215,6 +215,7 @@ export const services: ServiceDefinition[] = [
     ],
     cta: "Book Assessment",
     intent: "athlete_assessment",
+    ctaHref: "/book-assessment",
     audience: [
       "Athletes wanting a clear baseline",
       "Parents + coaches seeking clarity",
@@ -255,7 +256,7 @@ export const services: ServiceDefinition[] = [
     ],
     serviceNote:
       "Athlete Movement Assessment required before starting an instructed 3-month training program.",
-    ctaHref: `${bookingUrl}&service=athlete_assessment`,
+    ctaHref: "/book-assessment",
     secondaryCtaHref: "/contact",
     secondaryCtaLabel: "Ask About Instructed Training",
     secondaryCtaIntent: "instructed_strength_training_contact",

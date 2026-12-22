@@ -120,7 +120,7 @@ export default function ContactPage() {
         actions={
           <>
             <TrackedLink
-              href={`${bookingUrl}&service=athlete_assessment`}
+              href="/book-assessment"
               intent="contact_assessment_booking"
               label="Book Assessment"
             >

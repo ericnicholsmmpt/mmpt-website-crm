@@ -44,7 +44,7 @@ export default function HomeActionGrid() {
             <div>
               <h3>{card.title}</h3>
               <p>{card.copy}</p>
-              <TrackedLink href={`${bookingUrl}&service=${card.service}`} intent={card.intent} label={card.label} variant="ghost">
+              <TrackedLink href={card.service === "athlete_assessment" ? "/book-assessment" : `${bookingUrl}&service=${card.service}`} intent={card.intent} label={card.label} variant="ghost">
                 {card.label} <span aria-hidden="true">↗</span>
               </TrackedLink>
             </div>

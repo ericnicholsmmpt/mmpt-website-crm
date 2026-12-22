@@ -1,7 +1,6 @@
 import Image from "next/image";
 import dynamic from "next/dynamic";
 import { TrackedLink } from "../ui/TrackedLink";
-import { bookingUrl } from "../../lib/content/site";
 
 const VideoModalButton = dynamic(() => import("../ui/VideoModalButton"));
 
@@ -36,7 +35,7 @@ export default function PerformanceBoard() {
         </p>
         <div className="assessment-actions">
           <TrackedLink
-            href={`${bookingUrl}&service=athlete_assessment`}
+            href="/book-assessment"
             intent="performance_board_assessment"
             label="Book Assessment From Performance Board"
           >

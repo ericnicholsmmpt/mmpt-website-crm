@@ -54,13 +54,16 @@ export function TrackedLink({
       ? `${base} ${ghost} ${className}`
       : `${base} ${primary} ${className}`;
 
+  // A booking redirect can cross origins. Let the browser follow it without
+  // a speculative Next.js page fetch or a client-side navigation request.
+  const Destination = href.split("?")[0] === "/book-assessment" ? "a" : Link;
   return (
-    <Link
+    <Destination
       href={href}
       onClick={() => sendIntentEvent(intent, label)}
       className={classes}
     >
       {children}
-    </Link>
+    </Destination>
   );
 }

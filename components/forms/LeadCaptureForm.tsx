@@ -214,7 +214,7 @@ export default function LeadCaptureForm({
             </button>
 
             <TrackedLink
-              href="https://movementmedicinellc.janeapp.com/?utm_source=mmpt&utm_medium=lead_form&utm_campaign=assessment"
+              href="/book-assessment?utm_source=mmpt&utm_medium=lead_form&utm_campaign=assessment"
               intent="direct_booking"
               label="Book Assessment"
               variant="ghost"

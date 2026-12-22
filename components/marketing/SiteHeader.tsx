@@ -5,7 +5,7 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { TrackedLink } from "../ui/TrackedLink";
-import { bookingUrl, primaryNav } from "../../lib/content/site";
+import { primaryNav } from "../../lib/content/site";
 
 type SiteHeaderProps = {
   overlay?: boolean;
@@ -60,7 +60,7 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
           ))}
 
           <TrackedLink
-            href={`${bookingUrl}&service=athlete_assessment`}
+            href="/book-assessment"
             intent="global_booking"
             label="Book Assessment"
             className="h-8 px-3 py-0 text-[0.82rem] font-medium leading-none normal-case tracking-normal"
@@ -80,7 +80,7 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
 
         <div className="shrink-0 flex items-center gap-2 min-[1120px]:hidden">
           <TrackedLink
-            href={`${bookingUrl}&service=athlete_assessment`}
+            href="/book-assessment"
             intent="global_booking_mobile"
             label="Book Assessment Mobile"
             className="h-9 px-3 py-0 text-xs font-medium leading-none normal-case tracking-normal whitespace-nowrap"
@@ -110,7 +110,7 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
         <div id="mobile-nav" className="border-t border-white/10 bg-[#111111] min-[1120px]:hidden">
           <div className="mx-auto grid w-full max-w-[1440px] gap-3 px-4 py-4 sm:px-7 lg:px-10">
             <div className="min-[520px]:hidden">
-              <TrackedLink href={`${bookingUrl}&service=athlete_assessment`} intent="global_booking_mobile" label="Book Assessment Mobile" className="w-full">
+              <TrackedLink href="/book-assessment" intent="global_booking_mobile" label="Book Assessment Mobile" className="w-full">
                 Book assessment
               </TrackedLink>
             </div>
