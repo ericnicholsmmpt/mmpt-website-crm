@@ -151,13 +151,13 @@ export type ServiceDefinition = {
 export const services: ServiceDefinition[] = [
   {
     slug: "sports-medicine-physical-therapy",
-    title: "Sports Medicine Physical Therapy",
+    title: "Sports Physical Therapy in Atlanta",
     shortTitle: "Sports PT",
     tag: "Injury + return to sport",
     image: "/images/return-to-sport.jpeg",
     priceLines: ["$180/visit"],
     summary:
-      "Sports medicine rehab for athletes returning from pain and injury back to training, competition, and confidence.",
+      "Our Atlanta sports physical therapists help athletes recover from injuries, rebuild strength, and return to competition through individualized rehabilitation, objective testing, and sport-specific training.",
     bullets: [
       "Non-operative injuries, post-op rehab, return-to-play planning",
       "Baseball and sport injuries, arm care, prehab, manual therapy, and sport-specific progression",
