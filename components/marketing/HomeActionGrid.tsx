@@ -13,12 +13,12 @@ const services = [
     label: "Book assessment",
   },
   {
-    title: "Sports PT",
+    title: "Sports Physical Therapy",
     copy: "Work one-on-one with a physical therapist on your return to practice and competition.",
     image: "/images/sports-pt-current.jpeg",
     service: "pt",
     intent: "home_card_pt",
-    label: "Book sports PT",
+    label: "Book Sports Physical Therapy",
   },
   {
     title: "Precision Arm Care",

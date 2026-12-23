@@ -59,7 +59,7 @@ export default function Home() {
       <ConversionBand
         kicker="Ready for the next step?"
         title="Book the right path for recovery and performance."
-        copy="Choose Sports PT or Athlete Assessment, or share your goals first and let Movement Medicine guide the best-fit next step."
+        copy="Choose Sports Physical Therapy or Athlete Assessment, or share your goals first and let Movement Medicine guide the best-fit next step."
         actions={
           <>
             <TrackedLink

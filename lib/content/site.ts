@@ -452,7 +452,7 @@ export const processSteps = [
   {
     step: "03",
     title: "Program",
-    copy: "Build the right path through sports PT, athlete assessment follow-up, arm care, or app-guided support.",
+    copy: "Build the right path through sports physical therapy, athlete assessment follow-up, arm care, or app-guided support.",
   },
   {
     step: "04",

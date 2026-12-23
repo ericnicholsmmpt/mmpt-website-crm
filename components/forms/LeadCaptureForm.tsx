@@ -198,7 +198,11 @@ export default function LeadCaptureForm({
                     value={interest}
                     className="mt-1 accent-red-500"
                   />
-                  <span className="text-zinc-300">{interest}</span>
+                  <span className="text-zinc-300">
+                    {source === "homepage_intent_form"
+                      ? interest.replace("Sports PT", "Sports Physical Therapy")
+                      : interest}
+                  </span>
                 </label>
               ))}
             </div>
