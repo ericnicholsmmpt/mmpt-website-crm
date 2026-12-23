@@ -10,6 +10,21 @@ registerHooks({
 });
 const { GET } = await import("../app/book-assessment/route.ts");
 
+test("homepage offers assessment and sports PT separately above the video", () => {
+  const html = readFileSync(new URL("../.next/server/app/index.html", import.meta.url), "utf8");
+  const hero = html.match(/<section class="home-hero".*?<\/section>/s)?.[0] ?? "";
+  const links = [...hero.matchAll(/<a [^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/gs)];
+  assert.equal(links.length, 2);
+  assert.match(links[0][2], /Book Athlete Assessment/);
+  assert.equal(links[0][1], "/book-assessment");
+  assert.match(links[1][2], /Book Sports PT/);
+  const pt = new URL(links[1][1].replaceAll("&amp;", "&"));
+  assert.equal(pt.origin, "https://movementmedicinellc.janeapp.com");
+  assert.equal(pt.searchParams.get("service"), "pt");
+  assert.ok(hero.indexOf("Watch our assessment") > hero.indexOf("Book Sports PT"));
+  assert.ok(html.indexOf("Know your numbers.") > html.indexOf(hero) + hero.length);
+});
+
 test("rendered assessment buttons use Platform routing while PT and arm care keep Jane", () => {
   for (const page of ["index", "services", "about", "contact", "team", "services/baseball-performance"]) {
     const html = readFileSync(new URL(`../.next/server/app/${page}.html`, import.meta.url), "utf8");
