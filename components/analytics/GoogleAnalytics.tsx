@@ -1,56 +1,24 @@
-"use client";
-
-import Script from "next/script";
-import { usePathname, useSearchParams } from "next/navigation";
-import { useEffect } from "react";
-
-declare global {
-  interface Window {
-    dataLayer: unknown[];
-    gtag?: (...args: unknown[]) => void;
-  }
-}
-
-const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
-
+// The MMPT web stream measures History API navigation automatically. Configure
+// it once per document so the first view is queued before React hydrates and
+// client-side navigation never gets a second, manually generated page_view.
 export default function GoogleAnalytics() {
-  const pathname = usePathname();
-  const searchParams = useSearchParams();
-
-  useEffect(() => {
-    if (!measurementId || typeof window.gtag !== "function") {
-      return;
-    }
-
-    const query = searchParams.toString();
-    const pagePath = query ? `${pathname}?${query}` : pathname;
-
-    window.gtag("config", measurementId, {
-      page_path: pagePath,
-      page_title: document.title,
-      page_location: window.location.href,
-    });
-  }, [pathname, searchParams]);
-
-  if (!measurementId) {
-    return null;
-  }
+  const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
+  if (!measurementId || !/^G-[A-Z0-9]+$/.test(measurementId)) return null;
 
   return (
     <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}
-        strategy="afterInteractive"
+      <script
+        id="ga4-base"
+        dangerouslySetInnerHTML={{
+          __html: `
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+            window.gtag('js', new Date());
+            window.gtag('config', '${measurementId}', {send_page_view: true});
+          `,
+        }}
       />
-      <Script id="ga4-base" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          window.gtag = gtag;
-          gtag('js', new Date());
-          gtag('config', '${measurementId}', { send_page_view: false });
-        `}
-      </Script>
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} />
     </>
   );
 }

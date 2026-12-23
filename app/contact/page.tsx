@@ -61,14 +61,15 @@ export default function ContactPage() {
               <p className="mt-3 text-sm text-zinc-300 sm:text-base">{method.copy}</p>
 
               {method.external ? (
-                <a
+                <TrackedLink
                   href={method.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-5 brand-button brand-button-primary focus-outline"
+                  intent="contact_book_online"
+                  label={method.cta}
+                  newTab
+                  className="mt-5"
                 >
                   {method.cta}
-                </a>
+                </TrackedLink>
               ) : method.href.startsWith("tel:") ? (
                 <a
                   href={method.href}

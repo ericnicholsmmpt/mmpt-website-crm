@@ -2,6 +2,7 @@
 
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { trackBooking } from "../../lib/website-analytics";
 
 type TrackedLinkProps = {
   href: string;
@@ -9,6 +10,7 @@ type TrackedLinkProps = {
   label: string;
   className?: string;
   children: ReactNode;
+  newTab?: boolean;
   variant?: "button" | "ghost";
 };
 
@@ -45,6 +47,7 @@ export function TrackedLink({
   className = "",
   children,
   variant = "button",
+  newTab = false,
 }: TrackedLinkProps) {
   const base = "brand-button focus-outline";
   const primary = "brand-button-primary";
@@ -54,13 +57,23 @@ export function TrackedLink({
       ? `${base} ${ghost} ${className}`
       : `${base} ${primary} ${className}`;
 
+  function handleClick() {
+    trackBooking(href, intent);
+    sendIntentEvent(intent, label);
+  }
+
   // A booking redirect can cross origins. Let the browser follow it without
   // a speculative Next.js page fetch or a client-side navigation request.
-  const Destination = href.split("?")[0] === "/book-assessment" ? "a" : Link;
+  const Destination = newTab || href.split("?")[0] === "/book-assessment" ? "a" : Link;
   return (
     <Destination
       href={href}
-      onClick={() => sendIntentEvent(intent, label)}
+      target={newTab ? "_blank" : undefined}
+      rel={newTab ? "noreferrer" : undefined}
+      onClick={handleClick}
+      onAuxClick={(event) => {
+        if (event.button === 1) handleClick();
+      }}
       className={classes}
     >
       {children}

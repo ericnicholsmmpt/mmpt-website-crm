@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Suspense } from "react";
 import VisitTracker from "../components/analytics/VisitTracker";
 import GoogleAnalytics from "../components/analytics/GoogleAnalytics";
 import JsonLd from "../components/seo/JsonLd";
@@ -80,11 +79,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <GoogleAnalytics />
+      </head>
       <body className="antialiased">
         <JsonLd data={siteGraphJsonLd} />
-        <Suspense fallback={null}>
-          <GoogleAnalytics />
-        </Suspense>
         <div className="min-h-screen bg-[var(--surface)] text-zinc-100">
           <VisitTracker />
           {children}
