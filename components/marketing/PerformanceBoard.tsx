@@ -24,7 +24,7 @@ export default function PerformanceBoard() {
     <section className="section-shell home-assessment">
       <div>
         <p className="kicker">Baseball Movement Assessment</p>
-        <h2 className="mt-2 heading">The MMPT System for Recovery and Performance</h2>
+        <h2 className="mt-2 heading">Know your numbers.</h2>
         <p className="mt-5 text-zinc-300">
           We use force plates and motion capture to measure your strength, power
           and mobility. See how your results compare with athletes at your level.

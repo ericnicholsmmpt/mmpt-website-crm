@@ -18,7 +18,7 @@ const LeadCaptureForm = dynamic(
 );
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Atlanta Baseball Performance & Injury Rehab",
+  title: "Baseball Performance & Sports Physical Therapy in Atlanta",
   description:
     "Explore baseball performance training and injury rehab in Atlanta. Book movement testing, sports physical therapy or return-to-throwing support with MMPT.",
   path: "/",

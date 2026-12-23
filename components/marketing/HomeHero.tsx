@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { bookingUrl } from "../../lib/content/site";
 import { TrackedLink } from "../ui/TrackedLink";
 import VideoModalButton from "../ui/VideoModalButton";
 
@@ -13,17 +14,22 @@ export default function HomeHero() {
         />
       </div>
       <div className="home-hero-content">
-        <p className="kicker">Atlanta, GA &nbsp; / &nbsp; Baseball performance &amp; sports PT</p>
-        <h1 id="home-heading">Know your <span>numbers.</span></h1>
+        <p className="kicker">Atlanta, GA</p>
+        <h1 id="home-heading">
+          Baseball Performance <span>&amp; Sports Physical Therapy</span>
+        </h1>
         <p className="hero-lede">
-          Our Atlanta sports physical therapists test your mobility, strength and power to build a baseball training or injury rehab plan around you.
+          Recover from injury, improve throwing performance, and train with confidence through individualized testing and expert sports physical therapy.
         </p>
         <div className="hero-actions">
-          <TrackedLink href="/book-assessment" intent="hero_assessment" label="Book Your Assessment">
-            Book an assessment <span aria-hidden="true">↗</span>
+          <TrackedLink href="/book-assessment" intent="hero_assessment" label="Book Athlete Assessment">
+            Book Athlete Assessment <span aria-hidden="true">↗</span>
           </TrackedLink>
-          <VideoModalButton hero />
+          <TrackedLink href={`${bookingUrl}&service=pt`} intent="hero_sports_pt" label="Book Sports PT" variant="ghost">
+            Book Sports PT <span aria-hidden="true">↗</span>
+          </TrackedLink>
         </div>
+        <VideoModalButton hero />
       </div>
     </section>
   );
