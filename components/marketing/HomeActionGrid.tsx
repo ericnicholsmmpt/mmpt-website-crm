@@ -6,7 +6,7 @@ import { bookingUrl, servicePrices } from "../../lib/content/site";
 const services = [
   {
     title: "Athlete Assessment",
-    price: <span><strong>{servicePrices.baseballAssessment}</strong> for baseball assessment</span>,
+    price: <span className="text-balance"><strong>{servicePrices.baseballAssessment}</strong> for Baseball Movement Assessment</span>,
     copy: "Measure movement, strength and power to see where to focus your training.",
     image: "/images/athlete-assessment.jpeg",
     service: "athlete_assessment",
@@ -15,7 +15,9 @@ const services = [
   },
   {
     title: "Sports Physical Therapy",
-    price: <strong>{servicePrices.sportsPhysicalTherapy}</strong>,
+    price: servicePrices.sportsPhysicalTherapy.map(({ amount, label }) => (
+      <span key={label}><strong>{amount}</strong> {label}</span>
+    )),
     copy: "Work one-on-one with a physical therapist on your return to practice and competition.",
     image: "/images/sports-pt-current.jpeg",
     service: "pt",

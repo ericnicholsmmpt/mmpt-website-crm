@@ -150,7 +150,10 @@ export type ServiceDefinition = {
 
 export const servicePrices = {
   baseballAssessment: "$250",
-  sportsPhysicalTherapy: "$180/visit",
+  sportsPhysicalTherapy: [
+    { amount: "$250", label: "initial evaluation" },
+    { amount: "$180", label: "per follow-up visit" },
+  ],
   armCapacityAssessment: "$180",
   precisionArmCare: "$49/month",
 };
@@ -162,7 +165,7 @@ export const services: ServiceDefinition[] = [
     shortTitle: "Sports Physical Therapy",
     tag: "Injury + return to sport",
     image: "/images/return-to-sport.jpeg",
-    priceLines: [servicePrices.sportsPhysicalTherapy],
+    priceLines: servicePrices.sportsPhysicalTherapy.map(({ amount, label }) => `${amount} ${label}`),
     summary:
       "Our Atlanta sports physical therapists help athletes recover from injuries, rebuild strength, and return to competition through individualized rehabilitation, objective testing, and sport-specific training.",
     bullets: [
