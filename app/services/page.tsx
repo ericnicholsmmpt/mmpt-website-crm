@@ -119,8 +119,8 @@ export default function ServicesPage() {
         </div>
 
         <Image
-          src="/images/mmpt-platform-coach-login-preview.png"
-          alt="MMPT platform sign-in for coaches"
+          src="/images/mmpt-dashboard-login-preview.png"
+          alt="Movement Performance dashboard sign-in with player profiles, training programs, coaching tools, and parent access"
           width={2940}
           height={1364}
           sizes="(min-width: 1024px) 45vw, 100vw"
