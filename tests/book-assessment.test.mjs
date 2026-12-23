@@ -17,11 +17,13 @@ test("homepage offers assessment and sports PT separately above the video", () =
   assert.equal(links.length, 2);
   assert.match(links[0][2], /Book Athlete Assessment/);
   assert.equal(links[0][1], "/book-assessment");
-  assert.match(links[1][2], /Book Sports PT/);
+  assert.match(links[1][2], /Book Sports Physical Therapy/);
+  assert.match(html, />Sports Physical Therapy<\/h3>/);
+  assert.match(html, />Sports Physical Therapy \/ Return to Sport<\/span>/);
   const pt = new URL(links[1][1].replaceAll("&amp;", "&"));
   assert.equal(pt.origin, "https://movementmedicinellc.janeapp.com");
   assert.equal(pt.searchParams.get("service"), "pt");
-  assert.ok(hero.indexOf("Watch our assessment") > hero.indexOf("Book Sports PT"));
+  assert.ok(hero.indexOf("Watch our assessment") > hero.indexOf("Book Sports Physical Therapy"));
   assert.ok(html.indexOf("Know your numbers.") > html.indexOf(hero) + hero.length);
 });
 
@@ -34,7 +36,7 @@ test("rendered assessment buttons use Platform routing while PT and arm care kee
       if (/^(?:book (?:an |athlete )?)?assessment(?: directly)?$/i.test(label)) {
         assert.equal(href.split("?")[0], "/book-assessment", `${page} – ${label}`);
         labels.push(label);
-      } else if (/^book (?:sports PT|arm capacity assessment|appointment)$/i.test(label)) {
+      } else if (/^book (?:sports (?:PT|physical therapy)|arm capacity assessment|appointment)$/i.test(label)) {
         assert.equal(new URL(href).hostname, "movementmedicinellc.janeapp.com");
       }
     }

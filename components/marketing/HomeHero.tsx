@@ -25,8 +25,8 @@ export default function HomeHero() {
           <TrackedLink href="/book-assessment" intent="hero_assessment" label="Book Athlete Assessment">
             Book Athlete Assessment <span aria-hidden="true">↗</span>
           </TrackedLink>
-          <TrackedLink href={`${bookingUrl}&service=pt`} intent="hero_sports_pt" label="Book Sports PT" variant="ghost">
-            Book Sports PT <span aria-hidden="true">↗</span>
+          <TrackedLink href={`${bookingUrl}&service=pt`} intent="hero_sports_pt" label="Book Sports Physical Therapy" variant="ghost">
+            Book Sports Physical Therapy <span aria-hidden="true">↗</span>
           </TrackedLink>
         </div>
         <VideoModalButton hero />
