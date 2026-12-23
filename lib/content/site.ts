@@ -148,6 +148,13 @@ export type ServiceDefinition = {
   faqs: ServiceFaq[];
 };
 
+export const servicePrices = {
+  baseballAssessment: "$250",
+  sportsPhysicalTherapy: "$180/visit",
+  armCapacityAssessment: "$180",
+  precisionArmCare: "$49/month",
+};
+
 export const services: ServiceDefinition[] = [
   {
     slug: "sports-medicine-physical-therapy",
@@ -155,7 +162,7 @@ export const services: ServiceDefinition[] = [
     shortTitle: "Sports Physical Therapy",
     tag: "Injury + return to sport",
     image: "/images/return-to-sport.jpeg",
-    priceLines: ["$180/visit"],
+    priceLines: [servicePrices.sportsPhysicalTherapy],
     summary:
       "Our Atlanta sports physical therapists help athletes recover from injuries, rebuild strength, and return to competition through individualized rehabilitation, objective testing, and sport-specific training.",
     bullets: [
@@ -203,7 +210,7 @@ export const services: ServiceDefinition[] = [
     imageOverlayClassName:
       "bg-[linear-gradient(180deg,rgba(0,0,0,0.03)_0%,rgba(0,0,0,0.14)_38%,rgba(20,4,4,0.68)_100%)]",
     badgeClassName: "left-4 top-4 px-3.5 py-1.5 sm:left-5 sm:top-5",
-    priceLines: ["$250"],
+    priceLines: [servicePrices.baseballAssessment],
     serviceNote:
       "MMPT also offers sport-specific athlete assessments beyond baseball.",
     summary:
@@ -350,7 +357,7 @@ export const services: ServiceDefinition[] = [
     shortTitle: "Baseball Arm Capacity Assessment",
     tag: "Throwing durability",
     image: "/images/arm-care-clean.jpeg",
-    priceLines: ["$180"],
+    priceLines: [servicePrices.armCapacityAssessment],
     summary:
       "A baseball-specific arm assessment designed to show what your arm is currently tolerating, where durability may be limited, and what the next step should be for recovery, workload management, and long-term throwing health.",
     bullets: [
@@ -394,7 +401,7 @@ export const services: ServiceDefinition[] = [
     shortTitle: "Precision Arm Care Program",
     tag: "Assessment-driven arm durability",
     image: "/images/precision-arm-care-hero.png",
-    priceLines: ["$49/month"],
+    priceLines: [servicePrices.precisionArmCare],
     serviceNote:
       "Baseball Arm Capacity Assessment required before starting the Precision Arm Care Program.",
     ctaHref: `${bookingUrl}&service=arm_care`,
