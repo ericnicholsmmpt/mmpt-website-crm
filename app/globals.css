@@ -202,7 +202,8 @@ details[open] > summary::after { content: '−'; }
 }
 .home-hero-content { width: min(100% - 96px, 1264px); margin-inline: auto; padding-block: clamp(55px, 5.3vw, 86px); }
 :is(.home-hero, .page-intro, .legal-page header) .kicker { display: flex; align-items: center; gap: 14px; color: #eee; font-size: .8rem; letter-spacing: .09em; }
-:is(.home-hero, .page-intro, .legal-page header) .kicker::before {
+.home-hero .kicker { transform: translateY(-12px); }
+:is(.page-intro, .legal-page header) .kicker::before {
   content: ""; display: inline-block; width: 6px; height: 1.22em; background: var(--red); transform: skew(-18deg); box-shadow: 10px 0 var(--red); margin: 0 10px 0 3px;
 }
 .home-hero h1 {
