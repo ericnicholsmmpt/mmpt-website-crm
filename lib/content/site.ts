@@ -152,7 +152,7 @@ export const services: ServiceDefinition[] = [
   {
     slug: "sports-medicine-physical-therapy",
     title: "Sports Physical Therapy in Atlanta",
-    shortTitle: "Sports PT",
+    shortTitle: "Sports Physical Therapy",
     tag: "Injury + return to sport",
     image: "/images/return-to-sport.jpeg",
     priceLines: ["$180/visit"],
