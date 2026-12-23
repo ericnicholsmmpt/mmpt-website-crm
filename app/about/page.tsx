@@ -229,7 +229,7 @@ export default function AboutPage() {
           <>
             <TrackedLink
               href="/book-assessment"
-              intent="about_assessment_booking"
+              intent="about_bottom_assessment"
               label="Book Assessment"
             >
               Book Assessment

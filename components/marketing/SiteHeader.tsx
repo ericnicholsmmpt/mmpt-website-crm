@@ -110,7 +110,7 @@ export default function SiteHeader({ overlay = false }: SiteHeaderProps) {
         <div id="mobile-nav" className="border-t border-white/10 bg-[#111111] min-[1120px]:hidden">
           <div className="mx-auto grid w-full max-w-[1440px] gap-3 px-4 py-4 sm:px-7 lg:px-10">
             <div className="min-[520px]:hidden">
-              <TrackedLink href="/book-assessment" intent="global_booking_mobile" label="Book Assessment Mobile" className="w-full">
+              <TrackedLink href="/book-assessment" intent="mobile_menu_assessment" label="Book Assessment Mobile" className="w-full">
                 Book assessment
               </TrackedLink>
             </div>

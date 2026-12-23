@@ -2,6 +2,7 @@
 
 import type { FormEvent } from "react";
 import { useRef, useState } from "react";
+import { trackInquiry } from "../../lib/website-analytics";
 import { TrackedLink } from "../ui/TrackedLink";
 
 type FormStatus = "idle" | "sending" | "sent" | "error";
@@ -31,6 +32,7 @@ export default function LeadCaptureForm({
   source = "lead_capture_form",
   home = false,
 }: LeadCaptureFormProps) {
+  const submitting = useRef(false);
   const formRef = useRef<HTMLFormElement>(null);
   const [status, setStatus] = useState<FormStatus>("idle");
   const [message, setMessage] = useState("");
@@ -63,6 +65,12 @@ export default function LeadCaptureForm({
       throw new Error(result?.error ?? "Unable to submit lead.");
     }
 
+    // The API also returns 201 on its console-only fallback. Only count an
+    // inquiry when the clinic has a stored record or a delivered notification.
+    if (result?.ok === true && (result.storage === "supabase" || result.notification === "sent")) {
+      trackInquiry(source);
+    }
+
     setStatus("sent");
     setMessage(
       result?.message ??
@@ -74,7 +82,9 @@ export default function LeadCaptureForm({
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
+    if (submitting.current) return;
     const formData = new FormData(event.currentTarget);
+    submitting.current = true;
 
     try {
       await submitLead(formData);
@@ -85,6 +95,8 @@ export default function LeadCaptureForm({
           ? error.message
           : "Unexpected issue submitting. Please try again."
       );
+    } finally {
+      submitting.current = false;
     }
   }
 
