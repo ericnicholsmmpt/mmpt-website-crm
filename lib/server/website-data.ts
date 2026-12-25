@@ -51,6 +51,38 @@ function safeUrl(input: string) {
   }
 }
 
+// Report only bounded outcomes. Provider errors can echo the submitted row,
+// URL or recipient, including on the identity writes that precede a lead.
+type Outcome = "supabase" | "accepted" | "skipped" | "failed";
+type Category = "none" | "unconfigured" | "rejected" | "invalid_response" | "timeout" | "unavailable";
+
+export class ProviderRejection extends Error {}
+export class InvalidReceipt extends Error {}
+
+export async function recordOutcome<T extends Outcome>(
+  requestId: string,
+  subsystem: "lead_identity" | "lead_storage" | "lead_email" | "track_identity" | "track_storage",
+  operation: () => Promise<T>
+): Promise<T | "failed"> {
+  let outcome: T | "failed";
+  let category: Category = "none";
+  try {
+    outcome = await operation();
+    if (outcome === "skipped") category = "unconfigured";
+  } catch (error) {
+    outcome = "failed";
+    if (error instanceof ProviderRejection) category = "rejected";
+    else if (error instanceof InvalidReceipt) category = "invalid_response";
+    else if (error instanceof Error && error.name === "TimeoutError") category = "timeout";
+    else category = "unavailable";
+  }
+
+  const diagnostic = { requestId, subsystem, outcome, category };
+  if (outcome === "failed") console.error(diagnostic);
+  else console.info(diagnostic);
+  return outcome;
+}
+
 function env() {
   return {
     url: process.env.SUPABASE_URL || "",
@@ -141,7 +173,7 @@ async function supabaseWrite(
   table: string,
   rows: Record<string, unknown> | Record<string, unknown>[],
   options?: {
-    upsert?: boolean;
+    ignoreDuplicates?: boolean;
     onConflict?: string;
   }
 ) {
@@ -161,18 +193,19 @@ async function supabaseWrite(
       apikey: serviceKey,
       Authorization: `Bearer ${serviceKey}`,
       "Content-Type": "application/json",
-      Prefer: options?.upsert ? "resolution=merge-duplicates" : "return=minimal",
+      Prefer: options?.ignoreDuplicates
+        ? "resolution=ignore-duplicates,return=minimal"
+        : "return=minimal",
     },
     body: JSON.stringify(rows),
     cache: "no-store",
+    signal: AbortSignal.timeout(4000),
   });
 
-  if (!response.ok) {
-    const details = await response.text().catch(() => "");
-    throw new Error(
-      `Supabase write failed for ${table}: ${response.status} ${details}`
-    );
-  }
+  if (!response.ok) throw new ProviderRejection();
+  // PostgREST confirms an insert with 201. A proxy page or queued write
+  // is not evidence that a lead was committed.
+  if (table === "website_leads" && response.status !== 201) throw new InvalidReceipt();
 
   return { ok: true as const, skipped: false as const };
 }
@@ -203,15 +236,11 @@ async function supabasePatch(
       },
       body: JSON.stringify(row),
       cache: "no-store",
+      signal: AbortSignal.timeout(4000),
     }
   );
 
-  if (!response.ok) {
-    const details = await response.text().catch(() => "");
-    throw new Error(
-      `Supabase patch failed for ${table}: ${response.status} ${details}`
-    );
-  }
+  if (!response.ok) throw new ProviderRejection();
 
   return { ok: true as const, skipped: false as const };
 }
@@ -227,7 +256,7 @@ export async function persistWebsiteIdentity(options: {
   const { request, path, referrer, userAgent, timestamp, identity } = options;
 
   if (!hasWebsiteDataStore()) {
-    return { storage: "console" as const };
+    return "skipped" as const;
   }
 
   const attribution = getAttribution(request);
@@ -275,29 +304,27 @@ export async function persistWebsiteIdentity(options: {
     });
   }
 
-  return { storage: "supabase" as const };
+  return "supabase" as const;
 }
 
 export async function insertWebsiteEvent(
   payload: Record<string, unknown> & { occurred_at: string }
 ) {
   if (!hasWebsiteDataStore()) {
-    console.info("[mmpt_track_store_fallback]", JSON.stringify(payload));
-    return { storage: "console" as const };
+    return "skipped" as const;
   }
 
   await supabaseWrite("website_events", payload);
-  return { storage: "supabase" as const };
+  return "supabase" as const;
 }
 
 export async function insertWebsiteLead(
-  payload: Record<string, unknown> & { submitted_at: string }
+  payload: Record<string, unknown> & { id: string; submitted_at: string }
 ) {
-  if (!hasWebsiteDataStore()) {
-    console.info("[mmpt_lead_store_fallback]", JSON.stringify(payload));
-    return { storage: "console" as const };
-  }
-
-  await supabaseWrite("website_leads", payload);
-  return { storage: "supabase" as const };
+  // A replay of the same inquiry must never overwrite a CRM record.
+  const result = await supabaseWrite("website_leads", payload, {
+    onConflict: "id",
+    ignoreDuplicates: true,
+  });
+  return result.ok ? ("supabase" as const) : ("skipped" as const);
 }

@@ -63,14 +63,49 @@ Notes:
 
 - `LEAD_NOTIFICATION_TO` supports one or many recipients separated by commas.
 - `LEAD_NOTIFICATION_FROM` should use a sender from a verified Resend domain in production.
-- If `RESEND_API_KEY` is missing, form submissions still succeed and fall back to storage/server logs without sending email.
+- Without `RESEND_API_KEY`, the email step is skipped. Only a saved lead can then succeed.
 
-## Quick verification
+## Inquiry outcomes
 
-1. Add the notification env vars locally or in Vercel.
-2. Restart the app or redeploy after saving env changes.
-3. Submit the form on `/contact`.
-4. Confirm the lead lands in Supabase or server logs and the notification email reaches the configured inbox.
+The homepage and Contact form use the same acceptance rule for the message, field reset and
+`inquiry_submit`. This preserves the email fallback used by the original analytics check.
+Resend accepting a message for processing does not establish inbox delivery.
+
+| CRM insert | Email API | HTTP | Form and analytics |
+| --- | --- | --- | --- |
+| Saved | Accepted | 201 | Confirm save, clear, count once |
+| Saved | Failed or skipped | 201 | Confirm save, clear, count once |
+| Failed or skipped | Accepted with message ID | 202 | Explain delivery is unconfirmed, clear, count once |
+| Failed or skipped | Failed, invalid or skipped | 503 | Retain answers, offer retry and clinic phone, no conversion |
+
+A network failure or unrecognized response also retains the answers. An identity failure
+allows a save with null visitor and session links, as supported by the checked-in schema.
+The server records the submission time on the CRM row. The email omits the changing timestamp
+to keep retries identical.
+
+The mounted form keeps one random retry token in memory until acceptance. The server binds it
+to the normalized answers. Identical retries use the same primary key with
+[PostgREST duplicate ignoring](https://docs.postgrest.org/en/stable/references/api/tables_views.html#upsert)
+and the same [Resend idempotency key](https://resend.com/docs/dashboard/emails/idempotency-keys)
+for the provider’s 24-hour window. Changed answers produce a separate inquiry.
+Reloading or opening another tab starts a new attempt. This does not guarantee exactly-once
+delivery across reloads, provider timeouts or changed notification content.
+
+## Local verification
+
+Use Node 22.23 or later in the Node 22 line and installed Google Chrome. In a clean checkout
+without live credentials, build and run the tests from the repository root.
+
+```sh
+npm ci
+NEXT_PUBLIC_GA_MEASUREMENT_ID=G-DEV000 npm run build
+NEXT_PUBLIC_GA_MEASUREMENT_ID=G-DEV000 node --test tests/*.test.mjs
+node tests/inquiry.browser.mjs
+```
+
+The browser test starts a loopback-only server, substitutes fake provider responses and
+blocks external browser requests. It exercises Contact → Ask a question and the homepage.
+Do not point synthetic submissions at a deployed form.
 
 ### Site tracking
 
@@ -85,18 +120,7 @@ The tracking endpoint stores:
 - IP/user agent
 - current page URL + UTM values when available
 
-## Current fallback behavior
+## Diagnostics
 
-If Supabase environment variables are not set, the site still works and falls back to server logs.
-
-If Resend environment variables are not set, the site still works and skips the email notification.
-
-## Recommended next step
-
-After the tables are live, build a simple dashboard around:
-
-- top pages
-- top CTA clicks
-- service interest by source
-- lead volume by source
-- page-to-lead conversion by service
+Lead and tracking routes log only a fresh request ID, subsystem, outcome and bounded error
+category. Missing configuration is reported as skipped. Logs cannot be used to recover a lead.

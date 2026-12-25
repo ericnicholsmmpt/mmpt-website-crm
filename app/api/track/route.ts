@@ -6,6 +6,7 @@ import {
   getIdentity,
   insertWebsiteEvent,
   persistWebsiteIdentity,
+  recordOutcome,
   sanitizeText,
 } from "../../../lib/server/website-data";
 
@@ -49,44 +50,42 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Invalid track payload." }, { status: 400 });
   }
 
-  await persistWebsiteIdentity({
-    request,
-    path: payload.path,
-    referrer: payload.referrer,
-    userAgent,
-    timestamp,
-    identity,
-  }).catch((error) => {
-    console.error("[mmpt_track_identity_error]", error);
-  });
+  const requestId = crypto.randomUUID();
+  const identityResult = await recordOutcome(requestId, "track_identity", () =>
+    persistWebsiteIdentity({
+      request,
+      path: payload.path,
+      referrer: payload.referrer,
+      userAgent,
+      timestamp,
+      identity,
+    })
+  );
 
-  const storage = await insertWebsiteEvent({
-    visitor_id: identity.visitorId,
-    session_id: identity.sessionId,
-    event_type: payload.type,
-    intent: payload.intent,
-    label: payload.label,
-    path: payload.path,
-    referrer: payload.referrer,
-    viewport: payload.viewport,
-    current_url: payload.currentUrl,
-    utm_source: payload.utmSource,
-    utm_medium: payload.utmMedium,
-    utm_campaign: payload.utmCampaign,
-    utm_term: payload.utmTerm,
-    utm_content: payload.utmContent,
-    ip_address: ip,
-    user_agent: userAgent,
-    metadata: {},
-    occurred_at: new Date(timestamp).toISOString(),
-  }).catch((error) => {
-    console.error("[mmpt_track_store_error]", error);
-    return { storage: "console" as const };
-  });
+  const storage = await recordOutcome(requestId, "track_storage", () =>
+    insertWebsiteEvent({
+      visitor_id: identity.visitorId,
+      session_id: identity.sessionId,
+      event_type: payload.type,
+      intent: payload.intent,
+      label: payload.label,
+      path: payload.path,
+      referrer: payload.referrer,
+      viewport: payload.viewport,
+      current_url: payload.currentUrl,
+      utm_source: payload.utmSource,
+      utm_medium: payload.utmMedium,
+      utm_campaign: payload.utmCampaign,
+      utm_term: payload.utmTerm,
+      utm_content: payload.utmContent,
+      ip_address: ip,
+      user_agent: userAgent,
+      metadata: {},
+      occurred_at: new Date(timestamp).toISOString(),
+    })
+  );
 
-  console.info("[mmpt_track]", JSON.stringify(payload));
-
-  const response = NextResponse.json({ ok: true, storage: storage.storage }, { status: 200 });
-  applyIdentityCookies(response, identity);
+  const response = NextResponse.json({ ok: true, storage }, { status: 200 });
+  if (identityResult === "supabase") applyIdentityCookies(response, identity);
   return response;
 }

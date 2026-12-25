@@ -2,6 +2,7 @@
 
 import type { FormEvent } from "react";
 import { useRef, useState } from "react";
+import { displayPhone, phoneNumber } from "../../lib/seo";
 import { trackInquiry } from "../../lib/website-analytics";
 import { TrackedLink } from "../ui/TrackedLink";
 
@@ -32,6 +33,7 @@ export default function LeadCaptureForm({
   source = "lead_capture_form",
   home = false,
 }: LeadCaptureFormProps) {
+  const retryKey = useRef<string | null>(null);
   const submitting = useRef(false);
   const formRef = useRef<HTMLFormElement>(null);
   const [status, setStatus] = useState<FormStatus>("idle");
@@ -53,29 +55,31 @@ export default function LeadCaptureForm({
     setStatus("sending");
     setMessage("");
 
+    retryKey.current ??= crypto.randomUUID();
     const response = await fetch("/api/lead", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "Idempotency-Key": retryKey.current },
+      signal: AbortSignal.timeout(20000),
       body: JSON.stringify(payload),
     });
 
     const result = await response.json().catch(() => null);
 
-    if (!response.ok) {
-      throw new Error(result?.error ?? "Unable to submit lead.");
+    const saved = result?.storage === "supabase";
+    if (!response.ok || result?.ok !== true || (!saved && result.notification !== "accepted")) {
+      setStatus("error");
+      setMessage(response.status === 400
+        ? "Please check all required fields and your email address."
+        : "We couldn’t confirm your request.");
+      return;
     }
 
-    // The API also returns 201 on its console-only fallback. Only count an
-    // inquiry when the clinic has a stored record or a delivered notification.
-    if (result?.ok === true && (result.storage === "supabase" || result.notification === "sent")) {
-      trackInquiry(source);
-    }
-
+    retryKey.current = null;
+    trackInquiry(source);
     setStatus("sent");
-    setMessage(
-      result?.message ??
-        "Your request has been submitted. MMPT will review it and reach out with next steps soon."
-    );
+    setMessage(saved
+      ? "Thank you. MMPT has saved your request for review."
+      : "Our email service accepted your request. Delivery to MMPT’s inbox hasn’t been confirmed.");
     formRef.current?.reset();
   }
 
@@ -88,13 +92,9 @@ export default function LeadCaptureForm({
 
     try {
       await submitLead(formData);
-    } catch (error) {
+    } catch {
       setStatus("error");
-      setMessage(
-        error instanceof Error
-          ? error.message
-          : "Unexpected issue submitting. Please try again."
-      );
+      setMessage("We couldn’t confirm your request.");
     } finally {
       submitting.current = false;
     }
@@ -118,6 +118,8 @@ export default function LeadCaptureForm({
       </div>
       <div className={home ? "min-w-0" : "mt-6 grid gap-5 xl:grid-cols-[1.45fr_0.8fr]"}>
         <form
+          method="post"
+          action="/api/lead"
           ref={formRef}
           onSubmit={onSubmit}
           className={home ? "grid gap-5" : "grid gap-4 rounded-none border border-white/10 bg-black/45 p-4 sm:p-5"}
@@ -210,6 +212,7 @@ export default function LeadCaptureForm({
 
           {message && (
             <div
+              role={status === "error" ? "alert" : "status"}
               className={`rounded-none border px-4 py-3 text-sm ${
                 status === "error"
                   ? "border-rose-400/40 bg-rose-500/10 text-rose-200"
@@ -217,6 +220,12 @@ export default function LeadCaptureForm({
               }`}
             >
               {message}
+              {status === "error" && (
+                <>
+                  {" "}Please try again or call MMPT at{" "}
+                  <a className="underline" href={`tel:${phoneNumber}`}>{displayPhone}</a>.
+                </>
+              )}
             </div>
           )}
 
