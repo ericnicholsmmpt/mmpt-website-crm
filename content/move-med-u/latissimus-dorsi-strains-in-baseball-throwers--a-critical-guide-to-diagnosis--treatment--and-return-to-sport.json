@@ -2,7 +2,18 @@
   {
     "t": "p",
     "c": [
-      "In the world of baseball—especially among high-velocity pitchers—latissimus dorsi (lat) strains have emerged as a growing source of shoulder pain and missed playing time. Once considered rare, advances in diagnostic imaging and an emphasis on performance metrics have spotlighted the importance of the lat in the throwing motion. Understanding this injury is key to achieving a safe and successful return to the mound."
+      {
+        "t": "em",
+        "c": [
+          "Research updated December 26, 2026"
+        ]
+      }
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "You feel a sharp pull behind your throwing shoulder as your arm comes forward. Your next pitch loses velocity. Should you try another throw to see if it loosens up?"
     ]
   },
   {
@@ -11,14 +22,82 @@
       {
         "t": "strong",
         "c": [
-          "Frequency and Risk Factors in Baseball"
+          "Stop throwing. "
         ]
       },
-      {
-        "t": "br",
-        "c": []
-      },
-      "Recent studies estimate that latissimus dorsi and teres major injuries account for approximately 2–5% of all throwing-related injuries in professional baseball (Ahmad et al., 2018). While less common than UCL injuries or rotator cuff strains, lat strains often lead to significant time lost:"
+      "Tell your coach or athletic trainer what you felt and arrange an evaluation. A pop, new bruising, marked weakness or a change in the shape of the back of your armpit deserves prompt sports medicine assessment. These can be signs of a significant tear. [1]"
+    ]
+  },
+  {
+    "t": "h2",
+    "c": [
+      "What does a lat strain feel like?"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "The latissimus dorsi, or lat, runs from your back to your upper arm. It works with a smaller muscle called the teres major to pull your arm toward your body, move it backward and rotate it inward. Both muscles help accelerate the arm during a pitch. [1]"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Some pitchers can point to the exact throw that hurt. Others notice soreness near the back of the armpit, a drop in velocity or discomfort when pulling against resistance. A rotator cuff injury can cause similar symptoms. Where you feel pain is one clue, but it cannot tell you which tissue is injured or how severe the injury is. [1, 2]"
+    ]
+  },
+  {
+    "t": "h2",
+    "c": [
+      "What should the evaluation cover?"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Tell the clinician when in your delivery the pain started and whether your workload changed recently. The exam may include checking the back of the armpit for tenderness or a change in contour, comparing shoulder motion and testing strength as you pull your arm down, back and inward. [1]"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "A routine shoulder MRI can miss part of the lat or teres major. If a tear is suspected, the clinician can request imaging that includes both muscles and their tendon attachments on the upper arm. MRI can show whether the damage is in the muscle, where muscle meets tendon or where the tendon attaches to bone. It can also show whether a torn tendon has pulled away from its attachment. [1–3]"
+    ]
+  },
+  {
+    "t": "h2",
+    "c": [
+      "When does a tear need surgery?"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Many muscle strains and partial tears improve with a break from throwing and progressive rehabilitation. A complete tear, especially one with a tendon that has pulled back from the bone, warrants early discussion with a sports orthopedic surgeon. The location of the tear, the amount of separation, the athlete’s goals and any persistent weakness all matter. [1–3]"
+    ]
+  },
+  {
+    "t": "h2",
+    "c": [
+      "How long until I can pitch again?"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Think in weeks for getting back to catch and often months for getting back into games. Your injury, strength and response to throwing will guide the pace. Use these averages to plan with your coach and clinician, and get clearance before advancing."
+    ]
+  },
+  {
+    "t": "h3",
+    "c": [
+      "General recovery timeline without surgery"
+    ]
+  },
+  {
+    "t": "p",
+    "c": [
+      "Nagda and colleagues followed 16 professional pitchers with lat or teres major injuries treated without surgery. They reported these average times from injury. [7]"
     ]
   },
   {
@@ -27,155 +106,51 @@
       {
         "t": "li",
         "c": [
-          "Average MLB time missed per lat/teres injury: 60–80 days (Erickson et al., 2019)"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Higher rates among starting pitchers due to repetitive high-load throwing"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Risk factors include:"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "High pitch velocity (≥90 mph)"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Inadequate trunk and scapular strength"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Poor deceleration mechanics"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Overuse without proper rest and recovery periods"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "strong",
-        "c": [
-          "What Is a Latissimus Dorsi Strain?"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      },
-      "The latissimus dorsi is a broad, powerful muscle that originates from the lower spine and pelvis and inserts onto the humerus (upper arm bone). It plays a vital role in:"
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Arm extension"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Internal rotation"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Adduction"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Forceful deceleration of the arm after ball release"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "A lat strain typically occurs during the late cocking or acceleration phase of pitching when the arm is under extreme stress. "
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "The strain can involve:"
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Muscle belly"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Musculotendinous junction"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Tendon near the humeral insertion",
           {
-            "t": "br",
-            "c": []
-          }
+            "t": "strong",
+            "c": [
+              "About 5 weeks to start throwing. "
+            ]
+          },
+          "Pitchers resumed throwing after an average of 35.6 days."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          {
+            "t": "strong",
+            "c": [
+              "About 9 weeks to pitch off a mound. "
+            ]
+          },
+          "Pitchers reached this milestone after an average of 61.9 days."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          {
+            "t": "strong",
+            "c": [
+              "About 12 weeks to return to games for those who came back that season. "
+            ]
+          },
+          "These pitchers missed an average of 82.4 days. Nine of the 16 pitchers missed the rest of the season."
         ]
       }
     ]
   },
   {
+    "t": "h3",
+    "c": [
+      "What did the study of 120 professional pitchers find?"
+    ]
+  },
+  {
     "t": "p",
     "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Signs and Symptoms"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      },
-      "Athletes with a lat strain often describe:"
+      "Erickson and colleagues measured a different milestone in 120 professional pitchers with lat or teres major tears. They tracked who returned to their previous level of competition and how long that took. In each group, 75% returned to that level. [4]"
     ]
   },
   {
@@ -184,37 +159,25 @@
       {
         "t": "li",
         "c": [
-          "Sudden, sharp or pulling pain in the back of the shoulder, below the scapula"
+          {
+            "t": "strong",
+            "c": [
+              "Without surgery (107 pitchers). "
+            ]
+          },
+          "Average time to return was 170 days, or about 5½ months."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Pain during arm extension or deceleration"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Weakness with throwing or pulling motions"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Tenderness along the posterior axilla (armpit)"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Visible bruising in moderate to severe cases"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Decreased throwing velocity or early arm fatigue"
+          {
+            "t": "strong",
+            "c": [
+              "With surgery (13 pitchers). "
+            ]
+          },
+          "Average time to return was 406 days, or about 13 months."
         ]
       }
     ]
@@ -222,27 +185,19 @@
   {
     "t": "p",
     "c": [
-      {
-        "t": "br",
-        "c": []
-      },
-      "Early symptoms are sometimes misdiagnosed as rotator cuff or posterior capsule injuries, highlighting the importance of an accurate clinical assessment."
+      "The 12-week figure only includes pitchers who made it back that season. The larger study tracked return to the same competitive level, even if that took longer. Recovery times varied widely, and players were not randomly assigned to treatment. These studies cannot tell you which treatment would get you back faster or predict when a high school pitcher with a mild strain will be ready. [2, 4, 7]"
+    ]
+  },
+  {
+    "t": "h2",
+    "c": [
+      "What does a return to throwing look like?"
     ]
   },
   {
     "t": "p",
     "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Diagnosis and Imaging"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      },
-      "A combination of clinical exam and imaging is essential:"
+      "Your clinician can use these milestones to guide progress. They are general principles for throwers, and your care team may adjust them for your injury. After surgery, follow your surgeon’s restrictions. [1, 5]"
     ]
   },
   {
@@ -251,19 +206,31 @@
       {
         "t": "li",
         "c": [
-          "Palpation along the posterior shoulder and axillary fold"
+          "Restore comfortable motion. Daily activities should be pain-free. Work toward the shoulder motion you normally use to throw."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Resisted shoulder extension and internal rotation testing reproduce pain"
+          "Rebuild strength. Gradually load the injured muscle and train the shoulder blade muscles, trunk and legs. Your clinician can check strength and control before adding faster drills."
         ]
       },
       {
         "t": "li",
         "c": [
-          "MRI with specific latissimus and teres imaging sequences confirms diagnosis, grading severity (Grade I–III)"
+          "Prepare for catch. Before throwing, demonstrate pain-free motion, appropriate strength and the ability to tolerate throwing-related drills, such as controlled medicine ball throws."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Build up on flat ground. Once cleared, start with easy throws. Track distance, effort and number of throws, along with how the arm feels during the session and the next day."
+        ]
+      },
+      {
+        "t": "li",
+        "c": [
+          "Return to the mound. Build through bullpens and simulated game situations before competing. Agree on a workload and recovery plan with your clinician and coach."
         ]
       }
     ]
@@ -271,390 +238,77 @@
   {
     "t": "p",
     "c": [
-      {
-        "t": "br",
-        "c": []
-      },
-      "Ultrasound can also be helpful for dynamic assessment in experienced hands."
+      "If the familiar pain returns, stop the session and check in with your clinician before throwing again. An easy game of catch tells you how your arm handled that session. A full bullpen puts different demands on it. [1, 5]"
+    ]
+  },
+  {
+    "t": "h2",
+    "c": [
+      "Can I prevent another lat strain?"
     ]
   },
   {
     "t": "p",
     "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Treatment Options"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      },
-      "Treatment is almost always non-surgical for partial strains."
+      "In professional baseball, starters and pitchers with heavier workloads had a higher risk of lat and teres major tears. That association does not establish a specific velocity at which a pitcher becomes unsafe. No single warm-up drill has been shown to prevent these tears. [1, 6]"
     ]
   },
   {
     "t": "p",
     "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Phase 1: Acute Management (0–10 Days)"
-        ]
-      }
+      "One practical step is to keep a shared throwing log. If you pitch for two teams, make sure both coaches know about games, bullpens and other high-effort throwing sessions before planning your next outing."
     ]
   },
   {
-    "t": "ul",
+    "t": "h2",
+    "c": [
+      "Research cited"
+    ]
+  },
+  {
+    "t": "ol",
     "c": [
       {
         "t": "li",
         "c": [
-          "Rest from throwing and overhead activitiesIce and anti-inflammatory measures"
+          "Lehane et al. Approach to diagnosing and treating tears of the latissimus dorsi and teres major (2025). PMCID PMC12573627."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Protect the shoulder with pain-free range of motion exercises for the scapula and trunk."
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "br",
-        "c": []
-      },
-      {
-        "t": "strong",
-        "c": [
-          "Phase 2: Controlled Mobility and Strengthening (2–4 Weeks)"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      }
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Progress to isometric latissimus strengthening (e.g., prone scapular sets, isometric pulls)"
+          "Systematic review of operative and nonoperative treatment in professional baseball pitchers (2023). PMID 37720893."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Gentle core strengthening and posterior shoulder mobility work"
+          "Erickson et al. Magnetic resonance imaging grading system for tears of the latissimus dorsi and teres major (2019). PMCID PMC6700928."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Initiate scapular stabilization drills"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "br",
-        "c": []
-      },
-      {
-        "t": "strong",
-        "c": [
-          "Phase 3: Functional Strengthening and Plyometrics (4–6 Weeks)"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      }
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Eccentric and concentric latissimus strengthening (e.g., resisted rows, banded pulls)"
+          "Erickson et al. Performance and return to sport after latissimus dorsi and teres major tears among professional baseball pitchers (2019). PMID 30897340."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Medicine ball rotational throws and overhead slams with controlled loading"
+          "Sgroi and Zajac. Return to throwing after shoulder or elbow injury (2018). PMID 29450826."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Address kinetic chain deficits (hips, thoracic spine, core)"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "br",
-        "c": []
-      },
-      {
-        "t": "strong",
-        "c": [
-          "Phase 4: Sport-Specific Progression (6–10+ Weeks)"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      }
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Graduated throwing program with careful monitoring of pain and mechanics"
+          "Workload and latissimus dorsi and teres major tears in professional baseball pitchers (2022). PMID 34861404."
         ]
       },
       {
         "t": "li",
         "c": [
-          "Plyometric throwing drills before full bullpen or game scenarios"
+          "Nagda et al. Management and outcomes of latissimus dorsi and teres major injuries in professional baseball pitchers (2011). PMID 21880950."
         ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Return to Sport Timelines"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Grade I (mild strain): 4–6 weeks"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Grade II (moderate tear): 8–10 weeks"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Grade III (complete tear): 12+ weeks; surgical repair may be required but is rare"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "br",
-        "c": []
-      },
-      "According to Erickson et al. (2019), 86% of professional baseball players returned to their pre-injury level of play following conservative management of lat/teres injuries."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "However, those who returned too soon without full strength and mechanics restoration had higher recurrence rates and prolonged disability."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Risk of Recurrence and Prevention"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      },
-      "Risk of recurrence stems from:"
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Incomplete lat strength restoration"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Lack of trunk rotational control"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Return to throwing with altered mechanics (often subconsciously offloading the lat)"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Prevention Strategies"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      }
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Rotational and deceleration strength training (e.g., anti-rotation core drills, eccentric lat pull-ins)"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Total body mobility maintenance, especially hips and thoracic spine"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Workload monitoring (pitch counts, recovery days)"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Emphasize proper deceleration mechanics during throwing"
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Incorporate lat activation exercises into regular warm-ups"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "strong",
-        "c": [
-          "Summary"
-        ]
-      },
-      {
-        "t": "br",
-        "c": []
-      },
-      "Latissimus dorsi strains, while less frequent than other throwing injuries, can be among the most disabling if not properly managed. With early diagnosis, structured rehab, and an emphasis on kinetic chain efficiency, baseball throwers can achieve full recovery—and potentially return even stronger than before."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      "Patience, precision, and progressive strength-building are the cornerstones of success."
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "strong",
-        "c": [
-          "References"
-        ]
-      }
-    ]
-  },
-  {
-    "t": "ul",
-    "c": [
-      {
-        "t": "li",
-        "c": [
-          "Ahmad CS, et al. (2018). Latissimus dorsi and teres major injuries in professional baseball pitchers: A review. Journal of the American Academy of Orthopaedic Surgeons, 26(2): 59–65."
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Erickson BJ, et al. (2019). Latissimus dorsi and teres major tears in Major League Baseball pitchers: Return to play and performance analysis. Orthopaedic Journal of Sports Medicine, 7(8): 2325967119862641."
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Aoki M, et al. (2004). Latissimus dorsi transfer for irreparable rotator cuff tears: A biomechanical study. Journal of Shoulder and Elbow Surgery, 13(6): 611–615."
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Schickendantz MS, et al. (2009). Shoulder injuries in the overhead athlete: The role of the latissimus dorsi and teres major muscles. Clinics in Sports Medicine, 28(4): 619–628."
-        ]
-      },
-      {
-        "t": "li",
-        "c": [
-          "Camp CL, et al. (2018). Epidemiology and impact of latissimus dorsi and teres major injuries in professional baseball pitchers. American Journal of Sports Medicine, 46(7): 1720–1726."
-        ]
-      }
-    ]
-  },
-  {
-    "t": "p",
-    "c": [
-      {
-        "t": "br",
-        "c": []
       }
     ]
   }
