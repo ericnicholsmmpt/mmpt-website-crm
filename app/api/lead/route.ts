@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import {
   applyIdentityCookies,
@@ -6,6 +7,9 @@ import {
   getIdentity,
   insertWebsiteLead,
   persistWebsiteIdentity,
+  InvalidReceipt,
+  ProviderRejection,
+  recordOutcome,
   sanitizeText,
 } from "../../../lib/server/website-data";
 
@@ -31,7 +35,6 @@ type LeadNotificationInput = {
   source: string;
   pagePath: string;
   currentUrl: string;
-  submittedAtIso: string;
 };
 
 const defaultLeadNotificationTo = "eric@mmptperformance.com";
@@ -60,11 +63,22 @@ function parseNotificationRecipients(input: string | undefined) {
   return recipients.length ? recipients : [defaultLeadNotificationTo];
 }
 
-async function sendLeadNotificationEmail(lead: LeadNotificationInput) {
+// Bind the retry token to the normalized fields. A reused token with edited
+// answers must not silently match a previous row. Never log either value.
+function inquiryId(token: string | null, fields: LeadPayload) {
+  if (!token || !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(token)) {
+    return crypto.randomUUID();
+  }
+  const hex = createHash("sha256").update(JSON.stringify([token, fields])).digest("hex");
+  return [hex.slice(0, 8), hex.slice(8, 12), hex.slice(12, 16), hex.slice(16, 20), hex.slice(20, 32)].join("-");
+}
+
+// Keep the email identical on retries. Server timestamps belong on the CRM row.
+async function sendLeadNotificationEmail(id: string, lead: LeadNotificationInput) {
   const resendApiKey = process.env.RESEND_API_KEY;
 
   if (!resendApiKey) {
-    return { status: "skipped" as const };
+    return "skipped" as const;
   }
 
   const to = parseNotificationRecipients(process.env.LEAD_NOTIFICATION_TO);
@@ -77,7 +91,6 @@ async function sendLeadNotificationEmail(lead: LeadNotificationInput) {
     phone: escapeHtml(lead.phone),
     source: escapeHtml(lead.source),
     pagePath: escapeHtml(lead.pagePath || "Unknown"),
-    submittedAtIso: escapeHtml(lead.submittedAtIso),
     interestList: escapeHtml(interestList),
     goal: escapeHtml(lead.goal),
     currentUrl: escapeHtml(lead.currentUrl || "Unknown"),
@@ -91,7 +104,6 @@ async function sendLeadNotificationEmail(lead: LeadNotificationInput) {
     `Phone: ${lead.phone}`,
     `Source: ${lead.source}`,
     `Page: ${lead.pagePath || "Unknown"}`,
-    `Submitted: ${lead.submittedAtIso}`,
     `Interests: ${interestList}`,
     "",
     "Goal:",
@@ -108,7 +120,6 @@ async function sendLeadNotificationEmail(lead: LeadNotificationInput) {
       <p style="margin:0 0 12px;"><strong>Phone:</strong> ${safeLead.phone}</p>
       <p style="margin:0 0 12px;"><strong>Source:</strong> ${safeLead.source}</p>
       <p style="margin:0 0 12px;"><strong>Page:</strong> ${safeLead.pagePath}</p>
-      <p style="margin:0 0 12px;"><strong>Submitted:</strong> ${safeLead.submittedAtIso}</p>
       <p style="margin:0 0 12px;"><strong>Interests:</strong> ${safeLead.interestList}</p>
       <div style="margin:20px 0;padding:16px;border:1px solid #e5e7eb;border-radius:12px;background:#f9fafb;">
         <p style="margin:0 0 8px;"><strong>Goal</strong></p>
@@ -121,9 +132,11 @@ async function sendLeadNotificationEmail(lead: LeadNotificationInput) {
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
+      "Idempotency-Key": `website-lead/${id}`,
       Authorization: `Bearer ${resendApiKey}`,
       "Content-Type": "application/json",
     },
+    signal: AbortSignal.timeout(6000),
     body: JSON.stringify({
       from,
       to,
@@ -134,16 +147,14 @@ async function sendLeadNotificationEmail(lead: LeadNotificationInput) {
     }),
   });
 
-  if (!response.ok) {
-    const details = await response.text().catch(() => "");
-    throw new Error(`Resend request failed: ${response.status} ${details}`);
-  }
-
-  return { status: "sent" as const };
+  if (!response.ok) throw new ProviderRejection();
+  const receipt = await response.json().catch(() => null);
+  if (typeof receipt?.id !== "string" || !receipt.id.trim()) throw new InvalidReceipt();
+  return "accepted" as const;
 }
 
 export async function POST(request: NextRequest) {
-  const payload: LeadPayload = await request.json().catch(() => ({}));
+  const payload: LeadPayload = (await request.json().catch(() => null)) ?? {};
 
   const firstName = sanitizeText(payload.firstName, 160);
   const lastName = sanitizeText(payload.lastName, 160);
@@ -175,98 +186,62 @@ export async function POST(request: NextRequest) {
   }
   const userAgent = sanitizeText(request.headers.get("user-agent"), 500);
   const ip = getClientIp(request);
-  const submittedAtIso = new Date(submittedAt).toISOString();
 
-  const lead = {
-    id: crypto.randomUUID(),
-    visitorId: identity.visitorId,
-    sessionId: identity.sessionId,
-    firstName,
-    lastName,
-    email,
-    phone,
-    goal,
-    interests,
-    source,
-    ts: submittedAt,
-    ip: ip || "unknown",
-    ua: userAgent,
-    currentUrl: attribution.currentUrl,
-    pagePath,
-    utmSource: attribution.utmSource,
-    utmMedium: attribution.utmMedium,
-    utmCampaign: attribution.utmCampaign,
-    utmTerm: attribution.utmTerm,
-    utmContent: attribution.utmContent,
-  };
+  const requestId = crypto.randomUUID();
+  const fields = { firstName, lastName, email, phone, goal, interests, source };
+  const id = inquiryId(request.headers.get("Idempotency-Key"), fields);
+  const path = pagePath || "/contact";
 
-  await persistWebsiteIdentity({
-    request,
-    path: pagePath || "/contact",
-    referrer: attribution.currentUrl,
-    userAgent,
-    timestamp: submittedAt,
-    identity,
-  }).catch((error) => {
-    console.error("[mmpt_lead_identity_error]", error);
-  });
-
-  const storage = await insertWebsiteLead({
-    id: lead.id,
-    visitor_id: lead.visitorId,
-    session_id: lead.sessionId,
-    first_name: firstName,
-    last_name: lastName,
-    email,
-    phone,
-    goal,
-    interests,
-    source,
-    path: pagePath || "/contact",
-    current_url: attribution.currentUrl,
-    utm_source: attribution.utmSource,
-    utm_medium: attribution.utmMedium,
-    utm_campaign: attribution.utmCampaign,
-    utm_term: attribution.utmTerm,
-    utm_content: attribution.utmContent,
-    ip_address: ip,
-    user_agent: userAgent,
-    submitted_at: submittedAtIso,
-  }).catch((error) => {
-    console.error("[mmpt_lead_store_error]", error);
-    return { storage: "console" as const };
-  });
-
-  const notification = await sendLeadNotificationEmail({
-    firstName,
-    lastName,
-    email,
-    phone,
-    goal,
-    interests,
-    source,
-    pagePath: pagePath || "/contact",
-    currentUrl: attribution.currentUrl,
-    submittedAtIso,
-  }).catch((error) => {
-    console.error("[mmpt_lead_notification_error]", error);
-    return { status: "failed" as const };
-  });
-
-  console.info("[mmpt_lead_capture]", JSON.stringify(lead));
-
-  const response = NextResponse.json(
-    {
-      ok: true,
-      leadId: lead.id,
-      storage: storage.storage,
-      notification: notification.status,
-      message: "Your request has been submitted. MMPT will review it and reach out with next steps soon.",
-    },
-    { status: 201 }
+  // Neither a slow email API nor a failed analytics identity should block capture.
+  const emailResult = recordOutcome(requestId, "lead_email", () =>
+    sendLeadNotificationEmail(id, { ...fields, pagePath: path, currentUrl: attribution.currentUrl })
   );
+  const identityResult = await recordOutcome(requestId, "lead_identity", () =>
+    persistWebsiteIdentity({
+      request,
+      path,
+      referrer: attribution.currentUrl,
+      userAgent,
+      timestamp: submittedAt,
+      identity,
+    })
+  );
+  const storage = await recordOutcome(requestId, "lead_storage", () =>
+    insertWebsiteLead({
+      id,
+      visitor_id: identityResult === "supabase" ? identity.visitorId : null,
+      session_id: identityResult === "supabase" ? identity.sessionId : null,
+      first_name: firstName,
+      last_name: lastName,
+      email,
+      phone,
+      goal,
+      interests,
+      source,
+      path,
+      current_url: attribution.currentUrl,
+      utm_source: attribution.utmSource,
+      utm_medium: attribution.utmMedium,
+      utm_campaign: attribution.utmCampaign,
+      utm_term: attribution.utmTerm,
+      utm_content: attribution.utmContent,
+      ip_address: ip,
+      user_agent: userAgent,
+      submitted_at: new Date(submittedAt).toISOString(),
+    })
+  );
+  const notification = await emailResult;
+  const channels = { storage, notification };
+  if (storage !== "supabase" && notification !== "accepted") {
+    return NextResponse.json(
+      { ok: false, ...channels, error: "We couldn't confirm your request. Please try again or call MMPT." },
+      { status: 503 }
+    );
+  }
 
-  applyIdentityCookies(response, identity);
-
+  const response = storage === "supabase"
+    ? NextResponse.json({ ok: true, ...channels, leadId: id }, { status: 201 })
+    : NextResponse.json({ ok: true, ...channels }, { status: 202 });
+  if (identityResult === "supabase") applyIdentityCookies(response, identity);
   return response;
 }

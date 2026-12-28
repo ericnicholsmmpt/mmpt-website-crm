@@ -1,11 +1,17 @@
 "use client";
 
 import type { FormEvent } from "react";
-import { useRef, useState } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
+import { displayPhone, phoneNumber } from "../../lib/seo";
 import { trackInquiry } from "../../lib/website-analytics";
 import { TrackedLink } from "../ui/TrackedLink";
 
 type FormStatus = "idle" | "sending" | "sent" | "error";
+
+// The route expects JSON. Enable native controls only once React can submit it.
+const subscribe = () => () => {};
+const clientReady = () => true;
+const serverReady = () => false;
 
 const interests = [
   "Athlete Assessment",
@@ -32,6 +38,7 @@ export default function LeadCaptureForm({
   source = "lead_capture_form",
   home = false,
 }: LeadCaptureFormProps) {
+  const retryKey = useRef<string | null>(null);
   const submitting = useRef(false);
   const formRef = useRef<HTMLFormElement>(null);
   const [status, setStatus] = useState<FormStatus>("idle");
@@ -53,29 +60,31 @@ export default function LeadCaptureForm({
     setStatus("sending");
     setMessage("");
 
+    retryKey.current ??= crypto.randomUUID();
     const response = await fetch("/api/lead", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "Idempotency-Key": retryKey.current },
+      signal: AbortSignal.timeout(20000),
       body: JSON.stringify(payload),
     });
 
     const result = await response.json().catch(() => null);
 
-    if (!response.ok) {
-      throw new Error(result?.error ?? "Unable to submit lead.");
+    const saved = result?.storage === "supabase";
+    if (!response.ok || result?.ok !== true || (!saved && result.notification !== "accepted")) {
+      setStatus("error");
+      setMessage(response.status === 400
+        ? "Please check all required fields and your email address."
+        : "We couldn’t confirm your request.");
+      return;
     }
 
-    // The API also returns 201 on its console-only fallback. Only count an
-    // inquiry when the clinic has a stored record or a delivered notification.
-    if (result?.ok === true && (result.storage === "supabase" || result.notification === "sent")) {
-      trackInquiry(source);
-    }
-
+    retryKey.current = null;
+    trackInquiry(source);
     setStatus("sent");
-    setMessage(
-      result?.message ??
-        "Your request has been submitted. MMPT will review it and reach out with next steps soon."
-    );
+    setMessage(saved
+      ? "Thank you. MMPT has saved your request for review."
+      : "Our email service accepted your request. Delivery to MMPT’s inbox hasn’t been confirmed.");
     formRef.current?.reset();
   }
 
@@ -88,19 +97,16 @@ export default function LeadCaptureForm({
 
     try {
       await submitLead(formData);
-    } catch (error) {
+    } catch {
       setStatus("error");
-      setMessage(
-        error instanceof Error
-          ? error.message
-          : "Unexpected issue submitting. Please try again."
-      );
+      setMessage("We couldn’t confirm your request.");
     } finally {
       submitting.current = false;
     }
   }
 
-  const disabled = status === "sending";
+  const ready = useSyncExternalStore(subscribe, clientReady, serverReady);
+  const disabled = !ready || status === "sending";
 
   return (
     <section id="book" className={home ? "section-shell home-booking" : "section-shell"}>
@@ -118,14 +124,25 @@ export default function LeadCaptureForm({
       </div>
       <div className={home ? "min-w-0" : "mt-6 grid gap-5 xl:grid-cols-[1.45fr_0.8fr]"}>
         <form
+          method="post"
+          action="/api/lead"
           ref={formRef}
           onSubmit={onSubmit}
+          aria-busy={status === "sending"}
           className={home ? "grid gap-5" : "grid gap-4 rounded-none border border-white/10 bg-black/45 p-4 sm:p-5"}
         >
+          {!ready && (
+            <p className="text-sm text-zinc-200">
+              This form needs JavaScript. If it doesn’t load, call MMPT at{" "}
+              <a className="underline" href={`tel:${phoneNumber}`}>{displayPhone}</a>
+              {" "}or book directly below.
+            </p>
+          )}
           <div className="grid gap-4 md:grid-cols-2">
             <label className="grid gap-1 text-sm text-zinc-200">
               First Name
               <input
+                disabled={disabled}
                 name="firstName"
                 required
                 placeholder="First name"
@@ -136,6 +153,7 @@ export default function LeadCaptureForm({
             <label className="grid gap-1 text-sm text-zinc-200">
               Last Name
               <input
+                disabled={disabled}
                 name="lastName"
                 required
                 placeholder="Last name"
@@ -149,6 +167,7 @@ export default function LeadCaptureForm({
             <label className="grid gap-1 text-sm text-zinc-200">
               Email
               <input
+                disabled={disabled}
                 name="email"
                 type="email"
                 required
@@ -160,6 +179,7 @@ export default function LeadCaptureForm({
             <label className="grid gap-1 text-sm text-zinc-200">
               Phone
               <input
+                disabled={disabled}
                 name="phone"
                 type="tel"
                 required
@@ -173,6 +193,7 @@ export default function LeadCaptureForm({
           <label className="grid gap-1 text-sm text-zinc-200">
             Immediate Goal
             <textarea
+              disabled={disabled}
               name="goal"
               required
               rows={4}
@@ -182,7 +203,7 @@ export default function LeadCaptureForm({
             />
           </label>
 
-          <fieldset className="grid gap-3">
+          <fieldset disabled={disabled} className="grid gap-3">
             <legend className="text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-zinc-200">
               Most interested in
             </legend>
@@ -210,6 +231,7 @@ export default function LeadCaptureForm({
 
           {message && (
             <div
+              role={status === "error" ? "alert" : "status"}
               className={`rounded-none border px-4 py-3 text-sm ${
                 status === "error"
                   ? "border-rose-400/40 bg-rose-500/10 text-rose-200"
@@ -217,6 +239,12 @@ export default function LeadCaptureForm({
               }`}
             >
               {message}
+              {status === "error" && (
+                <>
+                  {" "}Please try again or call MMPT at{" "}
+                  <a className="underline" href={`tel:${phoneNumber}`}>{displayPhone}</a>.
+                </>
+              )}
             </div>
           )}
 
@@ -226,7 +254,7 @@ export default function LeadCaptureForm({
               disabled={disabled}
               className="brand-button brand-button-primary focus-outline disabled:cursor-not-allowed disabled:opacity-60"
             >
-              {disabled ? "Submitting priorities..." : "Get best-fit recommendation"}
+              {status === "sending" ? "Submitting priorities..." : "Get best-fit recommendation"}
             </button>
 
             <TrackedLink

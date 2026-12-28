@@ -35,7 +35,7 @@ Recommended setup:
 - Set `LEAD_NOTIFICATION_TO` to one or many inboxes separated by commas.
 - Redeploy after adding the env vars in Vercel.
 
-More setup notes live in [docs/website-data-setup.md](/Users/ericnichols/mmpt-website-crm/docs/website-data-setup.md).
+More setup notes live in [docs/website-data-setup.md](docs/website-data-setup.md).
 
 ## Scripts
 
