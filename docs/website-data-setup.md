@@ -78,8 +78,14 @@ Resend accepting a message for processing does not establish inbox delivery.
 | Failed or skipped | Accepted with message ID | 202 | Explain delivery is unconfirmed, clear, count once |
 | Failed or skipped | Failed, invalid or skipped | 503 | Retain answers, offer retry and clinic phone, no conversion |
 
+Inputs stay locked during submission and become editable again after a response.
+Until JavaScript is ready, the page offers a phone link and direct booking instead of
+sending a native form submission to the JSON endpoint.
+
 A network failure or unrecognized response also retains the answers. An identity failure
 allows a save with null visitor and session links, as supported by the checked-in schema.
+For returning visitors, the API requests an exact affected-row count. A successful
+update with no matching record leaves the lead independent of stale tracking cookies.
 The server records the submission time on the CRM row. The email omits the changing timestamp
 to keep retries identical.
 

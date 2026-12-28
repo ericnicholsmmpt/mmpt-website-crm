@@ -232,7 +232,7 @@ async function supabasePatch(
         apikey: serviceKey,
         Authorization: `Bearer ${serviceKey}`,
         "Content-Type": "application/json",
-        Prefer: "return=minimal",
+        Prefer: "return=minimal,count=exact",
       },
       body: JSON.stringify(row),
       cache: "no-store",
@@ -241,6 +241,10 @@ async function supabasePatch(
   );
 
   if (!response.ok) throw new ProviderRejection();
+
+  // A successful PATCH can match zero rows when a tracking cookie outlives
+  // its record. Only attach confirmed IDs. The lead can be saved without them.
+  if (!response.headers.get("content-range")?.endsWith("/1")) throw new InvalidReceipt();
 
   return { ok: true as const, skipped: false as const };
 }

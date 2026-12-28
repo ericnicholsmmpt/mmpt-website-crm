@@ -35,6 +35,9 @@ globalThis.fetch = async (input, options) => {
     return scenario.email ? Response.json({ id: "synthetic-receipt" }) : rejection();
   }
   if (url.origin === "https://database.invalid") {
+    if (options.method === "PATCH") {
+      return new Response(null, { status: 204, headers: { "Content-Range": "0-0/1" } });
+    }
     if (url.pathname.endsWith("/website_leads")) {
       rows.push(JSON.parse(options.body));
       if (!scenario.db) return rejection();
@@ -60,6 +63,20 @@ let browser;
 try {
   browser = await chromium.launch({ channel: "chrome", headless: true });
   for (const [path, formId, width] of [["/contact", "contact_intent_form", 1280], ["/", "homepage_intent_form", 390]]) {
+    const fallback = await browser.newPage({
+      javaScriptEnabled: false, viewport: { width, height: 900 }, serviceWorkers: "block",
+    });
+    await fallback.route("**/*", route => new URL(route.request().url()).origin === origin
+      ? route.continue() : route.abort());
+    await fallback.goto(origin + path);
+    const staticForm = fallback.locator("#book form");
+    assert.ok(await staticForm.getByText(/form needs JavaScript/).isVisible());
+    assert.ok(await staticForm.locator('a[href="tel:+1-770-298-5893"]').isVisible());
+    assert.ok(await staticForm.getByRole("link", { name: /Book Assessment Directly/i }).isVisible());
+    assert.equal(await staticForm.locator("input:enabled, textarea:enabled, button:enabled").count(), 0);
+    await fallback.close();
+    console.log(path, "no JavaScript: phone and booking available, native submit disabled");
+
     const page = await browser.newPage({ viewport: { width, height: 900 }, serviceWorkers: "block" });
     await page.route("**/*", route => new URL(route.request().url()).origin === origin
       ? route.continue() : route.abort());
@@ -85,6 +102,8 @@ try {
       }
       assert.equal(await checkbox.isChecked(), !cleared);
       assert.ok(await submit.isEnabled());
+      assert.equal(await form.locator("input:disabled, textarea:disabled").count(), 0);
+      assert.equal(await form.getAttribute("aria-busy"), "false");
     }
 
     for (const [db, email, status] of [[true, true, 201], [true, false, 201], [false, true, 202], [false, false, 503]]) {
@@ -93,7 +112,21 @@ try {
       const before = (await events()).length;
       const start = diagnostics.length;
       const pending = page.waitForResponse(origin + "/api/lead");
+      let release;
+      const hold = new Promise(resolve => { release = resolve; });
+      await page.route("**/api/lead", async route => {
+        await hold;
+        await route.continue();
+      }, { times: 1 });
+      const started = page.waitForRequest(origin + "/api/lead");
       await submit.click();
+      await started;
+      try {
+        assert.equal(await form.locator("input:enabled, textarea:enabled, button:enabled").count(), 0);
+        assert.equal(await form.getAttribute("aria-busy"), "true");
+      } finally {
+        release();
+      }
       const response = await pending;
       const body = await response.json();
       assert.equal(response.status(), status);

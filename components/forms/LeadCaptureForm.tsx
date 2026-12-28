@@ -1,12 +1,17 @@
 "use client";
 
 import type { FormEvent } from "react";
-import { useRef, useState } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
 import { displayPhone, phoneNumber } from "../../lib/seo";
 import { trackInquiry } from "../../lib/website-analytics";
 import { TrackedLink } from "../ui/TrackedLink";
 
 type FormStatus = "idle" | "sending" | "sent" | "error";
+
+// The route expects JSON. Enable native controls only once React can submit it.
+const subscribe = () => () => {};
+const clientReady = () => true;
+const serverReady = () => false;
 
 const interests = [
   "Athlete Assessment",
@@ -100,7 +105,8 @@ export default function LeadCaptureForm({
     }
   }
 
-  const disabled = status === "sending";
+  const ready = useSyncExternalStore(subscribe, clientReady, serverReady);
+  const disabled = !ready || status === "sending";
 
   return (
     <section id="book" className={home ? "section-shell home-booking" : "section-shell"}>
@@ -122,12 +128,21 @@ export default function LeadCaptureForm({
           action="/api/lead"
           ref={formRef}
           onSubmit={onSubmit}
+          aria-busy={status === "sending"}
           className={home ? "grid gap-5" : "grid gap-4 rounded-none border border-white/10 bg-black/45 p-4 sm:p-5"}
         >
+          {!ready && (
+            <p className="text-sm text-zinc-200">
+              This form needs JavaScript. If it doesn’t load, call MMPT at{" "}
+              <a className="underline" href={`tel:${phoneNumber}`}>{displayPhone}</a>
+              {" "}or book directly below.
+            </p>
+          )}
           <div className="grid gap-4 md:grid-cols-2">
             <label className="grid gap-1 text-sm text-zinc-200">
               First Name
               <input
+                disabled={disabled}
                 name="firstName"
                 required
                 placeholder="First name"
@@ -138,6 +153,7 @@ export default function LeadCaptureForm({
             <label className="grid gap-1 text-sm text-zinc-200">
               Last Name
               <input
+                disabled={disabled}
                 name="lastName"
                 required
                 placeholder="Last name"
@@ -151,6 +167,7 @@ export default function LeadCaptureForm({
             <label className="grid gap-1 text-sm text-zinc-200">
               Email
               <input
+                disabled={disabled}
                 name="email"
                 type="email"
                 required
@@ -162,6 +179,7 @@ export default function LeadCaptureForm({
             <label className="grid gap-1 text-sm text-zinc-200">
               Phone
               <input
+                disabled={disabled}
                 name="phone"
                 type="tel"
                 required
@@ -175,6 +193,7 @@ export default function LeadCaptureForm({
           <label className="grid gap-1 text-sm text-zinc-200">
             Immediate Goal
             <textarea
+              disabled={disabled}
               name="goal"
               required
               rows={4}
@@ -184,7 +203,7 @@ export default function LeadCaptureForm({
             />
           </label>
 
-          <fieldset className="grid gap-3">
+          <fieldset disabled={disabled} className="grid gap-3">
             <legend className="text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-zinc-200">
               Most interested in
             </legend>
@@ -235,7 +254,7 @@ export default function LeadCaptureForm({
               disabled={disabled}
               className="brand-button brand-button-primary focus-outline disabled:cursor-not-allowed disabled:opacity-60"
             >
-              {disabled ? "Submitting priorities..." : "Get best-fit recommendation"}
+              {status === "sending" ? "Submitting priorities..." : "Get best-fit recommendation"}
             </button>
 
             <TrackedLink

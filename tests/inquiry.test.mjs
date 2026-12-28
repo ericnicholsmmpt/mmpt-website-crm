@@ -146,3 +146,41 @@ test("invalid input never contacts a provider", async t => {
   }
   assert.equal(calls.length, 0);
 });
+
+for (const missing of ["website_visitors", "website_sessions", null]) {
+  test(`returning visitor with ${missing ? "missing " + missing : "valid tracking links"} can save without email`, async t => {
+    const { calls, logs } = insulate(t, (url, options) => {
+      if (options.method === "PATCH") {
+        const stale = missing && url.includes(missing);
+        return new Response(null, {
+          status: 204, headers: { "Content-Range": stale ? "*/0" : "0-0/1" },
+        });
+      }
+      const row = JSON.parse(options.body);
+      if (missing && (row.visitor_id || row.session_id)) {
+        return Response.json({ code: "23503" }, { status: 409 });
+      }
+      return created();
+    });
+    delete process.env.RESEND_API_KEY;
+    const req = request();
+    const visitor = crypto.randomUUID();
+    const session = crypto.randomUUID();
+    req.cookies.set("mmpt_vid", visitor);
+    req.cookies.set("mmpt_sid", session);
+    const response = await POST(req);
+    assert.equal(response.status, 201);
+    const patches = calls.filter(c => c.method === "PATCH");
+    assert.equal(patches.length, missing === "website_visitors" ? 1 : 2);
+    assert.ok(patches.every(c => c.headers.Prefer.includes("count=exact")));
+    const writes = calls.filter(c => c.url.includes("website_leads"));
+    assert.equal(writes.length, 1);
+    const row = JSON.parse(writes[0].body);
+    assert.equal(row.visitor_id, missing ? null : visitor);
+    assert.equal(row.session_id, missing ? null : session);
+    assert.equal(row.goal, input.goal);
+    assert.equal(response.headers.has("set-cookie"), !missing);
+    assert.equal(logs.find(([x]) => x.subsystem === "lead_identity")[0].outcome,
+      missing ? "failed" : "supabase");
+  });
+}
